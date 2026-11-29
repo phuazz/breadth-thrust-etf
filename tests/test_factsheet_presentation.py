@@ -550,3 +550,21 @@ def test_a_strategy_with_no_change_says_why_rather_than_vanishing():
     assert no_change_story(a, release) == "No change. The ranking keeps every position at its held weight."
     assert no_change_story(dict(c, sleeve="D", rows=[dict(shy, sleeve="D")]), release) is None
     assert no_change_story(dict(c, changed=[shy]), release) is None
+
+
+def test_listing_identity_uses_exchange_ticker_without_changing_book(tmp_path, monkeypatch):
+    release = install(tmp_path, monkeypatch, ready=True, rounded_d=True)
+    row = next(r for r in release["book"]["lines"] if r["sleeve"] == "D" and r["delta"] > 0)
+    row.update(etf="EXH3", traded="EXH4")
+    release["labels"]["EXH3"] = "Europe Industrials"
+    before = deepcopy(release)
+    decision = {"action": "regular", "d_hold": False}
+    html = render_html(decision, release, True)
+    plain = render_text(decision, release)
+    assert "Trading ticker / fund" in html
+    assert "<strong>EXH4</strong>" in html
+    assert "Xetra | ISIN DE000A0H08J9" in html and "Xetra | ISIN DE000A0H08J9" in plain
+    assert "use the traded field" in plain
+    assert "<strong>EXH3</strong>" not in html
+    assert render_pdf(decision, release).startswith(b"%PDF-")
+    assert release == before

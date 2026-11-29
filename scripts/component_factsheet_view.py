@@ -531,6 +531,18 @@ def display_label(etf, release):
     return label_for(etf, release["labels"])
 
 
+def listing_note(row):
+    """Reader-facing listing identity for the legacy Europe industrials key."""
+    if (row["etf"], row["traded"]) == ("EXH3", "EXH4"):
+        return "Xetra | ISIN DE000A0H08J9"
+    return ""
+
+
+def _listing_note_html(row):
+    note = listing_note(row)
+    return f"<br><small>{escape(note)}</small>" if note else ""
+
+
 def position_name(row, release):
     return f"{display_label(row['etf'], release)} ({row['traded']})"
 
@@ -838,7 +850,7 @@ def _change_table(shifts, release, decision=None, limit=None, unchanged=False, r
     head = "padding:6px;border-bottom:1px solid #b5c3d3;font-size:13px;text-align:left"
     parts = ["<table class='changes' style='width:100%;table-layout:fixed;border-collapse:collapse'>",
              "<thead><tr>"
-             f"<th style='{head};width:40%'>Position</th>"
+             f"<th style='{head};width:40%'>Trading ticker / fund</th>"
              f"<th style='{head};width:18%;text-align:right'>Held</th>"
              f"<th style='{head};width:18%;text-align:right'>Target</th>"
              f"<th style='{head};width:24%;text-align:right'>Change</th></tr></thead><tbody>"]
@@ -864,7 +876,7 @@ def _change_table(shifts, release, decision=None, limit=None, unchanged=False, r
                 f"<tr class='{row_class}'><td style='{cell};overflow-wrap:anywhere'>"
                 f"<strong>{e(row['traded'])}</strong>{_tag(action_of(row))}<br>"
                 f"<span class='note' style='font-size:13px'>{e(display_label(row['etf'], release))}"
-                + (f" · {e(cash_reason(row, book))}" if cash_reason(row, book) else "") + "</span></td>"
+                + (f" · {e(cash_reason(row, book))}" if cash_reason(row, book) else "") + "</span>" + _listing_note_html(row) + "</td>"
                 f"<td style='{right}'>{e(pct(row['held']))}</td>"
                 f"<td style='{right}'><strong>{e(pct(row['target']))}</strong></td>"
                 f"<td style='{right}'>{_toned(pp(row['delta']), _money_tone(row['delta']), ';font-weight:bold')}</td></tr>")
@@ -905,7 +917,7 @@ def _correction_table(decision, release):
     num = f"padding:6px 0 6px 6px;font-size:13px;{_ROW};text-align:right;white-space:nowrap"
     head = "padding:0 6px 4px;font-size:12px;color:#475569;text-align:right;border-bottom:1px solid #b5c3d3"
     out = ["<table class='corrections' style='width:100%;table-layout:fixed;border-collapse:collapse;margin:0 0 14px'>"
-           f"<tr><th style='{head};text-align:left'>Position</th><th style='{head};width:17%'>Sent</th>"
+           f"<tr><th style='{head};text-align:left'>Trading ticker / fund</th><th style='{head};width:17%'>Sent</th>"
            f"<th style='{head};width:19%'>Corrected</th><th style='{head};width:15%'>Target</th></tr>"]
     for sleeve, name, sent, now, target in rows:
         out.append(f"<tr><td style='{cell};border-left:4px solid {SLEEVE_HEX.get(sleeve, '#8a8a82')}'>"
@@ -941,7 +953,7 @@ def _highlight_table(v, release):
     num = f"padding:8px 0 8px 6px;font-size:13px;{_ROW};text-align:right;white-space:nowrap"
     head = "padding:0 6px 4px;font-size:12px;color:#475569;text-align:right;border-bottom:1px solid #b5c3d3"
     out = ["<table class='shifts' style='width:100%;table-layout:fixed;border-collapse:collapse;margin:6px 0 14px'>"
-           f"<tr><th style='{head};width:20%'></th><th style='{head};text-align:left'>Position</th>"
+           f"<tr><th style='{head};width:20%'></th><th style='{head};text-align:left'>Trading ticker / fund</th>"
            f"<th style='{head};width:17%'>Change</th><th style='{head};width:17%'>Target</th></tr>"]
     groups = (("Increased", v["increases"][:3]), ("Reduced", v["reductions"][:3]),
               ("Enters", v["entering"]), ("Exits", v["exiting"]))
@@ -951,7 +963,7 @@ def _highlight_table(v, release):
                        f"<td style='{cell}'><strong>{e(r['traded'])}</strong> "
                        f"<span style='color:#475569'>{e(display_label(r['etf'], release))}</span>"
                        f"<br><span class='note' style='font-size:12px;color:#475569'>"
-                       f"{e(row_context(r, release['book']))}</span></td>"
+                       f"{e(row_context(r, release['book']))}</span>" + _listing_note_html(r) + "</td>"
                        f"<td style='{num}'>{_toned(pp(r['delta']), _money_tone(r['delta']), ';font-weight:bold')}</td>"
                        f"<td style='{num}'>{e(pct(r['target']))}</td></tr>")
     edges = v["entering"] + v["exiting"]
@@ -1099,6 +1111,9 @@ def render_html(decision, release, include_unchanged=False):
     notes = ["Proposed positions, not executed trades. Held and target are percentages of total NAV; "
              "changes are percentage points. The held baseline is the model portfolio, not confirmation "
              "of broker holdings."]
+    if any(row["etf"] != row["traded"] for row in v["rows"]):
+        notes.append("In the attached JSON, use the traded field for the trading ticker. "
+                     "The etf field is an internal model key.")
     if include_unchanged:
         parts.append("<h3>Complete proposed book</h3>")
         table, _ = _change_table(v["shifts"], release, decision, unchanged=True)
@@ -1825,7 +1840,7 @@ def render_pdf(decision, release):
         "Model-held baseline, not broker holdings. Targets are for the next fill, not trades already "
         "completed. Exit lines remain visible at zero target weight. An instrument held by more "
         "than one strategy is one line at the combined weight.")
-    flow.append(KeepTogether([grid([[cell("TICKER", FAINT, 7.5, bold=True), cell("FUND", FAINT, 7.5, bold=True),
+    flow.append(KeepTogether([grid([[cell("TRADING TICKER", FAINT, 7.5, bold=True), cell("FUND", FAINT, 7.5, bold=True),
                        cell("STR", FAINT, 7.5, bold=True),
                        cell("HELD", FAINT, 7.5, bold=True, align=TA_RIGHT),
                        cell("TARGET", FAINT, 7.5, bold=True, align=TA_RIGHT),
@@ -1833,6 +1848,7 @@ def render_pdf(decision, release):
                        cell("$ ON $1.0M", FAINT, 7.5, bold=True, align=TA_RIGHT)],
                       *[[cell(r["traded"], INK, 8.5, bold=True, mono=True),
                          [cell(display_label(r["etf"], release), SOFT, 8.5)]
+                         + ([cell(listing_note(r), SOFT, 7.5)] if listing_note(r) else [])
                          + ([cell(f"Target by strategy: {r['split']}", SOFT, 7.5)] if r["split"] else []),
                          cell("+".join(r["sleeves"]),
                               _sleeve_hex(house, r["sleeves"][0]) if len(r["sleeves"]) == 1 else INK,
