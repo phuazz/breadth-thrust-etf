@@ -1596,15 +1596,6 @@
          and it keeps the card itself within the viewport. */
       .prev-card { min-width: 0; }
       .prev-card > table.prev-table { display: block; overflow-x: auto; }
-      /* The commentary's per-sleeve move tables need the same remedy and were
-         not getting it: they are .prev-table too, but they sit in .nf-why, not
-         in a .prev-card, so the selector above never reached them. Measured
-         2026-09-18 at a 390px viewport with the target book expanded — sleeve
-         A's table held its 570px min-content and scrolled the BODY to 602px.
-         check_page.py cannot see this one: the width comes from cell content,
-         not from a declared min-width. Collapsed by default, which is why it
-         survived this long. */
-      .nf-why .nf-why-t { display: block; overflow-x: auto; }
     }
     /* NEXT FILL card (2026-08-23). Full width and leading, because "what is
        coming" is the question the Monitor tab is opened to answer. It is the
@@ -1685,6 +1676,24 @@
     .nf-why .nf-why-t { max-width: 100%; margin: 0 0 8px; font-size: 12px; }
     .nf-why .nf-why-t td, .nf-why .nf-why-t th { padding: 4px 8px; white-space: nowrap; }
     .nf-why .nf-why-t td.tk { white-space: normal; }
+    .nf-why-facts { display: flex; flex-wrap: wrap; gap: 2px 1.3em; font-weight: 600; }
+    .nf-why-facts span { white-space: nowrap; }
+    .nf-why-weight { display: block; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+    .nf-why-membership { color: var(--accent); }
+    .nf-why-mobile-label { display: none; }
+    @media (max-width: 600px) {
+      .nf-why-facts { display: grid; grid-template-columns: auto 1fr; }
+      .nf-why .nf-why-t, .nf-why-t tbody { display: block; }
+      .nf-why-t thead {
+        position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+      }
+      .nf-why-t tbody tr {
+        display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+        gap: 4px 12px; border-top: 1px solid var(--border); padding: 8px 0;
+      }
+      .nf-why .nf-why-t tbody tr td { padding: 0; border: 0; white-space: normal; text-align: left; }
+      .nf-why-mobile-label { display: block; font-size: 11px; color: var(--ink-soft); }
+    }
     .nf-why .nf-why-w { border-collapse: collapse; margin: 0 0 4px; }
     .nf-why .nf-why-w td { padding: 2px 8px 2px 0; vertical-align: top; }
     .nf-why .nf-why-l { font-size: 11px; text-transform: uppercase; letter-spacing: .04em;
@@ -5338,6 +5347,51 @@ function renderNextFillBook(lt, lbl) {
 // a stale file cannot explain this week's moves with last week's numbers.
 // Text is escaped: it is data, never markup.
 // ---------------------------------------------------------------------------
+function nextFillSleeveStory(g) {
+  const moves = g.moves || [];
+  if (g.gate?.fired || moves.some(m => m.driver === 'sleeve_gate')) return g.story;
+  const ranked = moves.filter(m => !m.cash_proxy && Number.isFinite(m.signal_prev)
+    && Number.isFinite(m.signal_now) && m.rank_prev && m.rank_now && g.top_k);
+  const exit = ranked.find(m => m.action === 'SELL ALL' && m.cut === 'out'
+    && m.signal_now > m.signal_prev && m.signal_now_fmt !== m.signal_prev_fmt);
+  const signal = {
+    breadth: ['breadth', '%'], breadth_relative: ['breadth relative to the sector average', 'pp'],
+    ma_distance: ['the distance above its 200-day average', '%']
+  }[g.signal_kind];
+  if (exit && signal) {
+    const holding = exit.name ? `${exit.name} (${exit.traded})` : exit.traded;
+    return `${holding} exits despite ${signal[0]} rising from ${exit.signal_prev_fmt}${signal[1]} to ${exit.signal_now_fmt}${signal[1]}. `
+      + `Its rank fell from ${exit.rank_prev} to ${exit.rank_now}, outside the top ${g.top_k}.`;
+  }
+  const entrant = ranked.find(m => m.action === 'BUY' && m.cut === 'in');
+  if (entrant) {
+    return `${entrant.traded} enters the top ${g.top_k} as its rank improves from ${entrant.rank_prev} to ${entrant.rank_now}.`;
+  }
+  if (g.signal_kind === 'ma_distance') {
+    const crossings = moves.filter(m => m.action === 'BUY' && !m.cash_proxy
+      && Number.isFinite(m.signal_prev) && m.signal_prev <= 0 && m.signal_now > 0);
+    if (crossings.length) {
+      const names = new Intl.ListFormat('en-GB').format(crossings.map(m => m.traded));
+      return crossings.length === 1
+        ? `${names} enters after its price moved above its 200-day average.`
+        : `${names} enter after their prices moved above their 200-day averages.`;
+    }
+  }
+  return g.story;
+}
+
+function nextFillTiming(byVenue, fallback) {
+  const venuesByDate = new Map();
+  for (const [venue, date] of Object.entries(byVenue || {})) {
+    if (!date) continue;
+    if (!venuesByDate.has(date)) venuesByDate.set(date, []);
+    venuesByDate.get(date).push(venue);
+  }
+  if (!venuesByDate.size) return fmtDateLongSafe(fallback);
+  return [...venuesByDate].map(([date, venues]) =>
+    `${fmtDateLongSafe(date)} (${venues.join(', ')})`).join(' / ');
+}
+
 function renderNextFillWhy(lt) {
   const el = document.getElementById('nf-why');
   if (!el) return;
@@ -5348,6 +5402,19 @@ function renderNextFillWhy(lt) {
   }
   const esc = _escapeHtml;
   const groups = Array.isArray(nf.sleeves) ? nf.sleeves : [];
+  let summary = nf.summary ? `<p>${esc(nf.summary)}</p>` : '';
+  if (nf.moves?.length && Number.isFinite(lt.one_way_turnover) && groups.length) {
+    const moves = nf.moves.length;
+    const entries = nf.moves.filter(m => m.action === 'BUY').length;
+    const exits = nf.moves.filter(m => m.action === 'SELL ALL').length;
+    const decision = lt.next_fill?.decision_session ? fmtDateLongSafe(lt.next_fill.decision_session)
+      : nextFillTiming(lt.next_fill?.decision_by_venue, nf.decision_session);
+    const fill = nextFillTiming(nf.fill_by_venue, lt.next_fill?.date);
+    summary = `<div class="nf-why-facts"><span>${moves} planned move${moves === 1 ? '' : 's'}</span>`
+      + `<span>${(100 * lt.one_way_turnover).toFixed(2)}% one-way turnover</span>`
+      + `<span>${entries} ${entries === 1 ? 'entry' : 'entries'}</span><span>${exits} exit${exits === 1 ? '' : 's'}</span></div>`
+      + `<p>Decision close ${esc(decision)} · Planned fill ${esc(fill)}. Weights and turnover are shares of NAV. Signals are compared with the previous decision close.</p>`;
+  }
   const holds = (nf.holds || []).map(h => `<p>${esc(h)}</p>`).join('');
   let body = '';
   if (groups.length) {
@@ -5355,24 +5422,28 @@ function renderNextFillWhy(lt) {
     // one-line story per sleeve — the form a reader can scan.
     body = groups.map(g => {
       const rows = (g.moves || []).map(m => {
-        const move = m.action === 'BUY' ? `enters ${(m.target * 100).toFixed(1)}`
-          : m.action === 'SELL ALL' ? `exits ${(m.held * 100).toFixed(1)}`
-          : `${(m.held * 100).toFixed(1)} → ${(m.target * 100).toFixed(1)}`;
-        const d = `<span class="${m.delta >= 0 ? 'nf-buy' : 'nf-sell'}">(${m.delta >= 0 ? '+' : ''}${(m.delta * 100).toFixed(1)}pp)</span>`;
+        const action = {BUY: 'Enter', 'SELL ALL': 'Exit', ADD: 'Add', TRIM: 'Trim'}[m.action];
+        const membership = m.action === 'BUY' || m.action === 'SELL ALL';
+        const delta = `${m.delta < 0 ? '−' : '+'}${(Math.abs(m.delta) * 100).toFixed(1)}pp`;
+        const move = `<strong${membership ? ' class="nf-why-membership"' : ''}>${action} ${delta}</strong>`
+          + `<span class="nf-why-weight">${(m.held * 100).toFixed(1)}% → ${(m.target * 100).toFixed(1)}%</span>`;
         let sig, rank;
         if (m.cash_proxy) { sig = 'cash proxy'; rank = '—'; }
         else {
           sig = m.signal_prev != null ? `${esc(m.signal_prev_fmt)} → ${esc(m.signal_now_fmt)}` : esc(m.signal_now_fmt);
           rank = m.rank_now == null ? '—'
             : (m.rank_prev && m.rank_prev !== m.rank_now) ? `${m.rank_prev} → ${m.rank_now} of ${m.n}` : `${m.rank_now} of ${m.n}`;
-          if (m.cut === 'out') rank += ` <span class="nf-sell">out of top ${g.top_k}</span>`;
-          if (m.cut === 'in') rank += ` <span class="nf-buy">into top ${g.top_k}</span>`;
+          if (m.cut === 'out') rank += ` · out of top ${g.top_k}`;
+          if (m.cut === 'in') rank += ` · into top ${g.top_k}`;
         }
         return `<tr><td class="tk">${esc(m.traded)}${m.name ? `<span class="tk-label">${esc(m.name)}</span>` : ''}</td>`
-          + `<td class="num">${move} ${d}</td><td class="num">${sig}</td><td class="num">${rank}</td></tr>`;
+          + `<td class="num">${move}</td>`
+          + `<td class="num"><span class="nf-why-mobile-label" aria-hidden="true">${esc(g.signal_unit)}</span>${sig}</td>`
+          + `<td class="num"><span class="nf-why-mobile-label" aria-hidden="true">Rank</span>${rank}</td></tr>`;
       }).join('');
+      const story = nextFillSleeveStory(g);
       return `<div class="nf-why-g">${esc(g.heading)}</div>`
-        + (g.story ? `<p>${esc(g.story)}</p>` : '')
+        + (story ? `<p>${esc(story)}</p>` : '')
         + `<table class="prev-table nf-why-t"><thead><tr><th>Ticker</th><th class="num">Move (% NAV)</th>`
         + `<th class="num">${esc(g.signal_unit)}</th><th class="num">Rank</th></tr></thead><tbody>${rows}</tbody></table>`;
     }).join('');
@@ -5392,7 +5463,7 @@ function renderNextFillWhy(lt) {
     week = `<div class="nf-why-h">The week in review</div><p>${esc(w.text)}</p>`;
   }
   el.innerHTML = `<div class="nf-why"><div class="nf-why-h">Why these moves</div>`
-    + (nf.summary ? `<p>${esc(nf.summary)}</p>` : '')
+    + summary
     + body + holds + week + `</div>`;
 }
 
