@@ -1,5 +1,5 @@
 {
- "computed_at_utc": "2026-11-28T07:05:02.494392+00:00",
+ "computed_at_utc": "2026-11-29T01:11:22.693594+00:00",
  "as_of": "2026-11-27",
  "overlay_decision": {
   "as_of": "2026-11-27",
@@ -22,7 +22,7 @@
  },
  "rounding_residual_nav": 0.0,
  "executed": false,
- "targets_final": false,
+ "targets_final": true,
  "core_holds_repairable": [],
  "next_fill": {
   "by_venue": {
@@ -261,23 +261,23 @@
   {
    "sleeve": "D",
    "venue": "XETR",
-   "status": "HOLD",
-   "reason": "signal reaches 2026-11-26 but the last completed XETR session is 2026-11-27 \u2014 ranking now would use an earlier session",
-   "decision_session": "2026-11-26",
+   "status": "READY",
+   "reason": null,
+   "decision_session": "2026-11-27",
    "last_completed_session": "2026-11-27",
    "weights": {
-    "EXH9": 0.359673,
-    "EXV1": 0.349682,
-    "EXH1": 0.290645
+    "EXV1": 0.359451,
+    "EXH9": 0.338911,
+    "EXH3": 0.301637
    },
    "signal_kind": "breadth",
    "top_k": 3,
    "signals": {
-    "EXV1": 0.5833,
-    "EXH1": 0.4848,
-    "EXV3": 0.4717,
-    "EXH3": 0.4755,
-    "EXH9": 0.6
+    "EXV1": 0.6667,
+    "EXH1": 0.5455,
+    "EXV3": 0.5283,
+    "EXH3": 0.5594,
+    "EXH9": 0.6286
    },
    "signals_prev": {
     "EXV1": 0.6389,
@@ -405,37 +405,44 @@
   },
   {
    "sleeve": "D",
-   "etf": "EXH1",
-   "traded": "EXH1",
-   "within": 0.2827,
-   "target": 0.05654000000000001,
-   "held": 0.05654000000000001,
-   "risk_adjustment": false,
-   "status": "HOLD",
-   "delta": 0.0
+   "etf": "EXH3",
+   "traded": "EXH4",
+   "within": 0.3016373016373016,
+   "target": 0.06032746032746033,
+   "held": 0.0,
+   "status": "READY",
+   "delta": 0.06032746032746033
   },
   {
    "sleeve": "D",
-   "etf": "EXH9",
-   "traded": "EXH9",
-   "within": 0.3199,
-   "target": 0.06398000000000001,
-   "held": 0.06398000000000001,
-   "risk_adjustment": false,
-   "status": "HOLD",
-   "delta": 0.0
+   "etf": "EXH1",
+   "traded": "EXH1",
+   "within": 0.0,
+   "target": 0.0,
+   "held": 0.05654000000000001,
+   "status": "READY",
+   "delta": -0.05654000000000001
   },
   {
    "sleeve": "D",
    "etf": "EXV1",
    "traded": "EXV1",
-   "within": 0.3974,
-   "target": 0.07948,
+   "within": 0.3594513594513594,
+   "target": 0.07189027189027189,
    "held": 0.07948,
-   "risk_adjustment": false,
-   "status": "HOLD",
-   "delta": 0.0
+   "status": "READY",
+   "delta": -0.0075897281097281055
+  },
+  {
+   "sleeve": "D",
+   "etf": "EXH9",
+   "traded": "EXH9",
+   "within": 0.3389113389113389,
+   "target": 0.06778226778226779,
+   "held": 0.06398000000000001,
+   "status": "READY",
+   "delta": 0.0038022677822677764
   }
  ],
- "one_way_turnover": 0.1599764665934334
+ "one_way_turnover": 0.2241061947031615
 }
