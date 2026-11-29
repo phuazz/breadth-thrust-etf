@@ -5053,6 +5053,8 @@ function renderUniverseSelection() {
 // is listed but called out separately: those lines must NOT be traded, and
 // showing them silently beside the actionable ones is how a HOLD gets filled.
 // ---------------------------------------------------------------------------
+const NF_MIN_MOVE = 5e-4;
+
 function renderNextFill(labelMap) {
   const card = document.getElementById('nextfill-card');
   if (!card) return;
@@ -5189,7 +5191,6 @@ function renderNextFill(labelMap) {
   //
   // The omitted count is PRINTED, never silently dropped: a card that shows
   // 17 of 20 moves without saying so reads as the complete list.
-  const NF_MIN_MOVE = 5e-4;
   const moves = lt.lines.filter(l => Math.abs(l.delta) >= NF_MIN_MOVE)
     .sort((a, b) => Math.abs(b.delta) - Math.abs(a.delta));
   const nDrift = lt.lines.filter(
@@ -5392,6 +5393,28 @@ function nextFillTiming(byVenue, fallback) {
     `${fmtDateLongSafe(date)} (${venues.join(', ')})`).join(' / ');
 }
 
+function quietThematicSummary(lt) {
+  const sleeve = (lt.sleeves || []).find(s => s.sleeve === 'C');
+  if (sleeve?.status !== 'READY') return '';
+  const lines = (lt.lines || []).filter(l => l.sleeve === 'C');
+  if (!lines.length || !lines.every(l => Number.isFinite(l.held) && Number.isFinite(l.target)
+      && Number.isFinite(l.delta) && Math.abs(l.delta) < NF_MIN_MOVE)) return '';
+  if (lines.some(l => l.delta !== 0 || l.held !== l.target)) {
+    return 'Each planned weight change is below 0.05pp of NAV.';
+  }
+  const positions = lines.filter(l => l.target > 0);
+  if (positions.length !== 1) return 'Unchanged.';
+  const position = positions[0];
+  const weight = (position.target * 100).toFixed(1);
+  let note = `Unchanged. ${position.traded || position.etf} remains at ${weight}% of NAV.`;
+  const gate = sleeve.gate;
+  if (gate?.fired && Number.isInteger(gate.n_above) && gate.n_universe > 0 && Number.isFinite(gate.threshold)) {
+    const share = (100 * gate.n_above / gate.n_universe).toFixed(0);
+    note += ` ${gate.n_above} of ${gate.n_universe} signals (${share}%) cleared the floor, below the ${(gate.threshold * 100).toFixed(0)}% required.`;
+  }
+  return note;
+}
+
 function renderNextFillWhy(lt) {
   const el = document.getElementById('nf-why');
   if (!el) return;
@@ -5402,6 +5425,9 @@ function renderNextFillWhy(lt) {
   }
   const esc = _escapeHtml;
   const groups = Array.isArray(nf.sleeves) ? nf.sleeves : [];
+  const hasThematicMoves = groups.some(g => g.sleeve === 'C') || (nf.moves || []).some(m => m.sleeve === 'C');
+  const quietC = hasThematicMoves ? '' : quietThematicSummary(lt);
+  const thematicNote = quietC ? `<p class="nf-why-quiet"><strong>Sleeve C · Thematic</strong> — ${esc(quietC)}</p>` : '';
   let summary = nf.summary ? `<p>${esc(nf.summary)}</p>` : '';
   if (nf.moves?.length && Number.isFinite(lt.one_way_turnover) && groups.length) {
     const moves = nf.moves.length;
@@ -5420,7 +5446,7 @@ function renderNextFillWhy(lt) {
   if (groups.length) {
     // Grouped: the unit once in the heading, the numbers in columns, a
     // one-line story per sleeve — the form a reader can scan.
-    body = groups.map(g => {
+    const sections = groups.map(g => {
       const rows = (g.moves || []).map(m => {
         const action = {BUY: 'Enter', 'SELL ALL': 'Exit', ADD: 'Add', TRIM: 'Trim'}[m.action];
         const membership = m.action === 'BUY' || m.action === 'SELL ALL';
@@ -5446,10 +5472,16 @@ function renderNextFillWhy(lt) {
         + (story ? `<p>${esc(story)}</p>` : '')
         + `<table class="prev-table nf-why-t"><thead><tr><th>Ticker</th><th class="num">Move (% NAV)</th>`
         + `<th class="num">${esc(g.signal_unit)}</th><th class="num">Rank</th></tr></thead><tbody>${rows}</tbody></table>`;
-    }).join('');
+    });
+    if (thematicNote) {
+      const afterC = groups.findIndex(g => g.sleeve > 'C');
+      sections.splice(afterC < 0 ? sections.length : afterC, 0, thematicNote);
+    }
+    body = sections.join('');
   } else {
     const items = (nf.moves || []).map(m => `<li>${esc(m.text)}</li>`);
     body = items.length ? `<ul>${items.join('')}</ul>` : '';
+    body += thematicNote;
   }
   if (!body && !holds && !nf.summary) { el.innerHTML = ''; return; }
   const w = c.week || {};
