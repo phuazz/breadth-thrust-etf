@@ -1,0 +1,98 @@
+{
+  "acquired_at": "2026-12-01T02:05:14.251709+00:00",
+  "chart": {
+    "meta": {
+      "currency": "EUR",
+      "symbol": "EXV1.DE",
+      "exchangeName": "GER",
+      "fullExchangeName": "XETRA",
+      "instrumentType": "ETF",
+      "firstTradeDate": 1199260800,
+      "regularMarketTime": 1796056561,
+      "hasPrePostMarketData": false,
+      "gmtoffset": 3600,
+      "timezone": "CET",
+      "exchangeTimezoneName": "Europe/Berlin",
+      "regularMarketPrice": 37.98,
+      "regularMarketChangePercent": -0.328,
+      "fulldayPrice": 37.98,
+      "fulldayChange": -0.125,
+      "fulldayChangePercent": -0.328,
+      "fiftyTwoWeekHigh": 43.435,
+      "fiftyTwoWeekLow": 30.89,
+      "regularMarketDayHigh": 38.64,
+      "regularMarketDayLow": 37.955,
+      "regularMarketVolume": 51268,
+      "longName": "iShares STOXX Europe 600 Banks UCITS ETF (DE) (Dist)",
+      "shortName": "iSh.ST.Euro.600 Banks U.ETF DEI",
+      "chartPreviousClose": 38.105,
+      "priceHint": 2,
+      "currentTradingPeriod": {
+        "pre": {
+          "timezone": "CET",
+          "end": 1796112000,
+          "start": 1796104800,
+          "gmtoffset": 3600
+        },
+        "regular": {
+          "timezone": "CET",
+          "end": 1796142600,
+          "start": 1796112000,
+          "gmtoffset": 3600
+        },
+        "post": {
+          "timezone": "CET",
+          "end": 1796153400,
+          "start": 1796142600,
+          "gmtoffset": 3600
+        }
+      },
+      "dataGranularity": "1d",
+      "range": "1d",
+      "validRanges": [
+        "1d",
+        "5d",
+        "1mo",
+        "3mo",
+        "6mo",
+        "1y",
+        "2y",
+        "5y",
+        "10y",
+        "ytd",
+        "max"
+      ]
+    },
+    "timestamp": [
+      1796056561
+    ],
+    "indicators": {
+      "quote": [
+        {
+          "close": [
+            37.97999954223633
+          ],
+          "high": [
+            38.63999938964844
+          ],
+          "open": [
+            38.63999938964844
+          ],
+          "low": [
+            37.95500183105469
+          ],
+          "volume": [
+            51268
+          ]
+        }
+      ],
+      "adjclose": [
+        {
+          "adjclose": [
+            37.97999954223633
+          ]
+        }
+      ]
+    }
+  }
+}
