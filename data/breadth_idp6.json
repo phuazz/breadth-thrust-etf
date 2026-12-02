@@ -1,36 +1,33 @@
 {
   "etf": "IDP6",
-  "computed_at_utc": "2026-12-01T02:04:50.176781+00:00",
+  "computed_at_utc": "2026-12-02T02:22:23.500239+00:00",
   "constituents_source": "data\\constituents_idp6.json",
   "trading_calendar": "NYSE",
   "start_date": "2018-01-05",
-  "end_date": "2026-11-30",
+  "end_date": "2026-12-01",
   "tail_cap": null,
   "tail_verification": {
-    "checked_at_utc": "2026-12-01T02:01:43+00:00",
+    "checked_at_utc": "2026-12-02T02:19:12+00:00",
     "probe": "yfinance single-ticker history",
-    "last_populated": "2026-11-27",
+    "last_populated": "2026-11-30",
     "rows": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "roster_held": 603,
-        "roster_priced": 601,
-        "live_unpriced": 2,
+        "roster_priced": 600,
+        "live_unpriced": 1,
         "sampled": [
-          "CNR",
-          "DV"
+          "WSC"
         ],
-        "sample_answered": 2,
+        "sample_answered": 1,
         "sample_served": 0,
         "filled": 0,
         "refused": [],
         "requested": [
-          "CNR",
-          "DV"
+          "WSC"
         ],
         "unserved": [
-          "CNR",
-          "DV"
+          "WSC"
         ],
         "no_answer": [],
         "not_attempted": [],
@@ -42,170 +39,219 @@
   },
   "tail_from_norgate": {
     "filled": {
+      "ACAD": {
+        "dates": [
+          "2026-12-01"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
       "ACMR": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "AHCO": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "ALKS": {
+        "dates": [
+          "2026-12-01"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "ASTH": {
+        "dates": [
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "AVPT": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "CLSK": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "CNR": {
+        "dates": [
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "CNXC": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "DAVE": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "FTRE": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "INVA": {
+        "dates": [
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "IVT": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "LBRT": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "LEU": {
+        "dates": [
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "MFP": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
-        "max_rel_diff": 0.00011286544708277724
+        "max_rel_diff": 0.0
       },
       "MGY": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "MSGR": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "OSW": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
-        "max_rel_diff": 1.6071551789620386e-05
+        "max_rel_diff": 1.6064722929254316e-05
       },
       "PECO": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "PRVA": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "PTCT": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "RSI": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "SEZL": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "SRPT": {
+        "dates": [
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "SUPN": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "TMDX": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "USLM": {
+        "dates": [
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "WS": {
         "dates": [
-          "2026-11-30"
-        ],
-        "overlap_bars": 10,
-        "max_rel_diff": 0.0
-      },
-      "WSC": {
-        "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "XPEL": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       }
     },
     "declined": {
-      "CNR": "Norgate and the incumbent disagree by 1.18e-03 on the last 10 shared closes (limit 5e-04); two bases, not spliced"
+      "WSC": "Norgate and the incumbent disagree by 3.65e-03 on the last 10 shared closes (limit 5e-04); two bases, not spliced"
     },
     "rule": "trailing <= 5 session(s), plain US listing on the roster, last 10 shared closes within 5e-04"
   },
@@ -218,19 +264,20 @@
     "roster_endpoint_status": "ok",
     "roster_staleness": "fresh",
     "requested_price_source": "auto",
-    "required_price_session": "2026-11-30",
-    "panel_through": "2026-11-30",
+    "required_price_session": "2026-12-01",
+    "panel_through": "2026-12-01",
     "panel_current": true,
     "n_active": 603,
-    "n_priced_through_required": 601,
+    "n_priced_through_required": 600,
     "no_price_history": [],
     "behind_required_session": {
-      "CNR": "2026-11-27",
-      "DV": "2026-11-27"
+      "DV": "2026-11-27",
+      "HZO": "2026-11-30",
+      "WSC": "2026-11-30"
     },
     "note": "Availability of active constituents; breadth coverage rules are unchanged."
   },
-  "n_trading_days": 2237,
+  "n_trading_days": 2238,
   "n_signals": 39,
   "first_eligible_signal_date": "2019-01-08",
   "config": {
@@ -249,14 +296,14 @@
     "price_warmup_calendar_days": 180
   },
   "data_quality": {
-    "roster_coverage_latest": 0.9950248756218906,
+    "roster_coverage_latest": 0.9933665008291874,
     "roster_coverage_warn_floor": 0.9,
     "roster_coverage_fail_floor": 0.5,
     "universe_size": 1306,
     "tickers_with_any_yf_data": 1181,
     "tickers_with_no_yf_data": 125,
     "max_missing_constituent_pct": 0.17304492512479197,
-    "mean_missing_constituent_pct": 0.09705961417800885,
+    "mean_missing_constituent_pct": 0.09701772728587632,
     "first_date_below_10pct_missing": "2022-09-20",
     "note": "125 of 1306 historical constituents have no yfinance price history (delisted or acquired names, plus identifiers yfinance does not resolve \u2014 e.g. AAN, AAXN, ACOR, ADEAV, AGTI, AKRX, AMBC, AMEH). They are dropped from both numerator and denominator, which biases breadth toward survivors until a delisted-price source is integrated. Daily n_with_price vs n_constituents lets Step 3 quarantine suspect periods."
   },
@@ -3053,7 +3100,8 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "n_constituents": [
       601,
@@ -5277,6 +5325,7 @@
       604,
       604,
       604,
+      603,
       603,
       603,
       603,
@@ -7531,7 +7580,8 @@
       603,
       603,
       603,
-      601
+      602,
+      600
     ],
     "n_with_rsi": [
       502,
@@ -9770,7 +9820,8 @@
       603,
       603,
       603,
-      601
+      602,
+      600
     ],
     "n_with_ma50": [
       502,
@@ -12009,7 +12060,8 @@
       602,
       602,
       602,
-      600
+      601,
+      599
     ],
     "n_with_high63": [
       502,
@@ -14248,7 +14300,8 @@
       602,
       602,
       602,
-      600
+      601,
+      599
     ],
     "rsi_breadth": [
       0.065737,
@@ -16487,7 +16540,8 @@
       0.018242,
       0.021559,
       0.031509,
-      0.014975
+      0.01495,
+      0.011667
     ],
     "ma_breadth": [
       0.631474,
@@ -18726,7 +18780,8 @@
       0.420266,
       0.448505,
       0.503322,
-      0.465
+      0.464226,
+      0.445743
     ],
     "highs_breadth": [
       0.077689,
@@ -20965,7 +21020,8 @@
       0.043189,
       0.068106,
       0.096346,
-      0.026667
+      0.026622,
+      0.03005
     ],
     "rsi_breadth_z": [
       null,
@@ -23204,7 +23260,8 @@
       -0.705992,
       -0.651956,
       -0.49033,
-      -0.758464
+      -0.758868,
+      -0.811881
     ],
     "ma_breadth_z": [
       null,
@@ -25443,7 +25500,8 @@
       -0.530301,
       -0.395217,
       -0.133138,
-      -0.316294
+      -0.319992,
+      -0.408284
     ],
     "highs_breadth_z": [
       null,
@@ -27682,7 +27740,8 @@
       -0.430234,
       -0.100474,
       0.27323,
-      -0.649067
+      -0.649654,
+      -0.604073
     ],
     "composite_z": [
       null,
@@ -29921,7 +29980,8 @@
       -0.555509,
       -0.382549,
       -0.116746,
-      -0.574608
+      -0.576171,
+      -0.60808
     ],
     "composite_p90": [
       null,
@@ -32160,7 +32220,8 @@
       1.200421,
       1.200097,
       1.199773,
-      1.199449
+      1.199449,
+      1.199125
     ],
     "composite_p10": [
       null,
@@ -34399,7 +34460,8 @@
       -1.060031,
       -1.059957,
       -1.059883,
-      -1.059808
+      -1.059808,
+      -1.059734
     ],
     "rsi_p90": [
       null,
@@ -36638,7 +36700,8 @@
       0.141356,
       0.141345,
       0.141333,
-      0.141322
+      0.141322,
+      0.14131
     ],
     "highs_p90": [
       null,
@@ -38877,7 +38940,8 @@
       0.169756,
       0.169744,
       0.169732,
-      0.16972
+      0.16972,
+      0.169708
     ],
     "rsi_trigger": [
       0,
@@ -41116,6 +41180,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "ma_zweig_trigger": [
@@ -42853,6 +42918,7 @@
       0,
       0,
       1,
+      0,
       0,
       0,
       0,
@@ -45594,6 +45660,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "trigger_count": [
@@ -47817,6 +47884,7 @@
       0,
       0,
       2,
+      0,
       0,
       0,
       0,
@@ -50072,6 +50140,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "composite_crosses_p90": [
@@ -52311,6 +52380,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "signal_eligible": [
@@ -52566,6 +52636,7 @@
       0,
       0,
       0,
+      1,
       1,
       1,
       1,
@@ -56773,6 +56844,7 @@
       0,
       0,
       1,
+      0,
       0,
       0,
       0,

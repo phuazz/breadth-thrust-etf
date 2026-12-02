@@ -1,24 +1,38 @@
 {
   "etf": "IUIS",
-  "computed_at_utc": "2026-12-01T01:33:49.314789+00:00",
+  "computed_at_utc": "2026-12-02T01:17:21.247641+00:00",
   "constituents_source": "data\\constituents_iuis.json",
   "trading_calendar": "NYSE",
   "start_date": "2018-01-05",
-  "end_date": "2026-11-30",
+  "end_date": "2026-12-01",
   "tail_cap": null,
   "tail_verification": null,
   "tail_from_norgate": {
     "filled": {
+      "DD": {
+        "dates": [
+          "2026-12-01"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "FERG": {
+        "dates": [
+          "2026-12-01"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
       "HONA": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
       },
       "VRT": {
         "dates": [
-          "2026-11-30"
+          "2026-12-01"
         ],
         "overlap_bars": 10,
         "max_rel_diff": 0.0
@@ -36,8 +50,8 @@
     "roster_endpoint_status": "ok",
     "roster_staleness": "fresh",
     "requested_price_source": "auto",
-    "required_price_session": "2026-11-30",
-    "panel_through": "2026-11-30",
+    "required_price_session": "2026-12-01",
+    "panel_through": "2026-12-01",
     "panel_current": true,
     "n_active": 83,
     "n_priced_through_required": 83,
@@ -45,7 +59,7 @@
     "behind_required_session": {},
     "note": "Availability of active constituents; breadth coverage rules are unchanged."
   },
-  "n_trading_days": 2237,
+  "n_trading_days": 2238,
   "n_signals": 59,
   "first_eligible_signal_date": "2019-01-08",
   "config": {
@@ -71,7 +85,7 @@
     "tickers_with_any_yf_data": 114,
     "tickers_with_no_yf_data": 1,
     "max_missing_constituent_pct": 0.01449275362318836,
-    "mean_missing_constituent_pct": 0.00014196747885139702,
+    "mean_missing_constituent_pct": 0.00014190404387425163,
     "first_date_below_10pct_missing": "2018-01-05",
     "note": "1 of 115 historical constituents have no yfinance price history (delisted or acquired names, plus identifiers yfinance does not resolve \u2014 e.g. RTX US). They are dropped from both numerator and denominator, which biases breadth toward survivors until a delisted-price source is integrated. Daily n_with_price vs n_constituents lets Step 3 quarantine suspect periods."
   },
@@ -3150,7 +3164,8 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "n_constituents": [
       70,
@@ -5310,6 +5325,7 @@
       82,
       82,
       82,
+      83,
       83,
       83,
       83,
@@ -7628,6 +7644,7 @@
       83,
       83,
       83,
+      83,
       83
     ],
     "n_with_rsi": [
@@ -9788,6 +9805,7 @@
       82,
       82,
       82,
+      83,
       83,
       83,
       83,
@@ -12106,6 +12124,7 @@
       83,
       83,
       83,
+      83,
       83
     ],
     "n_with_high63": [
@@ -14291,6 +14310,7 @@
       82,
       82,
       82,
+      83,
       83,
       83,
       83,
@@ -16584,6 +16604,7 @@
       0.0,
       0.024096,
       0.024096,
+      0.0,
       0.0
     ],
     "ma_breadth": [
@@ -18823,7 +18844,8 @@
       0.542169,
       0.614458,
       0.686747,
-      0.686747
+      0.686747,
+      0.771084
     ],
     "highs_breadth": [
       0.42029,
@@ -21062,7 +21084,8 @@
       0.012048,
       0.060241,
       0.108434,
-      0.012048
+      0.012048,
+      0.084337
     ],
     "rsi_breadth_z": [
       null,
@@ -23301,7 +23324,8 @@
       -0.773029,
       -0.52512,
       -0.52497,
-      -0.772533
+      -0.772533,
+      -0.772258
     ],
     "ma_breadth_z": [
       null,
@@ -25540,7 +25564,8 @@
       -0.137949,
       0.139544,
       0.417035,
-      0.416926
+      0.416926,
+      0.740713
     ],
     "highs_breadth_z": [
       null,
@@ -27779,7 +27804,8 @@
       -0.751836,
       -0.326729,
       0.09828,
-      -0.751787
+      -0.751787,
+      -0.113929
     ],
     "composite_z": [
       null,
@@ -30018,7 +30044,8 @@
       -0.554271,
       -0.237435,
       -0.003218,
-      -0.369131
+      -0.369131,
+      -0.048491
     ],
     "composite_p90": [
       null,
@@ -32257,7 +32284,8 @@
       1.157067,
       1.156212,
       1.155357,
-      1.154502
+      1.154502,
+      1.153646
     ],
     "composite_p10": [
       null,
@@ -34496,7 +34524,8 @@
       -0.974724,
       -0.974717,
       -0.97471,
-      -0.974703
+      -0.974703,
+      -0.974696
     ],
     "rsi_p90": [
       null,
@@ -36735,6 +36764,7 @@
       0.205479,
       0.205479,
       0.205479,
+      0.205479,
       0.205479
     ],
     "highs_p90": [
@@ -38929,6 +38959,7 @@
       0.257922,
       0.257662,
       0.257403,
+      0.257143,
       0.257143,
       0.257143,
       0.257143,
@@ -41213,6 +41244,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "ma_zweig_trigger": [
@@ -43344,6 +43376,7 @@
       0,
       0,
       1,
+      0,
       0,
       0,
       0,
@@ -45691,6 +45724,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "trigger_count": [
@@ -47930,6 +47964,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "composite_above_p90": [
@@ -49969,6 +50004,7 @@
       1,
       1,
       1,
+      0,
       0,
       0,
       0,
@@ -52408,6 +52444,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "signal_eligible": [
@@ -52663,6 +52700,7 @@
       0,
       0,
       0,
+      1,
       1,
       1,
       1,
@@ -56683,6 +56721,7 @@
       0,
       0,
       1,
+      0,
       0,
       0,
       0,

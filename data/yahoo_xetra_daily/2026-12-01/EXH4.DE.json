@@ -1,0 +1,98 @@
+{
+  "acquired_at": "2026-12-02T02:22:49.172534+00:00",
+  "chart": {
+    "meta": {
+      "currency": "EUR",
+      "symbol": "EXH4.DE",
+      "exchangeName": "GER",
+      "fullExchangeName": "XETRA",
+      "instrumentType": "ETF",
+      "firstTradeDate": 1199260800,
+      "regularMarketTime": 1796142962,
+      "hasPrePostMarketData": false,
+      "gmtoffset": 3600,
+      "timezone": "CET",
+      "exchangeTimezoneName": "Europe/Berlin",
+      "regularMarketPrice": 112.8,
+      "regularMarketChangePercent": 1.112,
+      "fulldayPrice": 112.8,
+      "fulldayChange": 1.24,
+      "fulldayChangePercent": 1.112,
+      "fiftyTwoWeekHigh": 124.2,
+      "fiftyTwoWeekLow": 100.86,
+      "regularMarketDayHigh": 112.84,
+      "regularMarketDayLow": 112.02,
+      "regularMarketVolume": 15457,
+      "longName": "iShares STOXX Europe 600 Industrial Goods & Services UCITS ETF (DE)",
+      "shortName": "iSh.ST.Eu.600 In.G.&S.U.ETF DEI",
+      "chartPreviousClose": 111.56,
+      "priceHint": 2,
+      "currentTradingPeriod": {
+        "pre": {
+          "timezone": "CET",
+          "end": 1796198400,
+          "start": 1796191200,
+          "gmtoffset": 3600
+        },
+        "regular": {
+          "timezone": "CET",
+          "end": 1796229000,
+          "start": 1796198400,
+          "gmtoffset": 3600
+        },
+        "post": {
+          "timezone": "CET",
+          "end": 1796239800,
+          "start": 1796229000,
+          "gmtoffset": 3600
+        }
+      },
+      "dataGranularity": "1d",
+      "range": "1d",
+      "validRanges": [
+        "1d",
+        "5d",
+        "1mo",
+        "3mo",
+        "6mo",
+        "1y",
+        "2y",
+        "5y",
+        "10y",
+        "ytd",
+        "max"
+      ]
+    },
+    "timestamp": [
+      1796142962
+    ],
+    "indicators": {
+      "quote": [
+        {
+          "low": [
+            112.0199966430664
+          ],
+          "close": [
+            112.80000305175781
+          ],
+          "volume": [
+            15457
+          ],
+          "open": [
+            112.62000274658203
+          ],
+          "high": [
+            112.83999633789062
+          ]
+        }
+      ],
+      "adjclose": [
+        {
+          "adjclose": [
+            112.80000305175781
+          ]
+        }
+      ]
+    }
+  }
+}

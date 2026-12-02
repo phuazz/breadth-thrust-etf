@@ -1,22 +1,22 @@
 {
   "etf": "EXH9",
-  "computed_at_utc": "2026-12-01T01:48:06.040466+00:00",
+  "computed_at_utc": "2026-12-02T02:06:07.810977+00:00",
   "constituents_source": "data\\constituents_exh9.json",
   "trading_calendar": "XETR",
   "start_date": "2018-01-05",
-  "end_date": "2026-11-27",
+  "end_date": "2026-11-30",
   "tail_cap": {
-    "capped_at": "2026-11-27",
-    "venue_last_completed": "2026-11-30",
-    "constituents_priced_to": "2026-11-27",
+    "capped_at": "2026-11-30",
+    "venue_last_completed": "2026-12-01",
+    "constituents_priced_to": "2026-11-30",
     "roster_end_friday": "2026-11-27",
     "vendor_probe": {
-      "checked_at_utc": "2026-12-01T01:47:36+00:00",
+      "checked_at_utc": "2026-12-02T02:05:35+00:00",
       "probe": "yfinance single-ticker history",
-      "last_populated": "2026-11-27",
+      "last_populated": "2026-11-30",
       "rows": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "roster_held": 29,
           "roster_priced": 0,
           "live_unpriced": 29,
@@ -33,17 +33,17 @@
         }
       ],
       "dropped": [
-        "2026-11-30"
+        "2026-12-01"
       ]
     }
   },
   "tail_verification": {
-    "checked_at_utc": "2026-12-01T01:47:36+00:00",
+    "checked_at_utc": "2026-12-02T02:05:35+00:00",
     "probe": "yfinance single-ticker history",
-    "last_populated": "2026-11-27",
+    "last_populated": "2026-11-30",
     "rows": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "roster_held": 29,
         "roster_priced": 0,
         "live_unpriced": 29,
@@ -60,7 +60,7 @@
       }
     ],
     "dropped": [
-      "2026-11-30"
+      "2026-12-01"
     ]
   },
   "tail_from_norgate": null,
@@ -73,46 +73,46 @@
     "roster_endpoint_status": "ok",
     "roster_staleness": "fresh",
     "requested_price_source": "auto",
-    "required_price_session": "2026-11-30",
-    "panel_through": "2026-11-27",
+    "required_price_session": "2026-12-01",
+    "panel_through": "2026-11-30",
     "panel_current": false,
     "n_active": 29,
     "n_priced_through_required": 0,
     "no_price_history": [],
     "behind_required_session": {
-      "A2A.MI": "2026-11-27",
-      "BKW.SW": "2026-11-27",
-      "CNA.L": "2026-11-27",
-      "DRX.L": "2026-11-27",
-      "EDP.LS": "2026-11-27",
-      "EDPR.LS": "2026-11-27",
-      "ELE.MC": "2026-11-27",
-      "ELI.BR": "2026-11-27",
-      "ENEL.MI": "2026-11-27",
-      "ENGI.PA": "2026-11-27",
-      "EOAN.DE": "2026-11-27",
-      "FORTUM.HE": "2026-11-27",
-      "HER.MI": "2026-11-27",
-      "IBE.MC": "2026-11-27",
-      "IG.MI": "2026-11-27",
-      "MTLN.AT": "2026-11-27",
-      "NG.L": "2026-11-27",
-      "NTGY.MC": "2026-11-27",
-      "ORSTED.CO": "2026-11-27",
-      "PNN.L": "2026-11-27",
-      "PPC.AT": "2026-11-27",
-      "RED.MC": "2026-11-27",
-      "RWE.DE": "2026-11-27",
-      "SSE.L": "2026-11-27",
-      "SVT.L": "2026-11-27",
-      "TRN.MI": "2026-11-27",
-      "UU.L": "2026-11-27",
-      "VER.VI": "2026-11-27",
-      "VIE.PA": "2026-11-27"
+      "A2A.MI": "2026-11-30",
+      "BKW.SW": "2026-11-30",
+      "CNA.L": "2026-11-30",
+      "DRX.L": "2026-11-30",
+      "EDP.LS": "2026-11-30",
+      "EDPR.LS": "2026-11-30",
+      "ELE.MC": "2026-11-30",
+      "ELI.BR": "2026-11-30",
+      "ENEL.MI": "2026-11-30",
+      "ENGI.PA": "2026-11-30",
+      "EOAN.DE": "2026-11-30",
+      "FORTUM.HE": "2026-11-30",
+      "HER.MI": "2026-11-30",
+      "IBE.MC": "2026-11-30",
+      "IG.MI": "2026-11-30",
+      "MTLN.AT": "2026-11-30",
+      "NG.L": "2026-11-30",
+      "NTGY.MC": "2026-11-30",
+      "ORSTED.CO": "2026-11-30",
+      "PNN.L": "2026-11-30",
+      "PPC.AT": "2026-11-30",
+      "RED.MC": "2026-11-30",
+      "RWE.DE": "2026-11-30",
+      "SSE.L": "2026-11-30",
+      "SVT.L": "2026-11-30",
+      "TRN.MI": "2026-11-30",
+      "UU.L": "2026-11-30",
+      "VER.VI": "2026-11-30",
+      "VIE.PA": "2026-11-30"
     },
     "note": "Availability of active constituents; breadth coverage rules are unchanged."
   },
-  "n_trading_days": 2260,
+  "n_trading_days": 2261,
   "n_signals": 63,
   "first_eligible_signal_date": "2019-01-08",
   "config": {
@@ -138,7 +138,7 @@
     "tickers_with_any_yf_data": 37,
     "tickers_with_no_yf_data": 24,
     "max_missing_constituent_pct": 0.4137931034482759,
-    "mean_missing_constituent_pct": 0.10003720818337845,
+    "mean_missing_constituent_pct": 0.09999296350925932,
     "first_date_below_10pct_missing": "2022-06-17",
     "note": "24 of 61 historical constituents have no yfinance price history (delisted or acquired names, plus identifiers yfinance does not resolve \u2014 e.g. 1767756D, 2689012D.L, DIEDR.LS, DIEDS.LS, DIEDT.LS, DIEDU.LS, ECV.DE, EDF.PA). They are dropped from both numerator and denominator, which biases breadth toward survivors until a delisted-price source is integrated. Daily n_with_price vs n_constituents lets Step 3 quarantine suspect periods."
   },
@@ -3305,7 +3305,8 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ],
     "n_constituents": [
       29,
@@ -5567,6 +5568,7 @@
       29,
       29,
       29,
+      29,
       29
     ],
     "n_with_price": [
@@ -7808,6 +7810,7 @@
       30,
       29,
       27,
+      29,
       29,
       29,
       29,
@@ -10091,6 +10094,7 @@
       29,
       29,
       29,
+      29,
       29
     ],
     "n_with_ma50": [
@@ -12332,6 +12336,7 @@
       28,
       29,
       27,
+      29,
       29,
       29,
       29,
@@ -14615,6 +14620,7 @@
       29,
       29,
       29,
+      29,
       29
     ],
     "rsi_breadth": [
@@ -16873,6 +16879,7 @@
       0.034483,
       0.0,
       0.0,
+      0.034483,
       0.034483,
       0.034483,
       0.034483,
@@ -19139,6 +19146,7 @@
       0.724138,
       0.689655,
       0.758621,
+      0.758621,
       0.758621
     ],
     "highs_breadth": [
@@ -21401,6 +21409,7 @@
       0.034483,
       0.034483,
       0.068966,
+      0.103448,
       0.103448
     ],
     "rsi_breadth_z": [
@@ -23663,7 +23672,8 @@
       -0.285214,
       -0.285146,
       -0.285078,
-      -0.28501
+      -0.28501,
+      -0.284942
     ],
     "ma_breadth_z": [
       null,
@@ -25925,7 +25935,8 @@
       0.538835,
       0.406396,
       0.67091,
-      0.670694
+      0.670694,
+      0.670479
     ],
     "highs_breadth_z": [
       null,
@@ -28187,7 +28198,8 @@
       -0.479297,
       -0.479166,
       -0.201978,
-      0.075185
+      0.075185,
+      0.075168
     ],
     "composite_z": [
       null,
@@ -30449,7 +30461,8 @@
       -0.075226,
       -0.119306,
       0.061285,
-      0.153623
+      0.153623,
+      0.153569
     ],
     "composite_p90": [
       null,
@@ -32711,7 +32724,8 @@
       1.220369,
       1.220051,
       1.219734,
-      1.219416
+      1.219416,
+      1.219098
     ],
     "composite_p10": [
       null,
@@ -34973,7 +34987,8 @@
       -0.876696,
       -0.876616,
       -0.876535,
-      -0.876455
+      -0.876455,
+      -0.876374
     ],
     "rsi_p90": [
       null,
@@ -37220,6 +37235,7 @@
       0.185185,
       0.185185,
       0.197037,
+      0.2,
       0.2,
       0.2,
       0.2,
@@ -39497,6 +39513,7 @@
       0.26087,
       0.26087,
       0.26087,
+      0.26087,
       0.26087
     ],
     "rsi_trigger": [
@@ -41759,6 +41776,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "ma_zweig_trigger": [
@@ -44011,6 +44029,7 @@
       1,
       1,
       1,
+      0,
       0,
       0,
       0,
@@ -46283,6 +46302,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "trigger_count": [
@@ -48536,6 +48556,7 @@
       1,
       3,
       2,
+      0,
       0,
       0,
       0,
@@ -50807,6 +50828,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "composite_crosses_p90": [
@@ -53069,6 +53091,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "signal_eligible": [
@@ -53324,6 +53347,7 @@
       0,
       0,
       0,
+      1,
       1,
       1,
       1,
@@ -57583,6 +57607,7 @@
       0,
       0,
       1,
+      0,
       0,
       0,
       0,
