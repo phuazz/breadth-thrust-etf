@@ -1,5 +1,5 @@
 {
-  "computed_at_utc": "2026-12-03 21:03 UTC",
+  "computed_at_utc": "2026-12-04 10:43 UTC",
   "deployed_key": "blend_35_35_10_20_gated_eem_tilted",
   "anchor_date": "2026-12-01",
   "anchor_equity": 2.775033,
@@ -28,7 +28,7 @@
   ],
   "live_equity": [
     2.792534,
-    2.787532
+    2.789057
   ],
   "deployed_series_end": "2026-12-03",
   "sleeve_extensions": {
@@ -50,7 +50,7 @@
       ],
       "equity": [
         3.210578,
-        3.197464
+        3.197935
       ]
     },
     "strategy_b": {
@@ -67,7 +67,7 @@
       ],
       "equity": [
         2.101663,
-        2.103022
+        2.103071
       ]
     },
     "strategy_c": {
@@ -99,7 +99,7 @@
       ],
       "equity": [
         3.32793,
-        3.318529
+        3.32659
       ]
     }
   },
