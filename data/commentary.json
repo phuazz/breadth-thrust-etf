@@ -1,5 +1,5 @@
 {
-  "computed_at_utc": "2026-12-05T03:50:05+00:00",
+  "computed_at_utc": "2026-12-05T04:26:30+00:00",
   "as_of": "2026-12-04",
   "next_fill": {
     "summary": "9 moves at the next fill (NYSE Mon 7 Dec 2026, XETR Mon 7 Dec 2026), ranked on the Fri 4 Dec 2026 close; one-way turnover 9.82% of NAV; 1 new name; 1 exit. Signals compared with the previous decision close.",
@@ -432,7 +432,7 @@
       }
     ],
     "holds": [
-      "Sleeve D is held and its book is unchanged: signal reaches 2026-11-30 but the last completed XETR session is 2026-12-04 \u2014 ranking now would use an earlier session."
+      "Sleeve D is held and its book is unchanged: signal reaches 2026-12-03 but the last completed XETR session is 2026-12-04 \u2014 ranking now would use an earlier session."
     ],
     "notes": [],
     "decision_session": "2026-12-04",
@@ -442,12 +442,12 @@
     }
   },
   "week": {
-    "text": "Week Fri 27 Nov 2026 close \u2192 Fri 4 Dec 2026 close: the blend returned +0.22% against SPY -0.03%. By sleeve: Sleeve D +0.11pp (+0.54% at 20% of NAV), Sleeve B +0.08pp (+0.23% at 35% of NAV), Sleeve A -0.01pp (-0.04% at 35% of NAV), Sleeve C -0.02pp (-0.15% at 10% of NAV). Largest contributors: EXH4.DE (STOXX Europe 600 Industrial Goods & Services) +0.22pp (+3.6% at 6.0%); EXH9.DE (STOXX Europe 600 Utilities) +0.18pp (+2.7% at 6.8%); XLP (iShares S&P 500 Consumer Staples) +0.15pp (+1.5% at 9.8%). Largest detractors: XLF (iShares S&P 500 Financials) -0.04pp (-0.7% at 5.1%); SPY (iShares Core S&P 500) -0.02pp (-0.7% at 2.5%); SHY (iShares 1-3y US Treasury (sleeve cash floor)) -0.01pp (-0.0% at 25.0%). Holding contributions are weight \u00d7 return from the Mon 30 Nov 2026 close to the Fri 4 Dec 2026 close, 14 of 14 holdings priced from the one-year price panel. Regime RISK_ON since Tue 14 Apr 2026, S&P 500 breadth 64.1% above the 50-day average (-0.4pp on the week).",
+    "text": "Week Fri 27 Nov 2026 close \u2192 Fri 4 Dec 2026 close: the blend returned +0.22% against SPY -0.03%. By sleeve: Sleeve D +0.17pp (+0.83% at 20% of NAV), Sleeve B +0.08pp (+0.23% at 35% of NAV), Sleeve A -0.01pp (-0.04% at 35% of NAV), Sleeve C -0.02pp (-0.15% at 10% of NAV). Largest contributors: EXH4.DE (STOXX Europe 600 Industrial Goods & Services) +0.22pp (+3.6% at 6.0%); EXH9.DE (STOXX Europe 600 Utilities) +0.18pp (+2.7% at 6.8%); XLP (iShares S&P 500 Consumer Staples) +0.15pp (+1.5% at 9.8%). Largest detractors: XLF (iShares S&P 500 Financials) -0.04pp (-0.7% at 5.1%); SPY (iShares Core S&P 500) -0.02pp (-0.7% at 2.5%); SHY (iShares 1-3y US Treasury (sleeve cash floor)) -0.01pp (-0.0% at 25.0%). Holding contributions are weight \u00d7 return from the Mon 30 Nov 2026 close to the Fri 4 Dec 2026 close, 14 of 14 holdings priced from the one-year price panel. Regime RISK_ON since Tue 14 Apr 2026, S&P 500 breadth 64.1% above the 50-day average (-0.4pp on the week).",
     "headline": "Blend +0.22% \u00b7 SPY -0.03% \u00b7 Fri 27 Nov 2026 \u2192 Fri 4 Dec 2026 close",
     "lines": [
       {
         "label": "By sleeve",
-        "text": "D +0.11pp (+0.5% on 20%) \u00b7 B +0.08pp (+0.2% on 35%) \u00b7 A -0.01pp (-0.0% on 35%) \u00b7 C -0.02pp (-0.2% on 10%)"
+        "text": "D +0.17pp (+0.8% on 20%) \u00b7 B +0.08pp (+0.2% on 35%) \u00b7 A -0.01pp (-0.0% on 35%) \u00b7 C -0.02pp (-0.2% on 10%)"
       },
       {
         "label": "Helped",
@@ -465,7 +465,7 @@
     "basis": "Holding contributions are weight \u00d7 return from the Mon 30 Nov 2026 close to the Fri 4 Dec 2026 close, 14 of 14 holdings priced from the one-year price panel.",
     "start": "2026-11-27",
     "end": "2026-12-04",
-    "blend_return": 0.0022062762517471857,
+    "blend_return": 0.002179741349790154,
     "spy_return": -0.00027461211039392364,
     "holdings": [
       {
