@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-05T03:04:20+00:00",
+  "built_at_utc": "2026-12-05T04:42:01+00:00",
   "as_of": "2026-12-04",
   "as_of_modal": "2026-12-04",
   "as_of_modal_share": "54/54",
@@ -10,7 +10,7 @@
     "US": "2026-12-04"
   },
   "etf_layer_observed_at": "2026-12-05",
-  "breadth_panel_as_of": "2026-12-01",
+  "breadth_panel_as_of": "2026-12-04",
   "n_rows": 54,
   "benchmark": "SPY",
   "percentile_window": 504,
@@ -20,21 +20,21 @@
     {
       "kind": "breadth_gate",
       "state": "RISK_ON",
-      "value": 0.6275,
-      "label": "Breadth gate \u00b7 RISK_ON (SPX breadth 63%)",
+      "value": 0.6414,
+      "label": "Breadth gate \u00b7 RISK_ON (SPX breadth 64%)",
       "since": "2026-04-14",
       "thresholds": {
         "off": 0.2,
         "on": 0.5
       },
-      "as_of": "2026-12-01"
+      "as_of": "2026-12-04"
     },
     {
       "kind": "em_tilt",
       "state": "OFF",
       "stale": false,
       "label": "EM tilt \u00b7 EM_TILT_OFF",
-      "as_of": "2026-12-01"
+      "as_of": "2026-12-04"
     }
   ],
   "alerts": [
@@ -2304,7 +2304,7 @@
     "failures": [],
     "stale": [],
     "notes": [
-      "ETF layer observed 2026-12-05, prices as of 2026-12-04",
+      "snapshots not refreshed this run (--skip-snapshots)",
       "naive-recompute check passed on CIBR, COPX, CQQQ"
     ],
     "stale_threshold_sessions": 3
