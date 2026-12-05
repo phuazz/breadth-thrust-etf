@@ -1,6 +1,6 @@
 {
   "etf": "EXV3",
-  "computed_at_utc": "2026-12-05T05:06:23.045694+00:00",
+  "computed_at_utc": "2026-12-05T06:03:06.003488+00:00",
   "constituents_source": "data\\constituents_exv3.json",
   "trading_calendar": "XETR",
   "start_date": "2018-01-05",
@@ -11,7 +11,7 @@
     "constituents_priced_to": "2026-12-03",
     "roster_end_friday": "2026-12-04",
     "vendor_probe": {
-      "checked_at_utc": "2026-12-05T05:05:43+00:00",
+      "checked_at_utc": "2026-12-05T06:02:47+00:00",
       "probe": "yfinance single-ticker history",
       "last_populated": "2026-12-03",
       "rows": [
@@ -114,7 +114,7 @@
     }
   },
   "tail_verification": {
-    "checked_at_utc": "2026-12-05T05:05:43+00:00",
+    "checked_at_utc": "2026-12-05T06:02:47+00:00",
     "probe": "yfinance single-ticker history",
     "last_populated": "2026-12-03",
     "rows": [
