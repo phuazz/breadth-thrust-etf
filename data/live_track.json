@@ -1,26 +1,26 @@
 {
-  "computed_at_utc": "2026-12-05 02:58 UTC",
+  "computed_at_utc": "2026-12-05 03:49 UTC",
   "deployed_key": "blend_35_35_10_20_gated_eem_tilted",
   "anchor_date": "2026-12-01",
-  "anchor_equity": 2.775033,
+  "anchor_equity": 2.775888,
   "regime_state": "RISK_ON",
   "eem_tilt_active": false,
   "eem_tilt_signal_as_of": "2026-12-01",
   "eem_tilt_signal_stale": false,
   "effective_weights": {
     "SHY": 0.350005,
-    "IUHC": 0.11746,
-    "IUCS": 0.09842,
+    "IUHC": 0.116655,
+    "IUCS": 0.09772,
     "VNQ": 0.07728,
     "EXV1": 0.0719,
     "EXH9": 0.06778,
     "EXH3": 0.06032,
-    "IUFS": 0.05019,
-    "IUCD": 0.030065,
-    "IUUS": 0.02786,
-    "CSP1": 0.024815,
+    "IUFS": 0.05103,
+    "IUCD": 0.031255,
+    "IUUS": 0.027475,
+    "CSP1": 0.024955,
     "IJR": 0.022715,
-    "IUIS": 0.00119
+    "IUIS": 0.00091
   },
   "live_dates": [
     "2026-12-02",
@@ -28,23 +28,23 @@
     "2026-12-04"
   ],
   "live_equity": [
-    2.792534,
-    2.789057,
-    2.794333
+    2.793327,
+    2.789813,
+    2.795015
   ],
   "deployed_series_end": "2026-12-04",
   "sleeve_extensions": {
     "strategy_a": {
       "anchor_date": "2026-12-01",
-      "anchor_equity": 3.1749,
+      "anchor_equity": 3.1772,
       "weights": {
-        "IUHC": 0.3356,
-        "IUCS": 0.2812,
-        "IUFS": 0.1434,
-        "IUCD": 0.0859,
-        "IUUS": 0.0796,
-        "CSP1": 0.0709,
-        "IUIS": 0.0034
+        "IUHC": 0.3333,
+        "IUCS": 0.2792,
+        "IUFS": 0.1458,
+        "IUCD": 0.0893,
+        "IUUS": 0.0785,
+        "CSP1": 0.0713,
+        "IUIS": 0.0026
       },
       "dates": [
         "2026-12-02",
@@ -52,9 +52,9 @@
         "2026-12-04"
       ],
       "equity": [
-        3.210578,
-        3.197935,
-        3.215953
+        3.212683,
+        3.199915,
+        3.217698
       ]
     },
     "strategy_b": {

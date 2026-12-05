@@ -1,46 +1,66 @@
 {
-  "anchor": "2026-11-27",
-  "model_as_of": "2026-11-24",
+  "anchor": "2026-12-04",
+  "model_as_of": "2026-12-01",
   "lines": [
     {
       "sleeve": "A",
+      "etf": "IUIS",
+      "held": 0.0011899999999999999
+    },
+    {
+      "sleeve": "A",
       "etf": "IUCS",
-      "held": 0.13489
-    },
-    {
-      "sleeve": "A",
-      "etf": "IUCD",
-      "held": 0.01386
-    },
-    {
-      "sleeve": "A",
-      "etf": "IUFS",
-      "held": 0.033075
-    },
-    {
-      "sleeve": "A",
-      "etf": "IUHC",
-      "held": 0.14168
-    },
-    {
-      "sleeve": "A",
-      "etf": "CSP1",
-      "held": 0.01673
+      "held": 0.09842
     },
     {
       "sleeve": "A",
       "etf": "IUUS",
-      "held": 0.009765
+      "held": 0.02786
+    },
+    {
+      "sleeve": "A",
+      "etf": "IUFS",
+      "held": 0.05019
+    },
+    {
+      "sleeve": "A",
+      "etf": "CSP1",
+      "held": 0.024815
+    },
+    {
+      "sleeve": "A",
+      "etf": "IUHC",
+      "held": 0.11746
+    },
+    {
+      "sleeve": "A",
+      "etf": "IUCD",
+      "held": 0.030064999999999998
     },
     {
       "sleeve": "B",
       "etf": "SHY",
-      "held": 0.35
+      "held": 0.250005
+    },
+    {
+      "sleeve": "B",
+      "etf": "SPY",
+      "held": 0.0
+    },
+    {
+      "sleeve": "B",
+      "etf": "IJR",
+      "held": 0.022715
+    },
+    {
+      "sleeve": "B",
+      "etf": "DBC",
+      "held": 0.0
     },
     {
       "sleeve": "B",
       "etf": "VNQ",
-      "held": 0.0
+      "held": 0.07727999999999999
     },
     {
       "sleeve": "C",
@@ -49,23 +69,18 @@
     },
     {
       "sleeve": "D",
-      "etf": "EXH1",
-      "held": 0.05654000000000001
-    },
-    {
-      "sleeve": "D",
-      "etf": "EXH3",
-      "held": 0.0
+      "etf": "EXV1",
+      "held": 0.0719
     },
     {
       "sleeve": "D",
       "etf": "EXH9",
-      "held": 0.06398000000000001
+      "held": 0.06777999999999999
     },
     {
       "sleeve": "D",
-      "etf": "EXV1",
-      "held": 0.07948
+      "etf": "EXH3",
+      "held": 0.06032
     }
   ],
   "basis": "existing model-held positions; not broker execution confirmation",
