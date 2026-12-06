@@ -33,7 +33,7 @@ jobs:
           secure: true
           username: ${{ secrets.GMAIL_USER }}
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
-          subject: '[SMOKE] Alert mail path OK'
+          subject: '[Breadth ETF Core] [SMOKE] Alert mail path OK'
           to: ${{ secrets.GMAIL_USER }}
           from: 'Dashboard Ops <${{ secrets.GMAIL_USER }}>'
           body: |

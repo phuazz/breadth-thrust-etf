@@ -457,7 +457,7 @@ def _email(subject: str, body: str, log) -> str:
         return run_status.UNCONFIGURED
     try:
         msg = MIMEText(body)
-        msg["Subject"] = subject
+        msg["Subject"] = f"[Breadth ETF Core] {subject}"
         msg["From"] = f"Scheduled Refresh <{user}>"
         msg["To"] = user
         with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:

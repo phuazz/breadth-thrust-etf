@@ -44,7 +44,7 @@ def test_revision_is_labelled_and_leaves_the_original_receipt_intact(tmp_path, m
     before = cr.read(tmp_path / sender.LEDGER)["anchors"][release["anchor"]]
     sent = deliver(tmp_path)
     assert len(sent) == 1
-    assert sent[0]["subject"].startswith("Revised presentation - same portfolio instructions")
+    assert sent[0]["subject"].startswith("[Breadth ETF Core] Revised presentation - same portfolio instructions")
     assert "changes the presentation only" in sent[0]["html"]
     assert "not a second set of orders" in sent[0]["html"]
     assert sent[0]["release_identity"] == release["identity"]

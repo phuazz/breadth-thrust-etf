@@ -146,7 +146,7 @@ jobs:
           secure: true
           username: ${{ secrets.GMAIL_USER }}
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
-          subject: ${{ steps.policy.outputs.subject || format('[WARN] Vendor RETRACTED a settled bar - {0}', steps.guard.outputs.retracted_summary) }}
+          subject: "[Breadth ETF Core] ${{ steps.policy.outputs.subject || format('[WARN] Vendor RETRACTED a settled bar - {0}', steps.guard.outputs.retracted_summary) }}"
           # Operator only, never RECIPIENT_EMAIL — the factsheet distribution
           # list does not receive plumbing email.
           to: ${{ secrets.GMAIL_USER }}
@@ -212,7 +212,7 @@ jobs:
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
           to: ${{ secrets.GMAIL_USER }}
           from: Breadth Thrust Bot <${{ secrets.GMAIL_USER }}>
-          subject: '[FAIL] Vendor availability probe — nothing usable recorded'
+          subject: '[Breadth ETF Core] [FAIL] Vendor availability probe — nothing usable recorded'
           body: |
             The scheduled vendor-availability probe failed.
 

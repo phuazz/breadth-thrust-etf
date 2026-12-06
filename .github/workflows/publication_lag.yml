@@ -113,7 +113,7 @@ jobs:
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
           to: ${{ secrets.GMAIL_USER }}
           from: Breadth Thrust Bot <${{ secrets.GMAIL_USER }}>
-          subject: '[FAIL] Publication lag probe — no usable observation recorded'
+          subject: '[Breadth ETF Core] [FAIL] Publication lag probe — no usable observation recorded'
           body: |
             The scheduled publication-lag probe failed.
 

@@ -103,7 +103,7 @@ def prepare(root=ROOT, now=None, reserve=False, committed=False):
     html = render(decision, release)
     wording = email_wording(decision)
     candidate = {"decision": decision, "release_identity": release["identity"],
-        "subject": f"{wording['subject']} · USD Multi-Strategy ETF Portfolio · {release['anchor']}", "html": html,
+        "subject": f"[Breadth ETF Core] {wording['subject']} | {release['anchor']}", "html": html,
         "book_html": render(decision, release, include_unchanged=True), "book": release["book"]}
     candidate["text"] = render_text(decision, release)
     candidate["pdf_base64"] = base64.b64encode(render_pdf(decision, release)).decode("ascii")
@@ -304,7 +304,7 @@ def prepare_revision(root=ROOT, now=None, revision=None, reserve=False, committe
     html = render(decision, release)
     wording = email_wording(decision)
     candidate = {"decision": decision, "release_identity": release["identity"],
-        "subject": f"{wording['subject']} · USD Multi-Strategy ETF Portfolio · {release['anchor']}",
+        "subject": f"[Breadth ETF Core] {wording['subject']} | {release['anchor']}",
         "html": html, "book_html": render(decision, release, include_unchanged=True),
         "book": release["book"]}
     candidate["text"] = render_text(decision, release)
@@ -601,7 +601,7 @@ def prepare_restatement(root=ROOT, now=None, restatement=None, authority=None, r
     html = render(decision, release)
     wording = email_wording(decision)
     candidate = {"decision": decision, "release_identity": release["identity"],
-        "subject": f"{wording['subject']} · USD Multi-Strategy ETF Portfolio · {release['anchor']}",
+        "subject": f"[Breadth ETF Core] {wording['subject']} | {release['anchor']}",
         "html": html, "book_html": render(decision, release, include_unchanged=True),
         "book": release["book"]}
     candidate["text"] = render_text(decision, release)

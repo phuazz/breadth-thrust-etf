@@ -86,7 +86,7 @@ jobs:
           secure: true
           username: ${{ secrets.GMAIL_USER }}
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
-          subject: ${{ steps.check.outputs.subject }}
+          subject: "[Breadth ETF Core] ${{ steps.check.outputs.subject }}"
           to: ${{ secrets.GMAIL_USER }}
           from: 'Dashboard Ops <${{ secrets.GMAIL_USER }}>'
           body: file://${{ steps.check.outputs.body_path }}
@@ -101,7 +101,7 @@ jobs:
           secure: true
           username: ${{ secrets.GMAIL_USER }}
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
-          subject: '[FAIL] Post-fill miss alert did not complete'
+          subject: '[Breadth ETF Core] [FAIL] Post-fill miss alert did not complete'
           to: ${{ secrets.GMAIL_USER }}
           from: 'Dashboard Ops <${{ secrets.GMAIL_USER }}>'
           body: |

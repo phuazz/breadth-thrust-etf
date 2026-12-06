@@ -96,7 +96,7 @@ jobs:
           secure: true
           username: ${{ secrets.GMAIL_USER }}
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
-          subject: '[ACTION REQUIRED] Component factsheet delivery'
+          subject: '[Breadth ETF Core] [ACTION REQUIRED] Component factsheet delivery'
           to: ${{ secrets.GMAIL_USER }}
           from: Dashboard Ops
           body: |

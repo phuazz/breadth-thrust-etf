@@ -73,7 +73,7 @@ jobs:
           secure: true
           username: ${{ secrets.GMAIL_USER }}
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
-          subject: '[${{ steps.pretrade.outputs.tag || ''DATA-ERROR'' }}] Next fill — ${{ steps.pretrade.outputs.summary || ''checker did not produce a result'' }}'
+          subject: '[Breadth ETF Core] [${{ steps.pretrade.outputs.tag || ''DATA-ERROR'' }}] Next fill — ${{ steps.pretrade.outputs.summary || ''checker did not produce a result'' }}'
           # Operator only, NOT RECIPIENT_EMAIL — the factsheet distribution
           # list must not receive plumbing email.
           to: ${{ secrets.GMAIL_USER }}

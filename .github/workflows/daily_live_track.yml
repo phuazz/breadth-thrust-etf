@@ -123,7 +123,7 @@ jobs:
           secure: true
           username: ${{ secrets.GMAIL_USER }}
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
-          subject: '[${{ steps.headroom.outputs.tag }}] Dashboard freshness — ${{ steps.headroom.outputs.summary }}'
+          subject: '[Breadth ETF Core] [${{ steps.headroom.outputs.tag }}] Dashboard freshness — ${{ steps.headroom.outputs.summary }}'
           # Ops alerts go to the operator only, NOT RECIPIENT_EMAIL — the
           # factsheet distribution list should not receive plumbing email.
           to: ${{ secrets.GMAIL_USER }}
@@ -170,7 +170,7 @@ jobs:
           secure: true
           username: ${{ secrets.GMAIL_USER }}
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
-          subject: '[WARN] Capture lag — ${{ steps.capture.outputs.summary }}'
+          subject: '[Breadth ETF Core] [WARN] Capture lag — ${{ steps.capture.outputs.summary }}'
           to: ${{ secrets.GMAIL_USER }}
           from: 'Dashboard Ops <${{ secrets.GMAIL_USER }}>'
           body: |
@@ -412,7 +412,7 @@ jobs:
           secure: true
           username: ${{ secrets.GMAIL_USER }}
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
-          subject: '[FAIL] Daily live track did not publish — dashboard frozen at last as-of'
+          subject: '[Breadth ETF Core] [FAIL] Daily live track did not publish — dashboard frozen at last as-of'
           to: ${{ secrets.GMAIL_USER }}
           from: 'Dashboard Ops <${{ secrets.GMAIL_USER }}>'
           body: |

@@ -120,7 +120,7 @@ jobs:
           secure: true
           username: ${{ secrets.GMAIL_USER }}
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
-          subject: '[ALERT] Universe monitor — a held line delisted, or a guard fired'
+          subject: '[Breadth ETF Core] [ALERT] Universe monitor — a held line delisted, or a guard fired'
           # Operator only. This is a research monitor with no distribution list.
           to: ${{ secrets.GMAIL_USER }}
           from: ${{ secrets.GMAIL_USER }}

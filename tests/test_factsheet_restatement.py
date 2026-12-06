@@ -289,7 +289,7 @@ def test_a_confirmed_restatement_records_its_receipt_and_moves_the_identities(tm
     before = settle(tmp_path, prior)
     sent = deliver(tmp_path, prior)
     assert len(sent) == 1
-    assert sent[0]["subject"].startswith("Restated instruction - supersedes this week's factsheet")
+    assert sent[0]["subject"].startswith("[Breadth ETF Core] Restated instruction - supersedes this week's factsheet")
     state = cr.read(tmp_path / sender.LEDGER)["anchors"][prior["anchor"]]
     receipt = state["restatements"][RESTATEMENT]
     assert receipt["authority"] == AUTHORITY
