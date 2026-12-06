@@ -1,5 +1,5 @@
 {
- "computed_at_utc": "2026-12-05T07:12:17.759384+00:00",
+ "computed_at_utc": "2026-12-06T01:11:35.051118+00:00",
  "as_of": "2026-12-04",
  "overlay_decision": {
   "as_of": "2026-12-04",
@@ -22,7 +22,7 @@
  },
  "rounding_residual_nav": 0.0,
  "executed": false,
- "targets_final": false,
+ "targets_final": true,
  "core_holds_repairable": [],
  "next_fill": {
   "by_venue": {
@@ -261,23 +261,23 @@
   {
    "sleeve": "D",
    "venue": "XETR",
-   "status": "HOLD",
-   "reason": "signal reaches 2026-12-03 but the last completed XETR session is 2026-12-04 \u2014 ranking now would use an earlier session",
-   "decision_session": "2026-12-03",
+   "status": "READY",
+   "reason": null,
+   "decision_session": "2026-12-04",
    "last_completed_session": "2026-12-04",
    "weights": {
-    "EXH9": 0.370563,
-    "EXV1": 0.315236,
-    "EXH3": 0.314201
+    "EXH9": 0.376881,
+    "EXH3": 0.324561,
+    "EXV1": 0.298558
    },
    "signal_kind": "breadth",
    "top_k": 3,
    "signals": {
-    "EXV1": 0.6806,
+    "EXV1": 0.6111,
     "EXH1": 0.5758,
-    "EXV3": 0.5472,
-    "EXH3": 0.6783,
-    "EXH9": 0.8
+    "EXV3": 0.5849,
+    "EXH3": 0.6643,
+    "EXH9": 0.7714
    },
    "signals_prev": {
     "EXV1": 0.6667,
@@ -417,35 +417,32 @@
    "sleeve": "D",
    "etf": "EXV1",
    "traded": "EXV1",
-   "within": 0.3595,
-   "target": 0.0719,
+   "within": 0.298558,
+   "target": 0.059711600000000004,
    "held": 0.0719,
-   "risk_adjustment": false,
-   "status": "HOLD",
-   "delta": 0.0
+   "status": "READY",
+   "delta": -0.012188400000000002
   },
   {
    "sleeve": "D",
    "etf": "EXH9",
    "traded": "EXH9",
-   "within": 0.3388999999999999,
-   "target": 0.06777999999999999,
+   "within": 0.376881,
+   "target": 0.0753762,
    "held": 0.06777999999999999,
-   "risk_adjustment": false,
-   "status": "HOLD",
-   "delta": 0.0
+   "status": "READY",
+   "delta": 0.007596200000000011
   },
   {
    "sleeve": "D",
    "etf": "EXH3",
    "traded": "EXH4",
-   "within": 0.3016,
-   "target": 0.06032,
+   "within": 0.324561,
+   "target": 0.0649122,
    "held": 0.06032,
-   "risk_adjustment": false,
-   "status": "HOLD",
-   "delta": 0.0
+   "status": "READY",
+   "delta": 0.004592200000000005
   }
  ],
- "one_way_turnover": 0.09823449999999999
+ "one_way_turnover": 0.11042289999999999
 }

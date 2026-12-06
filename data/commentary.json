@@ -1,8 +1,8 @@
 {
-  "computed_at_utc": "2026-12-05T07:12:25+00:00",
+  "computed_at_utc": "2026-12-06T01:11:39+00:00",
   "as_of": "2026-12-04",
   "next_fill": {
-    "summary": "9 moves at the next fill (NYSE Mon 7 Dec 2026, XETR Mon 7 Dec 2026), ranked on the Fri 4 Dec 2026 close; one-way turnover 9.82% of NAV; 1 new name; 1 exit. Signals compared with the previous decision close.",
+    "summary": "12 moves at the next fill (NYSE Mon 7 Dec 2026, XETR Mon 7 Dec 2026), ranked on the Fri 4 Dec 2026 close; one-way turnover 11.04% of NAV; 1 new name; 1 exit. Signals compared with the previous decision close.",
     "moves": [
       {
         "sleeve": "A",
@@ -115,6 +115,28 @@
         "text": "IUCS (iShares S&P 500 Consumer Staples) 9.8% \u2192 7.5% of NAV (-2.3pp): breadth +24.3pp \u2192 +17.3pp against the sector average, rank 2 of 14."
       },
       {
+        "sleeve": "D",
+        "etf": "EXV1",
+        "traded": "EXV1",
+        "name": "STOXX Europe 600 Banks",
+        "action": "TRIM",
+        "held": 0.0719,
+        "target": 0.059711600000000004,
+        "delta": -0.012188400000000002,
+        "signal_now": 0.6111,
+        "signal_prev": 0.6667,
+        "signal_now_fmt": "61.1",
+        "signal_prev_fmt": "66.7",
+        "rank_now": 3,
+        "rank_prev": 1,
+        "n": 5,
+        "cut": null,
+        "cash_proxy": false,
+        "driver": "signal",
+        "signal_kind": "breadth",
+        "text": "EXV1 (STOXX Europe 600 Banks) 7.2% \u2192 6.0% of NAV (-1.2pp): breadth 66.7% \u2192 61.1%, rank 1 \u2192 3 of 5."
+      },
+      {
         "sleeve": "A",
         "etf": "IUMS",
         "traded": "IUMS",
@@ -157,6 +179,50 @@
         "driver": "signal",
         "signal_kind": "breadth_relative",
         "text": "IUHC (iShares S&P 500 Health Care) 11.7% \u2192 10.9% of NAV (-0.8pp): breadth +29.1pp \u2192 +25.1pp against the sector average, rank 1 of 14."
+      },
+      {
+        "sleeve": "D",
+        "etf": "EXH9",
+        "traded": "EXH9",
+        "name": "STOXX Europe 600 Utilities",
+        "action": "ADD",
+        "held": 0.06777999999999999,
+        "target": 0.0753762,
+        "delta": 0.007596200000000011,
+        "signal_now": 0.7714,
+        "signal_prev": 0.6286,
+        "signal_now_fmt": "77.1",
+        "signal_prev_fmt": "62.9",
+        "rank_now": 1,
+        "rank_prev": 2,
+        "n": 5,
+        "cut": null,
+        "cash_proxy": false,
+        "driver": "signal",
+        "signal_kind": "breadth",
+        "text": "EXH9 (STOXX Europe 600 Utilities) 6.8% \u2192 7.5% of NAV (+0.8pp): breadth 62.9% \u2192 77.1%, rank 2 \u2192 1 of 5."
+      },
+      {
+        "sleeve": "D",
+        "etf": "EXH3",
+        "traded": "EXH4",
+        "name": "STOXX Europe 600 Industrial Goods & Services",
+        "action": "ADD",
+        "held": 0.06032,
+        "target": 0.0649122,
+        "delta": 0.004592200000000005,
+        "signal_now": 0.6643,
+        "signal_prev": 0.5594,
+        "signal_now_fmt": "66.4",
+        "signal_prev_fmt": "55.9",
+        "rank_now": 2,
+        "rank_prev": 3,
+        "n": 5,
+        "cut": null,
+        "cash_proxy": false,
+        "driver": "signal",
+        "signal_kind": "breadth",
+        "text": "EXH4 (STOXX Europe 600 Industrial Goods & Services) 6.0% \u2192 6.5% of NAV (+0.5pp): breadth 55.9% \u2192 66.4%, rank 3 \u2192 2 of 5."
       },
       {
         "sleeve": "B",
@@ -429,11 +495,89 @@
             "text": "IJR (S&P 600 (US small)) 2.3% \u2192 1.9% of NAV (-0.4pp): +0.7% \u2192 +0.6% against its 200-day average, rank 2 of 12."
           }
         ]
+      },
+      {
+        "sleeve": "D",
+        "label": "Europe sectors",
+        "signal_kind": "breadth",
+        "signal_unit": "breadth (%)",
+        "signal_desc": "share of constituents above their 200-day average",
+        "top_k": 3,
+        "n": 5,
+        "heading": "Sleeve D \u00b7 Europe sectors \u00b7 ranks 5 on share of constituents above their 200-day average, holds the top 3",
+        "story": "Largest add EXH9 +0.8pp; largest trim EXV1 -1.2pp; 1 smaller resize under 0.5pp of NAV follow the signal.",
+        "gate": null,
+        "moves": [
+          {
+            "sleeve": "D",
+            "etf": "EXV1",
+            "traded": "EXV1",
+            "name": "STOXX Europe 600 Banks",
+            "action": "TRIM",
+            "held": 0.0719,
+            "target": 0.059711600000000004,
+            "delta": -0.012188400000000002,
+            "signal_now": 0.6111,
+            "signal_prev": 0.6667,
+            "signal_now_fmt": "61.1",
+            "signal_prev_fmt": "66.7",
+            "rank_now": 3,
+            "rank_prev": 1,
+            "n": 5,
+            "cut": null,
+            "cash_proxy": false,
+            "driver": "signal",
+            "signal_kind": "breadth",
+            "text": "EXV1 (STOXX Europe 600 Banks) 7.2% \u2192 6.0% of NAV (-1.2pp): breadth 66.7% \u2192 61.1%, rank 1 \u2192 3 of 5."
+          },
+          {
+            "sleeve": "D",
+            "etf": "EXH9",
+            "traded": "EXH9",
+            "name": "STOXX Europe 600 Utilities",
+            "action": "ADD",
+            "held": 0.06777999999999999,
+            "target": 0.0753762,
+            "delta": 0.007596200000000011,
+            "signal_now": 0.7714,
+            "signal_prev": 0.6286,
+            "signal_now_fmt": "77.1",
+            "signal_prev_fmt": "62.9",
+            "rank_now": 1,
+            "rank_prev": 2,
+            "n": 5,
+            "cut": null,
+            "cash_proxy": false,
+            "driver": "signal",
+            "signal_kind": "breadth",
+            "text": "EXH9 (STOXX Europe 600 Utilities) 6.8% \u2192 7.5% of NAV (+0.8pp): breadth 62.9% \u2192 77.1%, rank 2 \u2192 1 of 5."
+          },
+          {
+            "sleeve": "D",
+            "etf": "EXH3",
+            "traded": "EXH4",
+            "name": "STOXX Europe 600 Industrial Goods & Services",
+            "action": "ADD",
+            "held": 0.06032,
+            "target": 0.0649122,
+            "delta": 0.004592200000000005,
+            "signal_now": 0.6643,
+            "signal_prev": 0.5594,
+            "signal_now_fmt": "66.4",
+            "signal_prev_fmt": "55.9",
+            "rank_now": 2,
+            "rank_prev": 3,
+            "n": 5,
+            "cut": null,
+            "cash_proxy": false,
+            "driver": "signal",
+            "signal_kind": "breadth",
+            "text": "EXH4 (STOXX Europe 600 Industrial Goods & Services) 6.0% \u2192 6.5% of NAV (+0.5pp): breadth 55.9% \u2192 66.4%, rank 3 \u2192 2 of 5."
+          }
+        ]
       }
     ],
-    "holds": [
-      "Sleeve D is held and its book is unchanged: signal reaches 2026-12-03 but the last completed XETR session is 2026-12-04 \u2014 ranking now would use an earlier session."
-    ],
+    "holds": [],
     "notes": [],
     "decision_session": "2026-12-04",
     "fill_by_venue": {
@@ -465,7 +609,7 @@
     "basis": "Holding contributions are weight \u00d7 return from the Mon 30 Nov 2026 close to the Fri 4 Dec 2026 close, 14 of 14 holdings priced from the one-year price panel.",
     "start": "2026-11-27",
     "end": "2026-12-04",
-    "blend_return": 0.0021800999188557046,
+    "blend_return": 0.002180102264007555,
     "spy_return": -0.00027461211039392364,
     "holdings": [
       {
