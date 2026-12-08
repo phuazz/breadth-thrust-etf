@@ -1,270 +1,251 @@
 {
- "computed_at_utc": "2026-12-06T01:11:35.051118+00:00",
- "as_of": "2026-12-04",
- "overlay_decision": {
-  "as_of": "2026-12-04",
-  "gate_feed": "norgate-local",
-  "gate_input_date": "2026-12-04",
-  "tilt_input_date": "2026-12-04",
-  "gate_on": false,
-  "tilt_on": false,
-  "weights": {
-   "a": 0.35,
-   "b": 0.35,
-   "c": 0.1,
-   "d": 0.2,
-   "tilt_on": false,
-   "derisk_on": false,
-   "equity_scaler": 1.0,
-   "tilt_nav": 0.0,
-   "shy_overlay": 0.0
-  }
- },
+ "computed_at_utc": "2026-12-08T02:04:59.731381+00:00",
+ "as_of": "2026-12-07",
+ "overlay_decision": null,
  "rounding_residual_nav": 0.0,
  "executed": false,
- "targets_final": true,
+ "targets_final": false,
  "core_holds_repairable": [],
  "next_fill": {
   "by_venue": {
-   "NYSE": "2026-12-07",
-   "XETR": "2026-12-07"
+   "NYSE": "2026-12-14",
+   "XETR": "2026-12-14"
   },
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "venues_agree": true,
   "decision_by_venue": {
-   "NYSE": "2026-12-04",
-   "XETR": "2026-12-04"
+   "NYSE": "2026-12-11",
+   "XETR": "2026-12-11"
   },
-  "decision_session": "2026-12-04"
+  "decision_session": "2026-12-11"
  },
  "sleeves": [
   {
-   "decision_session": "2026-12-04",
-   "decision_session_for_fill": "2026-12-04",
-   "decision_session_prev": "2026-11-27",
-   "fill_date": "2026-12-07",
-   "gate": null,
-   "last_completed_session": "2026-12-04",
+   "sleeve": "A",
+   "venue": "NYSE",
+   "status": "READY",
    "reason": null,
+   "decision_session": "2026-12-07",
+   "last_completed_session": "2026-12-07",
+   "weights": {
+    "IUHC": 0.366442,
+    "IUCS": 0.310205,
+    "IUUS": 0.092653,
+    "CSP1": 0.070588,
+    "IUIS": 0.061914,
+    "IUFS": 0.061208,
+    "IUCD": 0.036989
+   },
    "signal_kind": "breadth_relative",
+   "top_k": 7,
    "signals": {
-    "CNDX": -0.049,
+    "SOXX": -0.3772,
+    "CSP1": 0.0526,
+    "CNDX": -0.031,
+    "IUES": -0.0253,
+    "IUFS": 0.0456,
+    "IUHC": 0.273,
+    "IUIS": 0.0461,
+    "IUCS": 0.2311,
+    "IUCD": 0.0276,
+    "IUUS": 0.069,
+    "IUMS": -0.0126,
+    "IUCM": -0.0994,
+    "IUSP": -0.0563,
+    "IDP6": -0.1432
+   },
+   "signals_prev": {
+    "SOXX": -0.3437,
     "CSP1": 0.0575,
-    "IDP6": -0.1249,
-    "IUCD": 0.0178,
-    "IUCM": -0.2417,
-    "IUCS": 0.1729,
+    "CNDX": -0.049,
     "IUES": -0.0335,
     "IUFS": 0.0398,
     "IUHC": 0.2508,
     "IUIS": 0.0915,
-    "IUMS": 0.0237,
-    "IUSP": -0.0279,
+    "IUCS": 0.1729,
+    "IUCD": 0.0178,
     "IUUS": 0.1667,
-    "SOXX": -0.3437
+    "IUMS": 0.0237,
+    "IUCM": -0.2417,
+    "IUSP": -0.0279,
+    "IDP6": -0.1249
    },
-   "signals_prev": {
-    "CNDX": -0.0289,
-    "CSP1": 0.0621,
-    "IDP6": -0.0936,
-    "IUCD": 0.0779,
-    "IUCM": -0.1772,
-    "IUCS": 0.2435,
-    "IUES": -0.1121,
-    "IUFS": 0.1271,
-    "IUHC": 0.2907,
-    "IUIS": 0.0023,
-    "IUMS": -0.0414,
-    "IUSP": -0.0081,
-    "IUUS": 0.0685,
-    "SOXX": -0.4107
-   },
-   "sleeve": "A",
-   "status": "READY",
-   "top_k": 7,
-   "venue": "NYSE",
-   "weights": {
-    "CSP1": 0.07158,
-    "IUCS": 0.21541,
-    "IUFS": 0.04955,
-    "IUHC": 0.312333,
-    "IUIS": 0.113979,
-    "IUMS": 0.029523,
-    "IUUS": 0.207625
-   }
+   "decision_session_prev": "2026-12-04",
+   "gate": null,
+   "fill_date": "2026-12-14",
+   "decision_session_for_fill": "2026-12-11"
   },
   {
-   "decision_session": "2026-12-04",
-   "decision_session_for_fill": "2026-12-04",
-   "decision_session_prev": "2026-11-27",
-   "fill_date": "2026-12-07",
-   "gate": null,
-   "last_completed_session": "2026-12-04",
+   "sleeve": "B",
+   "venue": "NYSE",
+   "status": "READY",
    "reason": null,
+   "decision_session": "2026-12-07",
+   "last_completed_session": "2026-12-07",
+   "weights": {
+    "SHY": 0.857143,
+    "VNQ": 0.142857
+   },
    "signal_kind": "ma_distance",
+   "top_k": 7,
    "signals": {
-    "DBC": -0.0076,
-    "EFA": -0.0103,
-    "EWJ": -0.0115,
+    "SPY": -0.0157,
+    "IJR": -0.009,
+    "QQQ": -0.059,
+    "EFA": -0.0106,
+    "VGK": -0.0025,
+    "EWJ": -0.025,
+    "VNQ": 0.0238,
     "GLD": -0.1332,
-    "IEF": -0.0084,
+    "DBC": -0.0194,
+    "TLT": -0.0173,
+    "IEF": -0.0073,
+    "TIP": -0.014
+   },
+   "signals_prev": {
+    "SPY": -0.0059,
     "IJR": 0.0064,
     "QQQ": -0.0437,
-    "SPY": -0.0059,
-    "TIP": -0.0155,
-    "TLT": -0.0191,
+    "EFA": -0.0103,
     "VGK": -0.0095,
-    "VNQ": 0.0281
+    "EWJ": -0.0115,
+    "VNQ": 0.0281,
+    "GLD": -0.1332,
+    "DBC": -0.0076,
+    "TLT": -0.0191,
+    "IEF": -0.0084,
+    "TIP": -0.0155
    },
-   "signals_prev": {
-    "DBC": -0.0098,
-    "EFA": -0.0207,
-    "EWJ": -0.0301,
-    "GLD": -0.1706,
-    "IEF": -0.0041,
-    "IJR": 0.0073,
-    "QQQ": -0.0465,
-    "SPY": -0.0036,
-    "TIP": -0.0093,
-    "TLT": -0.0156,
-    "VGK": -0.0138,
-    "VNQ": 0.0249
-   },
-   "sleeve": "B",
-   "status": "READY",
-   "top_k": 7,
-   "venue": "NYSE",
-   "weights": {
-    "IJR": 0.053051,
-    "SHY": 0.714286,
-    "VNQ": 0.232663
-   }
+   "decision_session_prev": "2026-12-04",
+   "gate": null,
+   "fill_date": "2026-12-14",
+   "decision_session_for_fill": "2026-12-11"
   },
   {
-   "decision_session": "2026-12-04",
-   "decision_session_for_fill": "2026-12-04",
-   "decision_session_prev": "2026-11-27",
-   "fill_date": "2026-12-07",
+   "sleeve": "C",
+   "venue": "NYSE",
+   "status": "READY",
+   "reason": null,
+   "decision_session": "2026-12-07",
+   "last_completed_session": "2026-12-07",
+   "weights": {
+    "SHY": 1.0
+   },
+   "signal_kind": "ma_distance",
+   "top_k": 5,
+   "signals": {
+    "ARKK": -0.101,
+    "CIBR": 0.2405,
+    "SKYY": 0.0727,
+    "BOTZ": -0.1658,
+    "BLOK": -0.2524,
+    "ICLN": -0.1943,
+    "TAN": -0.2792,
+    "LIT": -0.2513,
+    "URA": -0.3298,
+    "XBI": 0.1136,
+    "ARKG": 0.1418,
+    "JETS": -0.0168,
+    "GDX": -0.0641,
+    "COPX": -0.2196,
+    "MOO": -0.016,
+    "XME": -0.1884,
+    "WOOD": -0.0859,
+    "REMX": -0.42,
+    "CQQQ": -0.2351,
+    "159801.SZ": -0.1491,
+    "PAVE": -0.0344,
+    "ITA": -0.0438,
+    "BTC-USD": -0.3398,
+    "PHO": 0.1141,
+    "IHI": 0.0733
+   },
+   "signals_prev": {
+    "ARKK": -0.0782,
+    "CIBR": 0.2879,
+    "SKYY": 0.0963,
+    "BOTZ": -0.1495,
+    "BLOK": -0.2431,
+    "ICLN": -0.1756,
+    "TAN": -0.2652,
+    "LIT": -0.2338,
+    "URA": -0.3193,
+    "XBI": 0.1349,
+    "ARKG": 0.1636,
+    "JETS": 0.0105,
+    "GDX": -0.0579,
+    "COPX": -0.2144,
+    "MOO": -0.0123,
+    "XME": -0.1653,
+    "WOOD": -0.0874,
+    "REMX": -0.4043,
+    "CQQQ": -0.2356,
+    "159801.SZ": -0.1493,
+    "PAVE": -0.0096,
+    "ITA": -0.028,
+    "BTC-USD": -0.3675,
+    "PHO": 0.1274,
+    "IHI": 0.0673
+   },
+   "decision_session_prev": "2026-12-04",
    "gate": {
-    "breadth": 0.24,
     "enabled": true,
-    "fired": true,
-    "floor": 0.05,
     "n_above": 6,
     "n_universe": 25,
-    "threshold": 0.3
+    "breadth": 0.24,
+    "floor": 0.05,
+    "threshold": 0.3,
+    "fired": true
    },
-   "last_completed_session": "2026-12-04",
    "native_provenance": {
     "159801.SZ": {
+     "venue": "XSHG",
+     "required_native_session": "2026-12-07",
+     "native_close_carried": "2026-12-04",
      "current": false,
-     "error": null,
-     "holiday_data_through": "2026-12-31",
+     "window_rows": 200,
+     "window_complete": true,
      "missing_native_sessions": [
-      "2026-12-04"
+      "2026-12-07"
      ],
-     "native_close_carried": "2026-12-03",
-     "required_native_session": "2026-12-04",
+     "holiday_data_through": "2026-12-31",
+     "error": null,
      "stale_extent": {
       "depth": 1,
-      "filled_rows": 1,
       "max_gap": 1,
-      "missing": 1
-     },
-     "venue": "XSHG",
-     "window_complete": true,
-     "window_rows": 200
+      "missing": 1,
+      "filled_rows": 1
+     }
     }
    },
    "native_unconfirmed": {
     "159801.SZ": {
-     "move_bound": 0.1,
-     "native_close_carried": "2026-12-03",
-     "required_native_session": "2026-12-04",
-     "signal_filled": -0.1342,
+     "signal_filled": -0.1491,
      "signal_range": [
-      -0.2212,
-      -0.0471
+      -0.2346,
+      -0.0636
      ],
+     "move_bound": 0.1,
      "stale_extent": {
       "depth": 1,
-      "filled_rows": 1,
       "max_gap": 1,
-      "missing": 1
-     }
+      "missing": 1,
+      "filled_rows": 1
+     },
+     "required_native_session": "2026-12-07",
+     "native_close_carried": "2026-12-04"
     }
    },
-   "reason": null,
-   "signal_kind": "ma_distance",
-   "signals": {
-    "159801.SZ": -0.1342,
-    "ARKG": 0.1636,
-    "ARKK": -0.0782,
-    "BLOK": -0.2431,
-    "BOTZ": -0.1495,
-    "BTC-USD": -0.3667,
-    "CIBR": 0.2879,
-    "COPX": -0.2144,
-    "CQQQ": -0.2356,
-    "GDX": -0.0579,
-    "ICLN": -0.1756,
-    "IHI": 0.0673,
-    "ITA": -0.028,
-    "JETS": 0.0105,
-    "LIT": -0.2338,
-    "MOO": -0.0123,
-    "PAVE": -0.0096,
-    "PHO": 0.1274,
-    "REMX": -0.4043,
-    "SKYY": 0.0963,
-    "TAN": -0.2652,
-    "URA": -0.3193,
-    "WOOD": -0.0874,
-    "XBI": 0.1349,
-    "XME": -0.1653
-   },
-   "signals_prev": {
-    "159801.SZ": -0.2108,
-    "ARKG": 0.0832,
-    "ARKK": -0.1092,
-    "BLOK": -0.2287,
-    "BOTZ": -0.1575,
-    "BTC-USD": -0.1687,
-    "CIBR": 0.1418,
-    "COPX": -0.2468,
-    "CQQQ": -0.2265,
-    "GDX": -0.1053,
-    "ICLN": -0.2021,
-    "IHI": 0.0881,
-    "ITA": -0.0674,
-    "JETS": 0.0135,
-    "LIT": -0.2444,
-    "MOO": -0.017,
-    "PAVE": -0.0442,
-    "PHO": 0.1191,
-    "REMX": -0.4292,
-    "SKYY": 0.0512,
-    "TAN": -0.2964,
-    "URA": -0.349,
-    "WOOD": -0.0615,
-    "XBI": 0.1009,
-    "XME": -0.1947
-   },
-   "sleeve": "C",
-   "status": "READY",
-   "top_k": 5,
-   "venue": "NYSE",
-   "weights": {
-    "SHY": 1.0
-   }
+   "fill_date": "2026-12-14",
+   "decision_session_for_fill": "2026-12-11"
   },
   {
    "sleeve": "D",
    "venue": "XETR",
-   "status": "READY",
-   "reason": null,
+   "status": "HOLD",
+   "reason": "signal reaches 2026-12-04 but the last completed XETR session is 2026-12-07 \u2014 ranking now would use an earlier session",
    "decision_session": "2026-12-04",
-   "last_completed_session": "2026-12-04",
+   "last_completed_session": "2026-12-07",
    "weights": {
     "EXH9": 0.376881,
     "EXH3": 0.324561,
@@ -280,16 +261,16 @@
     "EXH9": 0.7714
    },
    "signals_prev": {
-    "EXV1": 0.6667,
-    "EXH1": 0.5455,
-    "EXV3": 0.5283,
-    "EXH3": 0.5594,
-    "EXH9": 0.6286
+    "EXV1": 0.6111,
+    "EXH1": 0.5758,
+    "EXV3": 0.5849,
+    "EXH3": 0.6643,
+    "EXH9": 0.7714
    },
-   "decision_session_prev": "2026-11-27",
+   "decision_session_prev": "2026-12-04",
    "gate": null,
-   "fill_date": "2026-12-07",
-   "decision_session_for_fill": "2026-12-04"
+   "fill_date": "2026-12-14",
+   "decision_session_for_fill": "2026-12-11"
   }
  ],
  "lines": [
@@ -297,111 +278,111 @@
    "sleeve": "A",
    "etf": "IUUS",
    "traded": "IUUS",
-   "within": 0.207625,
-   "target": 0.07266874999999999,
-   "held": 0.02786,
+   "within": 0.09265309265309266,
+   "target": 0.03242858242858243,
+   "held": 0.07266,
    "status": "READY",
-   "delta": 0.044808749999999994
-  },
-  {
-   "sleeve": "A",
-   "etf": "IUIS",
-   "traded": "IUIS",
-   "within": 0.113979,
-   "target": 0.039892649999999995,
-   "held": 0.0011899999999999999,
-   "status": "READY",
-   "delta": 0.03870265
-  },
-  {
-   "sleeve": "A",
-   "etf": "IUFS",
-   "traded": "IUFS",
-   "within": 0.04955,
-   "target": 0.017342499999999997,
-   "held": 0.05019,
-   "status": "READY",
-   "delta": -0.0328475
-  },
-  {
-   "sleeve": "A",
-   "etf": "IUCD",
-   "traded": "IUCD",
-   "within": 0.0,
-   "target": 0.0,
-   "held": 0.030064999999999998,
-   "status": "READY",
-   "delta": -0.030064999999999998
+   "delta": -0.04023141757141757
   },
   {
    "sleeve": "A",
    "etf": "IUCS",
    "traded": "IUCS",
-   "within": 0.21541,
-   "target": 0.07539349999999999,
-   "held": 0.09842,
+   "within": 0.3102053102053102,
+   "target": 0.10857185857185857,
+   "held": 0.07539,
    "status": "READY",
-   "delta": -0.023026500000000005
-  },
-  {
-   "sleeve": "A",
-   "etf": "IUMS",
-   "traded": "IUMS",
-   "within": 0.029523,
-   "target": 0.01033305,
-   "held": 0.0,
-   "status": "READY",
-   "delta": 0.01033305
+   "delta": 0.03318185857185857
   },
   {
    "sleeve": "A",
    "etf": "IUHC",
    "traded": "IUHC",
-   "within": 0.312333,
-   "target": 0.10931655,
-   "held": 0.11746,
+   "within": 0.36644236644236644,
+   "target": 0.12825482825482826,
+   "held": 0.109305,
    "status": "READY",
-   "delta": -0.008143449999999997
+   "delta": 0.018949828254828258
+  },
+  {
+   "sleeve": "A",
+   "etf": "IUIS",
+   "traded": "IUIS",
+   "within": 0.061914061914061916,
+   "target": 0.02166992166992167,
+   "held": 0.0399,
+   "status": "READY",
+   "delta": -0.01823007833007833
+  },
+  {
+   "sleeve": "A",
+   "etf": "IUCD",
+   "traded": "IUCD",
+   "within": 0.036989036989036994,
+   "target": 0.012946162946162947,
+   "held": 0.0,
+   "status": "READY",
+   "delta": 0.012946162946162947
+  },
+  {
+   "sleeve": "A",
+   "etf": "IUMS",
+   "traded": "IUMS",
+   "within": 0.0,
+   "target": 0.0,
+   "held": 0.010324999999999999,
+   "status": "READY",
+   "delta": -0.010324999999999999
+  },
+  {
+   "sleeve": "A",
+   "etf": "IUFS",
+   "traded": "IUFS",
+   "within": 0.06120806120806121,
+   "target": 0.021422821422821422,
+   "held": 0.017359999999999997,
+   "status": "READY",
+   "delta": 0.004062821422821425
   },
   {
    "sleeve": "A",
    "etf": "CSP1",
    "traded": "CSP1",
-   "within": 0.07158,
-   "target": 0.025053,
-   "held": 0.024815,
+   "within": 0.0705880705880706,
+   "target": 0.024705824705824705,
+   "held": 0.02506,
    "status": "READY",
-   "delta": 0.00023799999999999863
-  },
-  {
-   "sleeve": "B",
-   "etf": "VNQ",
-   "traded": "VNQ",
-   "within": 0.232663,
-   "target": 0.08143204999999999,
-   "held": 0.07727999999999999,
-   "status": "READY",
-   "delta": 0.004152050000000004
-  },
-  {
-   "sleeve": "B",
-   "etf": "IJR",
-   "traded": "IJR",
-   "within": 0.053051,
-   "target": 0.01856785,
-   "held": 0.022715,
-   "status": "READY",
-   "delta": -0.004147149999999999
+   "delta": -0.0003541752941752935
   },
   {
    "sleeve": "B",
    "etf": "SHY",
    "traded": "SHY",
-   "within": 0.714286,
-   "target": 0.2500001,
+   "within": 0.857143,
+   "target": 0.30000004999999996,
    "held": 0.250005,
    "status": "READY",
-   "delta": -4.899999999974369e-06
+   "delta": 0.049995049999999985
+  },
+  {
+   "sleeve": "B",
+   "etf": "VNQ",
+   "traded": "VNQ",
+   "within": 0.142857,
+   "target": 0.04999995,
+   "held": 0.08144499999999999,
+   "status": "READY",
+   "delta": -0.03144504999999999
+  },
+  {
+   "sleeve": "B",
+   "etf": "IJR",
+   "traded": "IJR",
+   "within": 0.0,
+   "target": 0.0,
+   "held": 0.018585,
+   "status": "READY",
+   "delta": -0.018585
   },
   {
    "sleeve": "C",
@@ -415,34 +396,37 @@
   },
   {
    "sleeve": "D",
-   "etf": "EXV1",
-   "traded": "EXV1",
-   "within": 0.298558,
-   "target": 0.059711600000000004,
-   "held": 0.0719,
-   "status": "READY",
-   "delta": -0.012188400000000002
-  },
-  {
-   "sleeve": "D",
    "etf": "EXH9",
    "traded": "EXH9",
-   "within": 0.376881,
-   "target": 0.0753762,
-   "held": 0.06777999999999999,
-   "status": "READY",
-   "delta": 0.007596200000000011
+   "within": 0.37686231376862317,
+   "target": 0.07538,
+   "held": 0.07538,
+   "risk_adjustment": false,
+   "status": "HOLD",
+   "delta": 0.0
   },
   {
    "sleeve": "D",
    "etf": "EXH3",
    "traded": "EXH4",
-   "within": 0.324561,
-   "target": 0.0649122,
-   "held": 0.06032,
-   "status": "READY",
-   "delta": 0.004592200000000005
+   "within": 0.32456754324567544,
+   "target": 0.06492,
+   "held": 0.06492,
+   "risk_adjustment": false,
+   "status": "HOLD",
+   "delta": 0.0
+  },
+  {
+   "sleeve": "D",
+   "etf": "EXV1",
+   "traded": "EXV1",
+   "within": 0.2985701429857014,
+   "target": 0.059719999999999995,
+   "held": 0.059719999999999995,
+   "risk_adjustment": false,
+   "status": "HOLD",
+   "delta": 0.0
   }
  ],
- "one_way_turnover": 0.11042289999999999
+ "one_way_turnover": 0.11915322119567118
 }

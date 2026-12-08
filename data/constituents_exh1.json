@@ -2,7 +2,7 @@
   "etf": "EXH1",
   "source": "https://www.blackrock.com/varnish-api/uk-retail01-product-data/product-data/api/v2/get-product-data",
   "legacy_csv_source": "https://www.ishares.com/uk/individual/en/products/251954/ishares-stoxx-europe-600-oil-gas-ucits-etf-de-fund/1506575576011.ajax?fileType=csv&fileName=EXH1_holdings&dataType=fund",
-  "fetched_at_utc": "2026-12-06T01:02:52.613355+00:00",
+  "fetched_at_utc": "2026-12-08T01:27:13.922285+00:00",
   "start_friday": "2018-01-05",
   "end_friday": "2026-12-04",
   "n_target_fridays": 466,
@@ -30,12 +30,6 @@
       "fallback_date": "2020-12-31",
       "days_back": 1,
       "reason": "Friday holdings missing (likely US market holiday) \u2014 used nearest prior trading day"
-    },
-    {
-      "target_friday": "2026-12-04",
-      "fallback_date": "2026-12-03",
-      "days_back": 1,
-      "reason": "Friday holdings missing (likely US market holiday) \u2014 used nearest prior trading day"
     }
   ],
   "carry_forwards": [],
@@ -54,8 +48,8 @@
     "policy_ref": "DATA_INTEGRITY_POLICY.md"
   },
   "staleness": {
-    "last_real_fetch_date": "2026-12-03",
-    "days_since_last_real_fetch": 1,
+    "last_real_fetch_date": "2026-12-04",
+    "days_since_last_real_fetch": 0,
     "status": "fresh",
     "warn_threshold_days": 14,
     "critical_threshold_days": 30,
@@ -13022,7 +13016,7 @@
       ]
     },
     "2026-12-04": {
-      "actual_date": "2026-12-03",
+      "actual_date": "2026-12-04",
       "n_tickers": 28,
       "tickers": [
         "SHELL.AS",
@@ -13031,8 +13025,8 @@
         "ENR.DE",
         "ENI.MI",
         "REP.MC",
-        "EQNR.OL",
         "VWS.CO",
+        "EQNR.OL",
         "PKN.WA",
         "SRG.MI",
         "NESTE.HE",
@@ -13047,8 +13041,8 @@
         "SBMO.AS",
         "TE.PA",
         "ENG.MC",
-        "VAR.OL",
         "MOH.AT",
+        "VAR.OL",
         "VK.PA",
         "VPK.AS",
         "HBR.L",

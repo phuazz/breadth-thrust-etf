@@ -1,24 +1,246 @@
 {
   "etf": "IDP6",
-  "computed_at_utc": "2026-12-05T03:34:18.434206+00:00",
+  "computed_at_utc": "2026-12-08T01:49:01.188646+00:00",
   "constituents_source": "data\\constituents_idp6.json",
   "trading_calendar": "NYSE",
   "start_date": "2018-01-05",
-  "end_date": "2026-12-04",
+  "end_date": "2026-12-07",
   "tail_cap": null,
   "tail_verification": null,
-  "tail_from_norgate": null,
+  "tail_from_norgate": {
+    "filled": {
+      "ACAD": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "ACMR": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "AHCO": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "ALKS": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "ASTH": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "AVPT": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "CLSK": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "CNR": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "CNXC": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "DAVE": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "FTRE": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "INVA": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "IVT": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "LBRT": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "LEU": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "MFP": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "MGY": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "MSGR": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "OSW": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "PECO": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "PRVA": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "PTCT": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "RSI": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "SEZL": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "SRPT": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "SUPN": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "TMDX": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "USLM": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "WS": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "WSC": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      },
+      "XPEL": {
+        "dates": [
+          "2026-12-07"
+        ],
+        "overlap_bars": 10,
+        "max_rel_diff": 0.0
+      }
+    },
+    "declined": {},
+    "rule": "trailing <= 5 session(s), plain US listing on the roster, last 10 shared closes within 5e-04"
+  },
   "current_capture": {
     "schema_version": 1,
-    "roster_fingerprint": "7fbe49f5c125e15311f5b1dbc86d532e278b5f19a2d6be1026ae25fd53108c3b",
+    "roster_fingerprint": "7e5da709fc5ac43d4bc2427a541110aba75170492eb1b7ca4462b9f8f145cbae",
     "roster_target": "2026-12-04",
-    "roster_actual": "2026-12-03",
+    "roster_actual": "2026-12-04",
     "roster_carried": false,
     "roster_endpoint_status": "ok",
     "roster_staleness": "fresh",
     "requested_price_source": "auto",
-    "required_price_session": "2026-12-04",
-    "panel_through": "2026-12-04",
+    "required_price_session": "2026-12-07",
+    "panel_through": "2026-12-07",
     "panel_current": true,
     "n_active": 603,
     "n_priced_through_required": 603,
@@ -26,7 +248,7 @@
     "behind_required_session": {},
     "note": "Availability of active constituents; breadth coverage rules are unchanged."
   },
-  "n_trading_days": 2241,
+  "n_trading_days": 2242,
   "n_signals": 39,
   "first_eligible_signal_date": "2019-01-08",
   "config": {
@@ -52,7 +274,7 @@
     "tickers_with_any_yf_data": 1184,
     "tickers_with_no_yf_data": 125,
     "max_missing_constituent_pct": 0.17304492512479197,
-    "mean_missing_constituent_pct": 0.09689007085683592,
+    "mean_missing_constituent_pct": 0.09684685494655187,
     "first_date_below_10pct_missing": "2022-09-20",
     "note": "125 of 1309 historical constituents have no yfinance price history (delisted or acquired names, plus identifiers yfinance does not resolve \u2014 e.g. AAN, AAXN, ACOR, ADEAV, AGTI, AKRX, AMBC, AMEH). They are dropped from both numerator and denominator, which biases breadth toward survivors until a delisted-price source is integrated. Daily n_with_price vs n_constituents lets Step 3 quarantine suspect periods."
   },
@@ -2853,7 +3075,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "n_constituents": [
       601,
@@ -5077,6 +5300,7 @@
       604,
       604,
       604,
+      603,
       603,
       603,
       603,
@@ -7339,6 +7563,7 @@
       601,
       601,
       601,
+      603,
       603
     ],
     "n_with_rsi": [
@@ -9582,6 +9807,7 @@
       601,
       601,
       601,
+      603,
       603
     ],
     "n_with_ma50": [
@@ -11825,6 +12051,7 @@
       600,
       600,
       600,
+      602,
       602
     ],
     "n_with_high63": [
@@ -14068,6 +14295,7 @@
       600,
       600,
       600,
+      602,
       602
     ],
     "rsi_breadth": [
@@ -16311,7 +16539,8 @@
       0.011647,
       0.019967,
       0.018303,
-      0.026534
+      0.026534,
+      0.016584
     ],
     "ma_breadth": [
       0.631474,
@@ -18554,7 +18783,8 @@
       0.446667,
       0.456667,
       0.473333,
-      0.478405
+      0.478405,
+      0.410299
     ],
     "highs_breadth": [
       0.077689,
@@ -20797,7 +21027,8 @@
       0.03,
       0.048333,
       0.066667,
-      0.076412
+      0.076412,
+      0.033223
     ],
     "rsi_breadth_z": [
       null,
@@ -23040,7 +23271,8 @@
       -0.812196,
       -0.676886,
       -0.703671,
-      -0.569829
+      -0.569829,
+      -0.731196
     ],
     "ma_breadth_z": [
       null,
@@ -25283,7 +25515,8 @@
       -0.403868,
       -0.355943,
       -0.276138,
-      -0.251808
+      -0.251808,
+      -0.577631
     ],
     "highs_breadth_z": [
       null,
@@ -27526,7 +27759,8 @@
       -0.604736,
       -0.361836,
       -0.118982,
-      0.010117
+      0.010117,
+      -0.562036
     ],
     "composite_z": [
       null,
@@ -29769,7 +30003,8 @@
       -0.606933,
       -0.464888,
       -0.366264,
-      -0.270507
+      -0.270507,
+      -0.623621
     ],
     "composite_p90": [
       null,
@@ -32012,7 +32247,8 @@
       1.199125,
       1.198801,
       1.198477,
-      1.198153
+      1.198153,
+      1.197829
     ],
     "composite_p10": [
       null,
@@ -34255,7 +34491,8 @@
       -1.059734,
       -1.05966,
       -1.059585,
-      -1.059511
+      -1.059511,
+      -1.059437
     ],
     "rsi_p90": [
       null,
@@ -36498,7 +36735,8 @@
       0.14131,
       0.141299,
       0.141287,
-      0.141275
+      0.141275,
+      0.141264
     ],
     "highs_p90": [
       null,
@@ -38741,7 +38979,8 @@
       0.169708,
       0.169696,
       0.169684,
-      0.169673
+      0.169673,
+      0.169661
     ],
     "rsi_trigger": [
       0,
@@ -40984,6 +41223,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "ma_zweig_trigger": [
@@ -42721,6 +42961,7 @@
       0,
       0,
       1,
+      0,
       0,
       0,
       0,
@@ -45470,6 +45711,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "trigger_count": [
@@ -47693,6 +47935,7 @@
       0,
       0,
       2,
+      0,
       0,
       0,
       0,
@@ -49956,6 +50199,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "composite_crosses_p90": [
@@ -52199,6 +52443,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "signal_eligible": [
@@ -52454,6 +52699,7 @@
       0,
       0,
       0,
+      1,
       1,
       1,
       1,
@@ -56665,6 +56911,7 @@
       0,
       0,
       1,
+      0,
       0,
       0,
       0,

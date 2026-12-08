@@ -1,60 +1,60 @@
 {
-  "computed_at_utc": "2026-12-06 01:11 UTC",
+  "computed_at_utc": "2026-12-08 02:04 UTC",
   "deployed_key": "blend_35_35_10_20_gated_eem_tilted",
-  "anchor_date": "2026-12-04",
-  "anchor_equity": 2.79494,
+  "anchor_date": "2026-12-07",
+  "anchor_equity": 2.788451,
   "regime_state": "RISK_ON",
   "eem_tilt_active": false,
-  "eem_tilt_signal_as_of": "2026-12-04",
+  "eem_tilt_signal_as_of": "2026-12-07",
   "eem_tilt_signal_stale": false,
   "effective_weights": {
-    "SHY": 0.350005,
-    "IUHC": 0.116655,
-    "IUCS": 0.09772,
-    "VNQ": 0.07728,
-    "EXV1": 0.0719,
-    "EXH9": 0.06778,
-    "EXH3": 0.06032,
-    "IUFS": 0.05103,
-    "IUCD": 0.031255,
-    "IUUS": 0.027475,
-    "CSP1": 0.024955,
-    "IJR": 0.022715,
-    "IUIS": 0.00091
+    "SHY": 0.34998,
+    "IUHC": 0.109305,
+    "VNQ": 0.081437,
+    "IUCS": 0.07539,
+    "EXH9": 0.075372,
+    "IUUS": 0.07266,
+    "EXH3": 0.064914,
+    "EXV1": 0.059714,
+    "IUIS": 0.0399,
+    "CSP1": 0.02506,
+    "IJR": 0.018583,
+    "IUFS": 0.01736,
+    "IUMS": 0.010325
   },
   "live_dates": [],
   "live_equity": [],
-  "deployed_series_end": "2026-12-04",
+  "deployed_series_end": "2026-12-07",
   "sleeve_extensions": {
     "strategy_a": {
-      "anchor_date": "2026-12-04",
-      "anchor_equity": 3.2175,
+      "anchor_date": "2026-12-07",
+      "anchor_equity": 3.2036,
       "weights": {
-        "IUHC": 0.3333,
-        "IUCS": 0.2792,
-        "IUFS": 0.1458,
-        "IUCD": 0.0893,
-        "IUUS": 0.0785,
-        "CSP1": 0.0713,
-        "IUIS": 0.0026
+        "IUHC": 0.3123,
+        "IUCS": 0.2154,
+        "IUUS": 0.2076,
+        "IUIS": 0.114,
+        "CSP1": 0.0716,
+        "IUFS": 0.0496,
+        "IUMS": 0.0295
       },
       "dates": [],
       "equity": []
     },
     "strategy_b": {
-      "anchor_date": "2026-12-04",
-      "anchor_equity": 2.1098,
+      "anchor_date": "2026-12-07",
+      "anchor_equity": 2.1061,
       "weights": {
         "SHY": 0.7143,
-        "VNQ": 0.2208,
-        "IJR": 0.0649
+        "VNQ": 0.2327,
+        "IJR": 0.0531
       },
       "dates": [],
       "equity": []
     },
     "strategy_c": {
-      "anchor_date": "2026-12-04",
-      "anchor_equity": 3.1257,
+      "anchor_date": "2026-12-07",
+      "anchor_equity": 3.126,
       "weights": {
         "SHY": 1.0
       },
@@ -62,12 +62,12 @@
       "equity": []
     },
     "strategy_d": {
-      "anchor_date": "2026-12-04",
-      "anchor_equity": 3.3035,
+      "anchor_date": "2026-12-07",
+      "anchor_equity": 3.3001,
       "weights": {
-        "EXV1": 0.3595,
-        "EXH9": 0.3389,
-        "EXH3": 0.3016
+        "EXH9": 0.3769,
+        "EXH3": 0.3246,
+        "EXV1": 0.2986
       },
       "dates": [],
       "equity": []

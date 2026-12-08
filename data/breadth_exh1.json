@@ -1,29 +1,114 @@
 {
   "etf": "EXH1",
-  "computed_at_utc": "2026-12-06T01:03:27.443741+00:00",
+  "computed_at_utc": "2026-12-08T01:27:53.773868+00:00",
   "constituents_source": "data\\constituents_exh1.json",
   "trading_calendar": "XETR",
   "start_date": "2018-01-05",
   "end_date": "2026-12-04",
-  "tail_cap": null,
-  "tail_verification": null,
+  "tail_cap": {
+    "capped_at": "2026-12-04",
+    "venue_last_completed": "2026-12-07",
+    "constituents_priced_to": "2026-12-04",
+    "roster_end_friday": "2026-12-04",
+    "vendor_probe": {
+      "checked_at_utc": "2026-12-08T01:27:22+00:00",
+      "probe": "yfinance single-ticker history",
+      "last_populated": "2026-12-04",
+      "rows": [
+        {
+          "date": "2026-12-07",
+          "roster_held": 28,
+          "roster_priced": 0,
+          "live_unpriced": 28,
+          "sampled": [
+            "SHELL.AS",
+            "EQNR.OL",
+            "SUBC.OL",
+            "TE.PA",
+            "TGS.OL"
+          ],
+          "sample_answered": 5,
+          "sample_served": 0,
+          "verdict": "unserved"
+        }
+      ],
+      "dropped": [
+        "2026-12-07"
+      ]
+    }
+  },
+  "tail_verification": {
+    "checked_at_utc": "2026-12-08T01:27:22+00:00",
+    "probe": "yfinance single-ticker history",
+    "last_populated": "2026-12-04",
+    "rows": [
+      {
+        "date": "2026-12-07",
+        "roster_held": 28,
+        "roster_priced": 0,
+        "live_unpriced": 28,
+        "sampled": [
+          "SHELL.AS",
+          "EQNR.OL",
+          "SUBC.OL",
+          "TE.PA",
+          "TGS.OL"
+        ],
+        "sample_answered": 5,
+        "sample_served": 0,
+        "verdict": "unserved"
+      }
+    ],
+    "dropped": [
+      "2026-12-07"
+    ]
+  },
   "tail_from_norgate": null,
   "current_capture": {
     "schema_version": 1,
-    "roster_fingerprint": "225be79834ce0a864e80ce6f8fcbcf66a73b53e82736826a4c983fe0814d0f75",
+    "roster_fingerprint": "65af7296cb4326b74eba103d5b71d4ecfcf29900dc9df6d28e120a1ae24dcae7",
     "roster_target": "2026-12-04",
-    "roster_actual": "2026-12-03",
+    "roster_actual": "2026-12-04",
     "roster_carried": false,
     "roster_endpoint_status": "ok",
     "roster_staleness": "fresh",
     "requested_price_source": "auto",
-    "required_price_session": "2026-12-04",
+    "required_price_session": "2026-12-07",
     "panel_through": "2026-12-04",
-    "panel_current": true,
+    "panel_current": false,
     "n_active": 28,
-    "n_priced_through_required": 28,
+    "n_priced_through_required": 0,
     "no_price_history": [],
-    "behind_required_session": {},
+    "behind_required_session": {
+      "AKRBP.OL": "2026-12-04",
+      "BP.L": "2026-12-04",
+      "ENG.MC": "2026-12-04",
+      "ENI.MI": "2026-12-04",
+      "ENR.DE": "2026-12-04",
+      "EQNR.OL": "2026-12-04",
+      "GALP.LS": "2026-12-04",
+      "GTT.PA": "2026-12-04",
+      "HBR.L": "2026-12-04",
+      "MOH.AT": "2026-12-04",
+      "NDX1.DE": "2026-12-04",
+      "NESTE.HE": "2026-12-04",
+      "OMV.VI": "2026-12-04",
+      "PKN.WA": "2026-12-04",
+      "REP.MC": "2026-12-04",
+      "SBMO.AS": "2026-12-04",
+      "SHELL.AS": "2026-12-04",
+      "SPM.MI": "2026-12-04",
+      "SRG.MI": "2026-12-04",
+      "SUBC.OL": "2026-12-04",
+      "TE.PA": "2026-12-04",
+      "TEN.MI": "2026-12-04",
+      "TGS.OL": "2026-12-04",
+      "TTE.PA": "2026-12-04",
+      "VAR.OL": "2026-12-04",
+      "VK.PA": "2026-12-04",
+      "VPK.AS": "2026-12-04",
+      "VWS.CO": "2026-12-04"
+    },
     "note": "Availability of active constituents; breadth coverage rules are unchanged."
   },
   "n_trading_days": 2265,

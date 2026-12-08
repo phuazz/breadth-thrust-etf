@@ -1,0 +1,98 @@
+{
+  "acquired_at": "2026-12-08T01:49:27.972676+00:00",
+  "chart": {
+    "meta": {
+      "currency": "EUR",
+      "symbol": "EXV1.DE",
+      "exchangeName": "GER",
+      "fullExchangeName": "XETRA",
+      "instrumentType": "ETF",
+      "firstTradeDate": 1199260800,
+      "regularMarketTime": 1796661356,
+      "hasPrePostMarketData": false,
+      "gmtoffset": 3600,
+      "timezone": "CET",
+      "exchangeTimezoneName": "Europe/Berlin",
+      "regularMarketPrice": 37.945,
+      "regularMarketChangePercent": -0.026,
+      "fulldayPrice": 37.945,
+      "fulldayChange": -0.01,
+      "fulldayChangePercent": -0.026,
+      "fiftyTwoWeekHigh": 43.435,
+      "fiftyTwoWeekLow": 30.89,
+      "regularMarketDayHigh": 38.13,
+      "regularMarketDayLow": 37.775,
+      "regularMarketVolume": 165953,
+      "longName": "iShares STOXX Europe 600 Banks UCITS ETF (DE) (Dist)",
+      "shortName": "iSh.ST.Euro.600 Banks U.ETF DEI",
+      "chartPreviousClose": 37.955,
+      "priceHint": 2,
+      "currentTradingPeriod": {
+        "pre": {
+          "timezone": "CET",
+          "end": 1796716800,
+          "start": 1796709600,
+          "gmtoffset": 3600
+        },
+        "regular": {
+          "timezone": "CET",
+          "end": 1796747400,
+          "start": 1796716800,
+          "gmtoffset": 3600
+        },
+        "post": {
+          "timezone": "CET",
+          "end": 1796758200,
+          "start": 1796747400,
+          "gmtoffset": 3600
+        }
+      },
+      "dataGranularity": "1d",
+      "range": "1d",
+      "validRanges": [
+        "1d",
+        "5d",
+        "1mo",
+        "3mo",
+        "6mo",
+        "1y",
+        "2y",
+        "5y",
+        "10y",
+        "ytd",
+        "max"
+      ]
+    },
+    "timestamp": [
+      1796661356
+    ],
+    "indicators": {
+      "quote": [
+        {
+          "high": [
+            38.130001068115234
+          ],
+          "close": [
+            37.94499969482422
+          ],
+          "volume": [
+            165953
+          ],
+          "low": [
+            37.775001525878906
+          ],
+          "open": [
+            37.91999816894531
+          ]
+        }
+      ],
+      "adjclose": [
+        {
+          "adjclose": [
+            37.94499969482422
+          ]
+        }
+      ]
+    }
+  }
+}

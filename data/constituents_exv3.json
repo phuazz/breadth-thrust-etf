@@ -2,7 +2,7 @@
   "etf": "EXV3",
   "source": "https://www.blackrock.com/varnish-api/uk-retail01-product-data/product-data/api/v2/get-product-data",
   "legacy_csv_source": "https://www.ishares.com/uk/individual/en/products/251961/ishares-stoxx-europe-600-technology-ucits-etf-de-fund/1506575576011.ajax?fileType=csv&fileName=EXV3_holdings&dataType=fund",
-  "fetched_at_utc": "2026-12-06T01:04:03.045413+00:00",
+  "fetched_at_utc": "2026-12-08T01:28:21.206548+00:00",
   "start_friday": "2018-01-05",
   "end_friday": "2026-12-04",
   "n_target_fridays": 466,
@@ -30,12 +30,6 @@
       "fallback_date": "2020-12-31",
       "days_back": 1,
       "reason": "Friday holdings missing (likely US market holiday) \u2014 used nearest prior trading day"
-    },
-    {
-      "target_friday": "2026-12-04",
-      "fallback_date": "2026-12-03",
-      "days_back": 1,
-      "reason": "Friday holdings missing (likely US market holiday) \u2014 used nearest prior trading day"
     }
   ],
   "carry_forwards": [],
@@ -54,8 +48,8 @@
     "policy_ref": "DATA_INTEGRITY_POLICY.md"
   },
   "staleness": {
-    "last_real_fetch_date": "2026-12-03",
-    "days_since_last_real_fetch": 1,
+    "last_real_fetch_date": "2026-12-04",
+    "days_since_last_real_fetch": 0,
     "status": "fresh",
     "warn_threshold_days": 14,
     "critical_threshold_days": 30,
@@ -17746,7 +17740,7 @@
       ]
     },
     "2026-12-04": {
-      "actual_date": "2026-12-03",
+      "actual_date": "2026-12-04",
       "n_tickers": 35,
       "tickers": [
         "ASML.AS",
@@ -17755,10 +17749,10 @@
         "IFX.DE",
         "PRX.AS",
         "ASM.AS",
-        "STMMI.MI",
         "AMS.MC",
-        "HEXA-B.ST",
+        "STMMI.MI",
         "CAP.PA",
+        "HEXA-B.ST",
         "DSY.PA",
         "LOGN.SW",
         "SGE.L",
@@ -17770,19 +17764,19 @@
         "TEMN.SW",
         "LAGR-B.ST",
         "MYCR.ST",
-        "TPRO.MI",
-        "CCC.L",
         "VEND.OL",
-        "AIXA.DE",
+        "CCC.L",
+        "TPRO.MI",
         "NEM.DE",
-        "SOI.PA",
-        "NOD.OL",
+        "AIXA.DE",
         "REY.MI",
         "SOP.PA",
+        "NOD.OL",
         "ACP.WA",
-        "ATS.VI",
+        "SOI.PA",
         "BC8.DE",
         "SCT.L",
+        "ATS.VI",
         "COTN.SW"
       ]
     }
