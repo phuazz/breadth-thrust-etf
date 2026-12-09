@@ -1,9 +1,9 @@
 {
-  "asof_iso": "2026-12-07",
-  "asof_pretty": "07 December 2026",
+  "asof_iso": "2026-12-08",
+  "asof_pretty": "08 December 2026",
   "deployed_key": "blend_35_35_10_20_gated_eem_tilted",
-  "computed_at_utc": "2026-12-08 07:11 UTC",
+  "computed_at_utc": "2026-12-09 05:58 UTC",
   "latest_pdf": "factsheet_latest.pdf",
-  "dated_pdf": "factsheet_2026-12-07.pdf",
-  "dated_pdf_path": "docs/factsheet_2026-12-07.pdf"
+  "dated_pdf": "factsheet_2026-12-08.pdf",
+  "dated_pdf_path": "docs/factsheet_2026-12-08.pdf"
 }
