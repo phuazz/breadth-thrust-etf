@@ -1,5 +1,5 @@
 {
-  "computed_at_utc": "2026-12-09 23:30 UTC",
+  "computed_at_utc": "2026-12-10 09:50 UTC",
   "deployed_key": "blend_35_35_10_20_gated_eem_tilted",
   "anchor_date": "2026-12-07",
   "anchor_equity": 2.788451,
@@ -28,7 +28,7 @@
   ],
   "live_equity": [
     2.783402,
-    2.78859
+    2.786817
   ],
   "deployed_series_end": "2026-12-09",
   "sleeve_extensions": {
@@ -99,7 +99,7 @@
       ],
       "equity": [
         3.296421,
-        3.329046
+        3.318556
       ]
     }
   },
