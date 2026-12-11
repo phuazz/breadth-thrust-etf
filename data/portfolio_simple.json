@@ -254,7 +254,6 @@
    "2026-12-07"
   ],
   "c1": [
-   "2025-12-11",
    "2025-12-12",
    "2025-12-15",
    "2025-12-16",
@@ -1546,7 +1545,6 @@
   "EXH9": {
    "cal": "c1",
    "px": [
-    47.38,
     47.62,
     48.13,
     47.93,
@@ -2064,7 +2062,6 @@
   "EXH4": {
    "cal": "c1",
    "px": [
-    104.5,
     104.1,
     104.8,
     103.8,
@@ -2323,7 +2320,6 @@
   "EXV1": {
    "cal": "c1",
    "px": [
-    32.62,
     32.18,
     32.72,
     32.63,
@@ -3877,7 +3873,7 @@
  },
  "charts_unavailable": [],
  "panel_end_date": "2026-12-07",
- "computed_at_utc": "2026-12-10 09:50 UTC",
+ "computed_at_utc": "2026-12-11 01:38 UTC",
  "holdings": [
   {
    "ticker": "SHY",
@@ -4105,45 +4101,45 @@
  "n_positions": 13,
  "defensive_engaged": false,
  "freshness": {
-  "computed_at_utc": "2026-12-10T09:50:57.220129+00:00",
+  "computed_at_utc": "2026-12-11T01:38:36.959552+00:00",
   "all_current": false,
   "strategies": [
    {
     "sleeve": "A",
     "label": "US sectors",
     "data_through": "2026-12-07",
-    "venue_last_session": "2026-12-09",
-    "sessions_behind": 2,
+    "venue_last_session": "2026-12-10",
+    "sessions_behind": 3,
     "status": "behind",
     "laggards": [],
-    "why_plain": "the data behind this strategy stops on 2026-12-07, while the market has traded to 2026-12-09 — it has not been rebuilt since."
+    "why_plain": "the data behind this strategy stops on 2026-12-07, while the market has traded to 2026-12-10 — it has not been rebuilt since."
    },
    {
     "sleeve": "B",
     "label": "Asset classes",
     "data_through": "2026-12-07",
-    "venue_last_session": "2026-12-09",
-    "sessions_behind": 2,
+    "venue_last_session": "2026-12-10",
+    "sessions_behind": 3,
     "status": "behind",
     "laggards": [],
-    "why_plain": "the data behind this strategy stops on 2026-12-07, while the market has traded to 2026-12-09 — it has not been rebuilt since."
+    "why_plain": "the data behind this strategy stops on 2026-12-07, while the market has traded to 2026-12-10 — it has not been rebuilt since."
    },
    {
     "sleeve": "C",
     "label": "Thematic",
     "data_through": "2026-12-07",
-    "venue_last_session": "2026-12-09",
-    "sessions_behind": 2,
+    "venue_last_session": "2026-12-10",
+    "sessions_behind": 3,
     "status": "behind",
     "laggards": [],
-    "why_plain": "the data behind this strategy stops on 2026-12-07, while the market has traded to 2026-12-09 — it has not been rebuilt since."
+    "why_plain": "the data behind this strategy stops on 2026-12-07, while the market has traded to 2026-12-10 — it has not been rebuilt since."
    },
    {
     "sleeve": "D",
     "label": "Europe sectors",
     "data_through": "2026-12-04",
-    "venue_last_session": "2026-12-09",
-    "sessions_behind": 3,
+    "venue_last_session": "2026-12-10",
+    "sessions_behind": 4,
     "status": "behind",
     "laggards": [],
     "why_plain": "the shares held inside these funds are priced up to 2026-12-04, while the exchange itself has traded to 2026-12-07 — the newest day's prices were not available when this was built."
