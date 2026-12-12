@@ -1,41 +1,46 @@
 {
-  "anchor": "2026-12-04",
-  "model_as_of": "2026-12-01",
+  "anchor": "2026-12-11",
+  "model_as_of": "2026-12-07",
   "lines": [
     {
       "sleeve": "A",
-      "etf": "IUIS",
-      "held": 0.0011899999999999999
+      "etf": "IUUS",
+      "held": 0.07266
     },
     {
       "sleeve": "A",
       "etf": "IUCS",
-      "held": 0.09842
-    },
-    {
-      "sleeve": "A",
-      "etf": "IUUS",
-      "held": 0.02786
-    },
-    {
-      "sleeve": "A",
-      "etf": "IUFS",
-      "held": 0.05019
-    },
-    {
-      "sleeve": "A",
-      "etf": "CSP1",
-      "held": 0.024815
+      "held": 0.07539
     },
     {
       "sleeve": "A",
       "etf": "IUHC",
-      "held": 0.11746
+      "held": 0.109305
+    },
+    {
+      "sleeve": "A",
+      "etf": "IUIS",
+      "held": 0.0399
     },
     {
       "sleeve": "A",
       "etf": "IUCD",
-      "held": 0.030064999999999998
+      "held": 0.0
+    },
+    {
+      "sleeve": "A",
+      "etf": "IUMS",
+      "held": 0.010324999999999999
+    },
+    {
+      "sleeve": "A",
+      "etf": "IUFS",
+      "held": 0.017359999999999997
+    },
+    {
+      "sleeve": "A",
+      "etf": "CSP1",
+      "held": 0.02506
     },
     {
       "sleeve": "B",
@@ -44,23 +49,13 @@
     },
     {
       "sleeve": "B",
-      "etf": "SPY",
-      "held": 0.0
+      "etf": "VNQ",
+      "held": 0.08144499999999999
     },
     {
       "sleeve": "B",
       "etf": "IJR",
-      "held": 0.022715
-    },
-    {
-      "sleeve": "B",
-      "etf": "DBC",
-      "held": 0.0
-    },
-    {
-      "sleeve": "B",
-      "etf": "VNQ",
-      "held": 0.07727999999999999
+      "held": 0.018585
     },
     {
       "sleeve": "C",
@@ -69,20 +64,20 @@
     },
     {
       "sleeve": "D",
-      "etf": "EXV1",
-      "held": 0.0719
-    },
-    {
-      "sleeve": "D",
       "etf": "EXH9",
-      "held": 0.06777999999999999
+      "held": 0.07538
     },
     {
       "sleeve": "D",
       "etf": "EXH3",
-      "held": 0.06032
+      "held": 0.06492
+    },
+    {
+      "sleeve": "D",
+      "etf": "EXV1",
+      "held": 0.059719999999999995
     }
   ],
   "basis": "existing model-held positions; not broker execution confirmation",
-  "rounding_residual_nav": 0.0
+  "rounding_residual_nav": 5.499999999991623e-05
 }
