@@ -327,6 +327,20 @@
       "cum_rotation_minus_ew_pp": 2.334,
       "cum_with_minus_without_pp": -0.304,
       "tripwire": false
+    },
+    {
+      "week_end": "2026-12-18",
+      "r_rotation": 0.000862,
+      "r_ew25": -0.016846,
+      "r_blend": -0.009411,
+      "r_without_c": -0.010553,
+      "w_c": 0.1,
+      "n_ew_names": 25,
+      "fx_fallback": false,
+      "computed_at_utc": "2026-12-16 15:40 UTC",
+      "cum_rotation_minus_ew_pp": 4.038,
+      "cum_with_minus_without_pp": -0.184,
+      "tripwire": false
     }
   ]
 }
