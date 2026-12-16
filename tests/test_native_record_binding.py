@@ -492,6 +492,15 @@ def test_nothing_is_pinned_and_nothing_conflicts_today():
 def test_native_schedule_applies_the_pin_under_either_name(monkeypatch, venue):
     """fix/159801-retraction-freshness reads the schedule as "SSE"; the pin
     must reach it under that name as well (month boundary: 29 Jan, 1 Feb)."""
+    from types import SimpleNamespace
+
+    # Simulate the period before the exchange published its 2027 holidays.
+    # Use a separate handle so the real calendar still detects conflicting pins.
+    real = get_calendar(venue)
+    calendar = SimpleNamespace(schedule=real.schedule, adhoc_holidays=[
+        h for h in real.adhoc_holidays if pd.Timestamp(h).year < 2027
+    ])
+    monkeypatch.setattr(ns, "get_calendar", lambda name: calendar if name == venue else get_calendar(name))
     monkeypatch.setattr(cmh, "_PINNED",
                         {2027: cmh.validate_year(2027, HYPOTHETICAL_2027)})
     assert date(2027, 1, 29).weekday() == 4 and date(2027, 2, 1).weekday() == 0

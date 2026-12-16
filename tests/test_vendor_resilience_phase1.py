@@ -160,11 +160,15 @@ def test_shenzhen_line_rides_the_sse_calendar_and_it_matches_xshg():
     assert sessions("NYSE", "2026-10-01", "2026-10-07") != []
 
 
-def test_sse_beyond_its_published_holidays_is_unknown_not_current():
-    """pandas_market_calendars lists announced SSE/XSHG holidays only through
-    2026 (last: 2026-10-07). Beyond that XSHG invents sessions (2027-01-01)
-    and SSE's closures are rule-derived, not announced, so a required
-    session there is UNKNOWN."""
+def test_sse_beyond_its_published_holidays_is_unknown_not_current(monkeypatch):
+    """A schedule beyond the last published year cannot prove coverage."""
+    from types import SimpleNamespace
+
+    real = get_calendar("SSE")
+    calendar = SimpleNamespace(schedule=real.schedule, adhoc_holidays=[
+        h for h in real.adhoc_holidays if pd.Timestamp(h).year < 2027
+    ])
+    monkeypatch.setattr(pv, "_venue_cal", lambda name: calendar if name == "SSE" else get_calendar(name))
     with pytest.raises(pv.CalendarUnknown):
         pv.required_session("SSE", utc(2027, 1, 4, 12))
     ev = pv.venue_evidence(series(["2026-12-31", "2027-01-04"]), "SSE",
