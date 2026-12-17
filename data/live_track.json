@@ -1,5 +1,5 @@
 {
-  "computed_at_utc": "2026-12-17 01:51 UTC",
+  "computed_at_utc": "2026-12-17 13:51 UTC",
   "deployed_key": "blend_35_35_10_20_gated_eem_tilted",
   "anchor_date": "2026-12-15",
   "anchor_equity": 2.714103,
@@ -22,9 +22,13 @@
     "CNDX": 0.01925,
     "IEF": 0.016695
   },
-  "live_dates": [],
-  "live_equity": [],
-  "deployed_series_end": "2026-12-15",
+  "live_dates": [
+    "2026-12-16"
+  ],
+  "live_equity": [
+    2.710847
+  ],
+  "deployed_series_end": "2026-12-16",
   "sleeve_extensions": {
     "strategy_a": {
       "anchor_date": "2026-12-15",
@@ -38,8 +42,12 @@
         "CSP1": 0.0587,
         "CNDX": 0.055
       },
-      "dates": [],
-      "equity": []
+      "dates": [
+        "2026-12-16"
+      ],
+      "equity": [
+        3.043012
+      ]
     },
     "strategy_b": {
       "anchor_date": "2026-12-15",
@@ -49,8 +57,12 @@
         "VNQ": 0.238,
         "IEF": 0.0477
       },
-      "dates": [],
-      "equity": []
+      "dates": [
+        "2026-12-16"
+      ],
+      "equity": [
+        2.099048
+      ]
     },
     "strategy_c": {
       "anchor_date": "2026-12-15",
@@ -58,8 +70,12 @@
       "weights": {
         "SHY": 1.0
       },
-      "dates": [],
-      "equity": []
+      "dates": [
+        "2026-12-16"
+      ],
+      "equity": [
+        3.1357
+      ]
     },
     "strategy_d": {
       "anchor_date": "2026-12-15",
