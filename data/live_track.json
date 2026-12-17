@@ -1,5 +1,5 @@
 {
-  "computed_at_utc": "2026-12-16 15:40 UTC",
+  "computed_at_utc": "2026-12-17 01:51 UTC",
   "deployed_key": "blend_35_35_10_20_gated_eem_tilted",
   "anchor_date": "2026-12-15",
   "anchor_equity": 2.714103,
@@ -69,8 +69,12 @@
         "EXH3": 0.3338,
         "EXV1": 0.2831
       },
-      "dates": [],
-      "equity": []
+      "dates": [
+        "2026-12-16"
+      ],
+      "equity": [
+        3.147102
+      ]
     }
   },
   "notes": "Daily mark-to-market overlay. Deployed-blend section uses the same effective NAV weights as renderPositionsPreview (EEM tilt + breadth-gate aware). Per-sleeve extensions (strategy_a/b/c/d) use within-sleeve weights anchored at each sleeve's multi.strategies last-date, so the Performance chart lines all advance through the live week."
