@@ -2,7 +2,6 @@
  "as_of": "2026-12-15",
  "calendars": {
   "c0": [
-   "2025-12-16",
    "2025-12-17",
    "2025-12-18",
    "2025-12-19",
@@ -255,7 +254,6 @@
    "2026-12-15"
   ],
   "c1": [
-   "2025-12-18",
    "2025-12-19",
    "2025-12-22",
    "2025-12-23",
@@ -512,7 +510,6 @@
   "SHY": {
    "cal": "c0",
    "px": [
-    80.04,
     80.05,
     80.11,
     80.09,
@@ -772,7 +769,6 @@
   "IUHC": {
    "cal": "c0",
    "px": [
-    151.5,
     151.3,
     151.4,
     152.4,
@@ -1032,7 +1028,6 @@
   "VNQ": {
    "cal": "c0",
    "px": [
-    85.82,
     86.14,
     85.69,
     85.36,
@@ -1292,7 +1287,6 @@
   "EXH9": {
    "cal": "c1",
    "px": [
-    48.17,
     48.56,
     48.16,
     48.59,
@@ -1552,7 +1546,6 @@
   "IUCS": {
    "cal": "c0",
    "px": [
-    77.16,
     77.52,
     77.07,
     76.68,
@@ -1812,7 +1805,6 @@
   "EXH4": {
    "cal": "c1",
    "px": [
-    104.8,
     105.4,
     105.3,
     105.1,
@@ -2072,7 +2064,6 @@
   "EXV1": {
    "cal": "c1",
    "px": [
-    33.28,
     33.54,
     33.47,
     33.62,
@@ -2332,7 +2323,6 @@
   "IUIS": {
    "cal": "c0",
    "px": [
-    154.3,
     151.8,
     152.8,
     154.1,
@@ -2592,7 +2582,6 @@
   "IUCD": {
    "cal": "c0",
    "px": [
-    120.9,
     119.5,
     121.3,
     120.9,
@@ -2852,7 +2841,6 @@
   "IUMS": {
    "cal": "c0",
    "px": [
-    44.2,
     44.39,
     44.37,
     44.56,
@@ -3112,7 +3100,6 @@
   "CSP1": {
    "cal": "c0",
    "px": [
-    671.6,
     664.2,
     669.2,
     675.3,
@@ -3372,7 +3359,6 @@
   "CNDX": {
    "cal": "c0",
    "px": [
-    608.9,
     597.6,
     606.3,
     614.2,
@@ -3632,7 +3618,6 @@
   "IEF": {
    "cal": "c0",
    "px": [
-    92.77,
     92.75,
     92.99,
     92.78,
@@ -3892,7 +3877,7 @@
  },
  "charts_unavailable": [],
  "panel_end_date": "2026-12-15",
- "computed_at_utc": "2026-12-17 13:51 UTC",
+ "computed_at_utc": "2026-12-18 00:51 UTC",
  "holdings": [
   {
    "ticker": "SHY",
@@ -4120,48 +4105,48 @@
  "n_positions": 13,
  "defensive_engaged": false,
  "freshness": {
-  "computed_at_utc": "2026-12-17T13:51:14.951069+00:00",
+  "computed_at_utc": "2026-12-18T00:51:47.597241+00:00",
   "all_current": false,
   "strategies": [
    {
     "sleeve": "A",
     "label": "US sectors",
     "data_through": "2026-12-15",
-    "venue_last_session": "2026-12-16",
-    "sessions_behind": 1,
+    "venue_last_session": "2026-12-17",
+    "sessions_behind": 2,
     "status": "behind",
     "laggards": [],
-    "why_plain": "the data behind this strategy stops on 2026-12-15, while the market has traded to 2026-12-16 — it has not been rebuilt since."
+    "why_plain": "the data behind this strategy stops on 2026-12-15, while the market has traded to 2026-12-17 — it has not been rebuilt since."
    },
    {
     "sleeve": "B",
     "label": "Asset classes",
     "data_through": "2026-12-15",
-    "venue_last_session": "2026-12-16",
-    "sessions_behind": 1,
+    "venue_last_session": "2026-12-17",
+    "sessions_behind": 2,
     "status": "behind",
     "laggards": [],
-    "why_plain": "the data behind this strategy stops on 2026-12-15, while the market has traded to 2026-12-16 — it has not been rebuilt since."
+    "why_plain": "the data behind this strategy stops on 2026-12-15, while the market has traded to 2026-12-17 — it has not been rebuilt since."
    },
    {
     "sleeve": "C",
     "label": "Thematic",
     "data_through": "2026-12-15",
-    "venue_last_session": "2026-12-16",
-    "sessions_behind": 1,
+    "venue_last_session": "2026-12-17",
+    "sessions_behind": 2,
     "status": "behind",
     "laggards": [],
-    "why_plain": "the data behind this strategy stops on 2026-12-15, while the market has traded to 2026-12-16 — it has not been rebuilt since."
+    "why_plain": "the data behind this strategy stops on 2026-12-15, while the market has traded to 2026-12-17 — it has not been rebuilt since."
    },
    {
     "sleeve": "D",
     "label": "Europe sectors",
     "data_through": "2026-12-15",
-    "venue_last_session": "2026-12-16",
-    "sessions_behind": 1,
+    "venue_last_session": "2026-12-17",
+    "sessions_behind": 2,
     "status": "behind",
     "laggards": [],
-    "why_plain": "the data behind this strategy stops on 2026-12-15, while the market has traded to 2026-12-16 — it has not been rebuilt since."
+    "why_plain": "the data behind this strategy stops on 2026-12-15, while the market has traded to 2026-12-17 — it has not been rebuilt since."
    }
   ]
  },
