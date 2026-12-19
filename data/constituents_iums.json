@@ -2,11 +2,11 @@
   "etf": "IUMS",
   "source": "https://www.blackrock.com/varnish-api/uk-retail01-product-data/product-data/api/v2/get-product-data",
   "legacy_csv_source": "https://www.ishares.com/uk/individual/en/products/287104/ishares-s-p-500-materials-sector-ucits-etf-fund/1506575576011.ajax?fileType=csv&fileName=IUMS_holdings&dataType=fund",
-  "fetched_at_utc": "2026-12-16T15:04:59.066238+00:00",
+  "fetched_at_utc": "2026-12-19T14:59:49.113150+00:00",
   "start_friday": "2018-01-05",
-  "end_friday": "2026-12-11",
-  "n_target_fridays": 467,
-  "n_snapshots_written": 467,
+  "end_friday": "2026-12-18",
+  "n_target_fridays": 468,
+  "n_snapshots_written": 468,
   "membership_assumption": "Constituents held static between weekly Friday snapshots. Index typically rebalances quarterly; weekly oversamples membership and protects against off-cycle add/drops.",
   "asset_class_filter": "Equity",
   "ticker_overrides_applied": {},
@@ -48,7 +48,7 @@
     "policy_ref": "DATA_INTEGRITY_POLICY.md"
   },
   "staleness": {
-    "last_real_fetch_date": "2026-12-11",
+    "last_real_fetch_date": "2026-12-18",
     "days_since_last_real_fetch": 0,
     "status": "fresh",
     "warn_threshold_days": 14,
@@ -15535,6 +15535,35 @@
         "LYB",
         "ALB",
         "MOS"
+      ]
+    },
+    "2026-12-18": {
+      "actual_date": "2026-12-18",
+      "n_tickers": 23,
+      "tickers": [
+        "LIN",
+        "NEM",
+        "SHW",
+        "ECL",
+        "FCX",
+        "APD",
+        "NUE",
+        "CRH",
+        "VMC",
+        "MLM",
+        "STLD",
+        "PPG",
+        "PKG",
+        "SW",
+        "IFF",
+        "AMCR",
+        "DOW",
+        "BALL",
+        "CF",
+        "IP",
+        "AVY",
+        "LYB",
+        "ALB"
       ]
     }
   }
