@@ -297,7 +297,7 @@ def check_shared_end_friday(end_fridays: dict[str, str],
         if n_ok:
             out.append(verdict(
                 "G1 populated price tail", OK,
-                f"{n_ok} price caches populated through their newest rows"))
+                f"{n_ok} price caches populated through the last row checked for each panel"))
     if unknown:
         out.append(verdict(
             "G1 populated price tail", WARN,
@@ -903,7 +903,7 @@ def latest_snapshot_actual(consts: dict) -> str | None:
     return (snaps[newest_key] or {}).get("actual_date")
 
 
-def price_cache_side(cache_path: Path, roster: list[str]) -> dict:
+def price_cache_side(cache_path: Path, roster: list[str], *, through: date | None = None) -> dict:
     """Price-side facts for one panel, read from its constituent cache.
 
     status "ok" carries:
@@ -929,6 +929,10 @@ def price_cache_side(cache_path: Path, roster: list[str]) -> dict:
         prices = pd.read_parquet(cache_path)
     except Exception as exc:  # noqa: BLE001 — every unreadable cache is one fact
         return {"status": f"unreadable: {exc}"}
+    if through is not None:
+        # For a verified weekly input, test exactly the session the model
+        # used. Later cache rows are outside this signal and remain untouched.
+        prices = prices.loc[prices.index <= pd.Timestamp(through)]
     if prices.empty:
         return {"status": "empty"}
     held = [t for t in roster if t in prices.columns]
@@ -948,6 +952,16 @@ def price_cache_side(cache_path: Path, roster: list[str]) -> dict:
     }
 
 
+def weekly_price_check(etf, side, required, panel_end):
+    """An earlier populated row cannot substitute for the decision close."""
+    expected = required.isoformat()
+    if side.get("populated_end") != expected or panel_end != expected:
+        return verdict("G1 verified decision prices", FAIL,
+                       f"{etf} requires {expected}, published breadth {panel_end}, "
+                       f"populated cache {side.get('populated_end')} ({side['status']})")
+    return None
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Assert cross-panel coherence of the state a "
@@ -961,6 +975,7 @@ def main(argv: list[str] | None = None) -> int:
                         help="git ref holding the previous committed state "
                         "for the loss check (default: HEAD)")
     parser.add_argument("--component", choices=("all", "core", "europe"), default="all")
+    parser.add_argument("--weekly-release", help="Verify the sealed decision and its completed fills")
     args = parser.parse_args(argv)
 
     if args.end_friday:
@@ -990,6 +1005,18 @@ def main(argv: list[str] | None = None) -> int:
     n_loss_failures = 0
     from component_scope import select_panels
     panels = select_panels(ETFS_ALL, args.component)
+    weekly_panels = set()
+    if args.weekly_release is not None:
+        if args.component != "all":
+            parser.error("weekly fill verification requires all components")
+        import postfill_inputs
+        _, book = postfill_inputs.prepare(ROOT, panels, expected_friday)
+        if book["identity"] != args.weekly_release:
+            raise ValueError("Weekly release has changed")
+        postfill_inputs.verify_fills(ROOT, book)
+        weekly_panels = set(panels) - postfill_inputs.DAILY_BREADTH
+        print(f"Checking {len(weekly_panels)} sealed weekly signals through each decision close. "
+              "Daily risk breadth retains the full price-tail check.")
     for etf in panels:
         key = etf.lower()
         consts_rel = f"data/constituents_{key}.json"
@@ -1041,8 +1068,17 @@ def main(argv: list[str] | None = None) -> int:
                           if snap_dates else [])
         except (KeyError, TypeError):
             roster_now = []
-        price_sides[etf] = price_cache_side(
-            DATA_DIR / f"prices_cache_{key}.parquet", roster_now)
+        cache_path = DATA_DIR / f"prices_cache_{key}.parquet"
+        if etf in weekly_panels:
+            required = expected_panel_end(calendars[etf], expected_friday)
+            side = price_cache_side(cache_path, roster_now, through=required)
+            if etf in TRADED:
+                problem = weekly_price_check(etf, side, required, breadth_ends[etf])
+                if problem:
+                    results.append(problem)
+            price_sides[etf] = side
+        else:
+            price_sides[etf] = price_cache_side(cache_path, roster_now)
 
         # G5 versus the committed baseline.
         old_consts = load_committed_json(consts_rel, args.baseline_ref)

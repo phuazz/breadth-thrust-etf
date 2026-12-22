@@ -332,6 +332,9 @@ def main() -> int:
                    help="Independent capture scope; default retains the full legacy refresh.")
     p.add_argument("--capture-only", action="store_true",
                    help="Europe data collection only: no engines, release, page or email.")
+    p.add_argument("--post-fill", action="store_true",
+                   help="Verify and reuse the committed weekly rosters and rebalance targets. "
+                        "Refresh price panels and run all publication checks.")
     p.add_argument("--skip-soxx-fetch", action="store_true",
                     help="Skip fetch_constituents.py --etf SOXX. Largely "
                          "obsolete since Phase 27 (2026-08-07): SOXX is "
@@ -340,14 +343,8 @@ def main() -> int:
                          "the Akamai-blocked iShares US route and fetches "
                          "as fast as any other ETF.")
     p.add_argument("--deployed-only", action="store_true",
-                   help="Walk only the 24 DEPLOYED panels in step 1, not the "
-                        "14 Europe supersector candidates. For a post-fill "
-                        "re-anchor: candidates are screened, never held, so "
-                        "they cannot affect the book being re-anchored. Cuts "
-                        "step 1 by roughly a third and still produces a "
-                        "COHERENT book — unlike skipping the panels outright, "
-                        "which lets the engines advance past them and is "
-                        "refused by build_simple_page's guard.")
+                   help="Limit the refresh to the 24 deployed panels. Use --post-fill "
+                        "to reuse the verified weekly selection and update traded prices.")
     p.add_argument("--no-tests", action="store_true",
                     help="Skip the final pytest run.")
     p.add_argument("--price-source", choices=("yfinance", "norgate", "auto"),
@@ -375,6 +372,9 @@ def main() -> int:
     # final guard judge a newer Friday than the panels captured at its start.
     target_friday = latest_completed_friday(date.today())
     print(f"settled roster target for this run: {target_friday}", flush=True)
+    if args.post_fill and (not args.deployed_only or args.component != "all"
+                           or args.skip_soxx_fetch or args.no_tests or args.capture_only):
+        p.error("--post-fill requires --deployed-only, all sleeves and full checks")
     if args.capture_only and args.component != "europe":
         p.error("--capture-only requires --component europe")
     if args.component != "all" and args.no_tests:
@@ -405,17 +405,12 @@ def main() -> int:
 
     # ----- Step 1: per-ETF constituents + breadth -----
     #
-    # SKIPPABLE for a post-fill re-anchor (2026-09-02). This step is the whole
-    # cost of the run: 38 ETFs of roster fetching and constituent pricing,
-    # and it is the step exposed to the vendor's rate limiter. On 2026-09-01 a
-    # post-fill run spent 13.3 HOURS on SOXX's compute_breadth alone once
-    # throttled, held the automation clone dirty across two scheduled fires,
-    # and never reached the engines it existed to re-anchor.
-    #
-    # A post-fill run does not need it. A Monday fill ranks on the FRIDAY
-    # close, which the committed panels already carry; what must move is the
-    # ENGINES, onto the prices of the fill just executed. Rosters are a
-    # weekend concern and the weekend cadence still does the full run.
+    # Preserve the weekly selection inputs. Refresh the risk overlay's
+    # daily breadth, traded ETF prices and all valuation checks.
+    weekly = None
+    if args.post_fill:
+        import postfill_inputs
+        revision, weekly = postfill_inputs.prepare(REPO_ROOT, ETFS_ALL, target_friday)
     py = sys.executable
     # Recovery needs deployed D only; research candidates cannot change its book.
     _panels = ETFS_ALL if args.deployed_only or args.capture_only else ETFS_REFRESH
@@ -435,7 +430,9 @@ def main() -> int:
                   f"(previous step took {timings[-1][1]:.0f}s)", flush=True)
             time.sleep(args.throttle)
 
-        if etf == "SOXX" and args.skip_soxx_fetch:
+        if weekly is not None:
+            print(f"[{i}/{len(_panels)}] {etf}: verified weekly constituents", flush=True)
+        elif etf == "SOXX" and args.skip_soxx_fetch:
             print(f"\n[{i}/{len(_panels)}] {etf}: SKIPPED (--skip-soxx-fetch)",
                   flush=True)
         else:
@@ -466,6 +463,9 @@ def main() -> int:
         # change and needs a demonstrated defect, not a tidy-up.
         if etf in _gate_panels and _check_refusals_on_disk([etf]):
             failures.append(f"roster refusal {etf}")
+            continue
+
+        if weekly is not None and etf not in postfill_inputs.DAILY_BREADTH:
             continue
 
         # BTE_PRICE_SOURCE=norgate is honoured by the sleeve engines directly
@@ -525,15 +525,11 @@ def main() -> int:
         return 1
 
     # ----- Step 2: aggregated breadth sweep -----
-    # ALWAYS runs, including under --deployed-only. It aggregates step 1's
-    # output, and step 1 always runs now: the earlier --skip-panels, which
-    # skipped both, produced a book whose engines had advanced past its
-    # panels and which build_simple_page's guard correctly refused to publish
-    # ("freshness says sleeve B reaches 2026-09-01, past the newest data this
-    # refresh produced"). Sleeve A ranks on these panels, so they are part of
-    # a coherent re-anchor rather than an optional extra.
-    ok, dt = run_step("run_ma200_sweep (aggregates per-ETF breadth)",
-                       [py, "scripts/run_ma200_sweep.py"])
+    # Run the aggregate diagnostics on the validated constituent sessions.
+    sweep = [py, "scripts/run_ma200_sweep.py"]
+    if weekly is not None:
+        sweep.append("--post-fill")
+    ok, dt = run_step("run_ma200_sweep (aggregates per-ETF breadth)", sweep)
     timings.append(("run_ma200_sweep", dt))
     if not ok:
         failures.append("run_ma200_sweep")
@@ -574,10 +570,18 @@ def main() -> int:
         from component_scope import engine_in_scope
         if not engine_in_scope(script, args.component):
             continue
-        ok, dt = run_step(label, [py, script])
+        cmd = [py, script]
+        if weekly is not None:
+            cmd.extend(["--weekly-release", weekly["identity"]])
+        ok, dt = run_step(label, cmd)
         timings.append((label, dt))
         if not ok:
             failures.append(label)
+
+    if weekly is not None:
+        if failures:
+            return 1
+        postfill_inputs.verify_fills(REPO_ROOT, weekly)
 
     # Refresh overlay inputs before both the historical overlay and live book.
     # A Europe retry retains the already-verified core overlay decision.
@@ -724,7 +728,8 @@ def main() -> int:
             [py, "scripts/check_pair_integrity.py"]),
         ("VERIFY refresh guard (cross-panel coherence)",
             [py, "scripts/check_refresh_guard.py", "--component", args.component,
-             "--end-friday", target_friday.isoformat()]),
+             "--end-friday", target_friday.isoformat(),
+             *(["--weekly-release", weekly["identity"]] if weekly else [])]),
         ("VERIFY engine price panels (sleeve vs the prices it backtested on)",
             [py, "scripts/check_engine_price_panels.py"]),
         ("VERIFY coverage depth (US panels vs the filed basis; delisted probes)",
@@ -766,6 +771,10 @@ def main() -> int:
                                                         "--component", args.component])
         if not ok:
             return 1
+    if weekly is not None:
+        postfill_inputs.check_unchanged(REPO_ROOT, revision, ETFS_ALL)
+        confirmed = postfill_inputs.verify_fills(REPO_ROOT, weekly)
+        postfill_inputs.save_fills(REPO_ROOT, confirmed)
     print("\nAll steps OK. Review `git status`, commit, push.")
     return 0
 

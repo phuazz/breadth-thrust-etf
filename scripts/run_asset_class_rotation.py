@@ -715,7 +715,7 @@ def walk_forward_K(closes: pd.DataFrame, signal: pd.DataFrame,
 # =========================================================================
 # Main
 # =========================================================================
-def main() -> int:
+def main(weekly_orders=None) -> int:
     print("Loading asset-class universe ...", flush=True)
     closes = download_prices()
     print(f"  {len(closes.columns)} ETFs, {closes.shape[0]} trading days")
@@ -751,7 +751,11 @@ def main() -> int:
         grid[f"K={K}"] = {}
         print(f"\n  --- K = {K} ---")
         for freq_name, freq_code in REBAL_FREQS:
-            r = run_rotation(closes, signal, top_k_by_signal(K), eligible,
+            weight_fn = top_k_by_signal(K)
+            if weekly_orders and K == HEADLINE_K and freq_name == HEADLINE_FREQ_NAME:
+                from postfill_inputs import published_weights
+                weight_fn = published_weights(weight_fn, weekly_orders, closes)
+            r = run_rotation(closes, signal, weight_fn, eligible,
                              rebalance_freq=freq_code)
             st = compute_stats(r["equity"], eligible)
             to = turnover_stats(r["weights"], eligible)
@@ -773,6 +777,9 @@ def main() -> int:
                 latest_rebalance = latest_rebalance_record(
                     r["weights"], signal, r["rebalance_dates"], "signal_pct",
                     eligible)
+                if weekly_orders:
+                    from postfill_inputs import confirm_fills
+                    confirm_fills(latest_rebalance, weekly_orders, r, closes)
 
                 # Per-ETF attribution
                 rets = closes.pct_change().fillna(0).loc[r["weights"].index]
@@ -972,4 +979,5 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    from postfill_inputs import deployed_orders
+    sys.exit(main(deployed_orders("B", sys.argv[1:])))

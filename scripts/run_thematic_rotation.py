@@ -1364,7 +1364,7 @@ def walk_forward_K(closes: pd.DataFrame, signal: pd.DataFrame,
     }
 
 
-def main() -> int:
+def main(weekly_orders=None) -> int:
     print("Loading thematic universe ...", flush=True)
     closes = download_prices()
     # Drop columns that are entirely NaN (rare — should not happen for our list)
@@ -1432,7 +1432,11 @@ def main() -> int:
         print(f"\n  --- K = {K} (signal floor +{int(SIGNAL_FLOOR*100)}%, "
               f"weighter {_WEIGHTER_NAME}) ---")
         for freq_name, freq_code in REBAL_FREQS:
-            r = run_rotation(closes, signal, WEIGHTER_FACTORY(K),
+            weight_fn = WEIGHTER_FACTORY(K)
+            if weekly_orders and K == HEADLINE_K and freq_name == HEADLINE_FREQ_NAME:
+                from postfill_inputs import published_weights
+                weight_fn = published_weights(weight_fn, weekly_orders, closes)
+            r = run_rotation(closes, signal, weight_fn,
                               eligible, rebalance_freq=freq_code)
             st = compute_stats(r["equity"], eligible)
             to = turnover_stats(r["weights"], eligible)
@@ -1454,6 +1458,9 @@ def main() -> int:
                 latest_rebalance = latest_rebalance_record(
                     r["weights"], signal, r["rebalance_dates"], "signal_pct",
                     eligible)
+                if weekly_orders:
+                    from postfill_inputs import confirm_fills
+                    confirm_fills(latest_rebalance, weekly_orders, r, closes)
 
                 # Per-ETF attribution
                 rets = closes.pct_change().fillna(0).loc[r["weights"].index]
@@ -1648,4 +1655,5 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    from postfill_inputs import deployed_orders
+    sys.exit(main(deployed_orders("C", sys.argv[1:])))

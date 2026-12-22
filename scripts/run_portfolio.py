@@ -121,6 +121,10 @@ def _build_panels_for(universe: list[str]) -> tuple[pd.DataFrame, pd.DataFrame, 
         dl_end = (cp.index.max() + pd.Timedelta(days=5)).strftime("%Y-%m-%d")
         cal = _venue_cal(cfg.get("trading_calendar", "NYSE"))
         completed_through = last_completed_session_on(cal, capture_now)
+        # A holiday can put a fill beyond the weekly constituent window.
+        # The provider's end date is exclusive. Python months are 1-indexed.
+        if completed_through is not None:
+            dl_end = max(dl_end, (completed_through + pd.Timedelta(days=1)).date().isoformat())
         ohlc = download_soxx_ohlc(
             dl_start, dl_end, etf=proxy, yf_symbol=proxy,
             completed_through=completed_through)

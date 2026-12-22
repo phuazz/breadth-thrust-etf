@@ -202,7 +202,7 @@ def build_trade_history(weight_panel: pd.DataFrame,
     return out
 
 
-def main() -> int:
+def main(weekly_orders=None) -> int:
     print("Building panels (closes + ma200 breadth) for all ETFs ...", flush=True)
     closes, breadths, etfs_used = build_panels()
     # Phase 20 (Idea 2): build the SIGNAL panel (relative breadth = sector -
@@ -250,7 +250,11 @@ def main() -> int:
         grid[f"K={K}"] = {}
         print(f"\n  --- K = {K} (top-{K}, weighted by breadth excess) ---")
         for freq_name, freq_code in REBAL_FREQS:
-            r = run_portfolio(closes, signal_panel, top_k_breadth_weight(K),
+            weight_fn = top_k_breadth_weight(K)
+            if weekly_orders and K == HEADLINE_K and freq_name == HEADLINE_FREQ_NAME:
+                from postfill_inputs import published_weights
+                weight_fn = published_weights(weight_fn, weekly_orders, closes)
+            r = run_portfolio(closes, signal_panel, weight_fn,
                               eligible, rebalance_freq=freq_code,
                               cost=COST_FRAC)
             eq_window = r["equity"].loc[r["equity"].index >= eligible]
@@ -272,6 +276,7 @@ def main() -> int:
 
             # Snapshot the headline (K=HEADLINE_K, HEADLINE_FREQ_NAME)
             if K == HEADLINE_K and freq_name == HEADLINE_FREQ_NAME:
+                headline_run = r
                 # Trade history
                 trades = build_trade_history(r["weights"], breadths, eligible)
                 # The last rebalance RUN, traded or held (2026-09-03). See
@@ -279,6 +284,9 @@ def main() -> int:
                 latest_rebalance = latest_rebalance_record(
                     r["weights"], breadths, r["rebalance_dates"],
                     "breadth_pct", eligible)
+                if weekly_orders:
+                    from postfill_inputs import confirm_fills
+                    confirm_fills(latest_rebalance, weekly_orders, r, closes)
                 headline_payload = {
                     "K": K,
                     "rebal_freq": freq_name,
@@ -315,10 +323,7 @@ def main() -> int:
     # =====================================================================
     # 3. Headline portfolio: weight panel, attribution, weekly allocation
     # =====================================================================
-    headline_run = run_portfolio(closes, signal_panel,
-                                  top_k_breadth_weight(HEADLINE_K),
-                                  eligible, rebalance_freq=HEADLINE_FREQ,
-                                  cost=COST_FRAC)
+    # Use the same run for the published return, attribution and allocation.
     headline_weights = headline_run["weights"].loc[headline_run["weights"].index >= eligible]
 
     # Per-ETF performance attribution
@@ -496,4 +501,5 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    from postfill_inputs import deployed_orders
+    sys.exit(main(deployed_orders("A", sys.argv[1:])))

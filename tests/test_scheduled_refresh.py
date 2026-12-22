@@ -670,7 +670,7 @@ def _drive(monkeypatch, tmp_path, *, debt, argv, marker_day=None,
     ("weekend", "europe", ["--deployed-only"]),
     ("weekend", "core", []),
     ("weekend", "all", []),
-    ("post-fill", "all", ["--deployed-only"]),
+    ("post-fill", "all", ["--deployed-only", "--post-fill"]),
 ])
 def test_scheduled_refresh_preserves_the_required_panel_scope(
         monkeypatch, tmp_path, cadence, component, expected_scope):

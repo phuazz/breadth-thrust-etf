@@ -195,7 +195,7 @@ def stats_for(equity: pd.Series, alloc: pd.Series, window_start: pd.Timestamp) -
     return st
 
 
-def main() -> int:
+def main(post_fill=False) -> int:
     print("Loading constituent prices + computing ma200 breadth per ETF ...", flush=True)
     per_etf: dict[str, dict] = {}
     eligible_starts: dict[str, pd.Timestamp] = {}
@@ -208,6 +208,9 @@ def main() -> int:
         except FileNotFoundError as e:
             print(f"  {etf:5}  SKIP -- {e}")
             continue
+        if post_fill:
+            from validated_breadth import validated_end
+            cprices = cprices.loc[:validated_end(DATA_DIR, etf)]
         ma200_b = compute_ma200_breadth(cprices, MA_PERIOD)
         # Eligible start = first date ma200 is defined for >= 50% of constituents
         # (avoid period where breadth is computed on a too-small universe).
@@ -533,4 +536,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(post_fill="--post-fill" in sys.argv[1:]))

@@ -196,7 +196,7 @@ def _fx_convert_eur_to_usd(closes: pd.DataFrame) -> pd.DataFrame:
     return closes.multiply(fx, axis=0)
 
 
-def main() -> int:
+def main(weekly_orders=None) -> int:
     print(f"Building Europe sector breadth panels for {len(UNIVERSE_EUROPE_SECTORS)} ETFs ...",
           flush=True)
     closes_eur, breadths, etfs_used = _build_panels_for(UNIVERSE_EUROPE_SECTORS)
@@ -241,7 +241,11 @@ def main() -> int:
         grid[f"K={K}"] = {}
         print(f"\n  --- K = {K} ---")
         for freq_name, freq_code in REBAL_FREQS:
-            r = run_portfolio(closes, breadths, top_k_breadth_weight(K),
+            weight_fn = top_k_breadth_weight(K)
+            if weekly_orders and K == HEADLINE_K and freq_name == HEADLINE_FREQ_NAME:
+                from postfill_inputs import published_weights
+                weight_fn = published_weights(weight_fn, weekly_orders, closes)
+            r = run_portfolio(closes, breadths, weight_fn,
                               eligible, rebalance_freq=freq_code,
                               cost=COST_FRAC, calendar=CALENDAR)
             eq_window = r["equity"].loc[r["equity"].index >= eligible]
@@ -268,6 +272,9 @@ def main() -> int:
                 latest_rebalance = latest_rebalance_record(
                     r["weights"], breadths, r["rebalance_dates"],
                     "breadth_pct", eligible)
+                if weekly_orders:
+                    from postfill_inputs import confirm_fills
+                    confirm_fills(latest_rebalance, weekly_orders, r, closes)
 
                 rets = closes.pct_change().fillna(0).loc[r["weights"].index]
                 rets = rets.loc[rets.index >= eligible]
@@ -580,4 +587,5 @@ def _etf_sector(t):
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    from postfill_inputs import deployed_orders
+    sys.exit(main(deployed_orders("D", sys.argv[1:])))

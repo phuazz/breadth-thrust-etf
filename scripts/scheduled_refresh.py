@@ -15,7 +15,8 @@ BUT guard layers around refresh_all.py:
               git pull --rebase so the run starts from origin HEAD.
   refresh     scripts/refresh_all.py --price-source <source> (default
               norgate since 2026-09-03), plus --deployed-only for the
-              post-fill cadence and the Europe component. Exit 0 there
+              Europe component. Post-fill adds both --deployed-only and
+              --post-fill to reuse the sealed weekly decision. Exit 0 there
               already requires every step green INCLUDING pytest.
   anchor      data/breadth_csp1.json end_date must reach
               nyse_sessions.last_completed_session(now) — catches the silent
@@ -105,18 +106,12 @@ Friday. Found on 2026-08-26: the dashboard was still advertising the 24 August
 fill as PLANNED two days after it, and the Navigo digest quoted SOXX at 6.01%
 of NAV against a post-fill target of 2.78%.
 
-  Tuesday  09:00 SGT  A/B/C re-anchor onto Monday's fill; D still one behind
-  Wednesday 09:00 SGT Xetra's Monday close has settled; D re-anchors too
+  Tuesday  09:00 SGT  Apply the verified weekend instructions at the fill.
+  Wednesday 09:00 SGT Retry for venue holidays or delayed prices.
 
-THE SPLIT IS MEASURED, NOT ASSUMED. data/vendor_availability_log.jsonl (4x
-daily since 2026-08-15) shows the Xetra bar for a session served about three
-hours after that bell, retracted overnight, and settled permanently only the
-following day. At 01:00 UTC (09:00 SGT) Xetra is reliably ONE session behind
-on a weekday: on Tue 2026-08-25 it held Friday's bar while NYSE held Monday's;
-by Wed 2026-08-26 it held Monday's. Tuesday therefore re-anchors 80% of NAV
-and Wednesday completes it — the same shape as the weekend pair, for the same
-reason. A mixed day is disclosed rather than hidden: strategy_freshness.py
-reports per-sleeve reach and the dashboard prints it per sleeve.
+The post-fill run updates ETF prices and the daily risk input against the
+verified weekly rosters. A missing required fill, a modified roster or an unverified
+instruction stops publication. Daily valuation cannot apply a new fill.
 
 All four fire hourly for six hours, with StartWhenAvailable, so a machine off at
 09:00 catches up on power-on.
@@ -1838,11 +1833,13 @@ def main(argv: list[str] | None = None) -> int:
         # Sleeve D ranks on the five deployed Europe panels. Research
         # candidates are outside the component release's guard scope, and
         # a failed candidate fetch must not prevent that release. The
-        # post-fill run also refreshes only deployed panels.
+        # post-fill run reprices the committed weekly panels without a new roster capture.
         cmd = [sys.executable, "scripts/refresh_all.py",
                "--price-source", args.price_source, "--component", component]
         if args.cadence == "post-fill" or component == "europe":
             cmd.append("--deployed-only")
+        if args.cadence == "post-fill":
+            cmd.append("--post-fill")
         log.write(f"\nrunning {' '.join(cmd[1:])} (output follows)\n")
         log.flush()
         refresh_log_start = log.tell()

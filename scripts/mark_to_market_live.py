@@ -1,30 +1,14 @@
 """Daily mark-to-market overlay for the deployed blend.
 
-Why this exists
----------------
-The full pipeline runs weekly on Saturday (after Friday US close). The
-deployed-blend equity series in ``data/risk_overlay.json`` therefore
-ends on Friday's close and stays static all week. For a CIO doing live
-deployment tracking on Tue / Wed / Thu, this is one or more weekdays
-behind.
+The weekend publishes the next decision. The local post-fill job records
+the actual model rebalance on each venue's first eligible session of the
+week. Between fills this script prices those positions and writes
+``data/live_track.json``. It never reads a proposed trade as a filled one,
+fetches constituent lists or re-ranks funds.
 
-The strategy itself rebalances Friday close — the holdings selected
-at Friday close apply Mon→Fri of the following week, with no intra-
-week trading. So computing mid-week NAV does NOT require re-running
-signals, walk-forward, bootstrap, or any other expensive logic. It is
-a simple weighted-buy-and-hold of the latest holdings against this
-week's daily ETF closes.
-
-This script does exactly that and writes ``data/live_track.json`` —
-a small JSON the dashboard appends to the deployed blend equity series
-before computing the WTD hero card and drawing the Performance chart.
-
-Architecture invariant
-----------------------
-This script NEVER touches the backtest engine state. The Friday-anchor
-equity in ``risk_overlay.json`` is the source of truth; ``live_track``
-is a strictly forward-only extension from that anchor. If anything
-disagrees, ``risk_overlay.json`` wins.
+The deployed equity in ``risk_overlay.json`` remains the valuation anchor.
+This job only extends that series forward. An up-to-date price alone
+cannot prove that a scheduled fill has reached the portfolio.
 
 Run
 ---
@@ -184,12 +168,7 @@ def _build_effective_weights(
     weights: dict[str, float] = {}
     for key, sleeve in sleeves.items():
         sw = sleeve_wts[key]
-        trades = (sleeve.get("headline", {}) or {}).get("trade_history", [])
-        if not trades:
-            continue
-        held = {h["etf"]: h["weight"]
-                for h in trades[-1].get("holdings", [])
-                if h.get("etf") and h.get("weight", 0) > 0}
+        held = _sleeve_holdings_as_weights(sleeve)
         if not held:
             continue
 
@@ -243,12 +222,17 @@ def _build_effective_weights(
 
 
 def _sleeve_holdings_as_weights(sleeve: dict) -> dict[str, float]:
-    """Extract within-sleeve weights from the latest trade_history entry.
+    """Use a confirmed fill if available, otherwise the historical trade log.
 
     Returned weights sum to <= 1.0 (cash-floor residual is implicit).
     Zero-weight holdings are filtered out.
     """
-    trades = (sleeve.get("headline", {}) or {}).get("trade_history", [])
+    headline = sleeve.get("headline") or {}
+    latest = headline.get("latest_rebalance") or {}
+    if "weekly_fill" in latest:
+        from postfill_inputs import confirmed_weights
+        return confirmed_weights(latest)
+    trades = headline.get("trade_history", [])
     if not trades:
         return {}
     out: dict[str, float] = {}
@@ -523,6 +507,8 @@ def main() -> int:
     registry = _load_registry()
 
     # --- Deployed-blend effective weights (with EEM tilt + regime gate)
+    from postfill_inputs import check_mark_basis, read_fills
+    check_mark_basis(sleeves, anchor_date, read_fills(DATA_DIR.parent))
     deployed_weights = _build_effective_weights(sleeves, p22_active, regime_state)
     wt_sum = sum(deployed_weights.values())
     print(f"\nDeployed-blend effective NAV weights "
