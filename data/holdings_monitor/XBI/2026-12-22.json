@@ -1,0 +1,1263 @@
+{
+ "etf": "XBI",
+ "as_of": "2026-12-22",
+ "source": "ssga_xlsx",
+ "url": "https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xbi.xlsx",
+ "fetched_at_utc": "2026-12-23T15:37:46+00:00",
+ "n_holdings": 150,
+ "weight_sum_pct": 99.8605,
+ "holdings": [
+  {
+   "ticker": "ORKA",
+   "name": "ORUKA THERAPEUTICS INC",
+   "weight_pct": 1.804218,
+   "shares": 1644647.0,
+   "cusip": "687604108",
+   "sector": null
+  },
+  {
+   "ticker": "ALKS",
+   "name": "ALKERMES PLC",
+   "weight_pct": 1.795564,
+   "shares": 3013238.0,
+   "cusip": "G01767105",
+   "sector": null
+  },
+  {
+   "ticker": "TWST",
+   "name": "TWIST BIOSCIENCE CORP",
+   "weight_pct": 1.634432,
+   "shares": 1422758.0,
+   "cusip": "90184D100",
+   "sector": null
+  },
+  {
+   "ticker": "NTRA",
+   "name": "NATERA INC",
+   "weight_pct": 1.515866,
+   "shares": 527501.0,
+   "cusip": "632307104",
+   "sector": null
+  },
+  {
+   "ticker": "RYTM",
+   "name": "RHYTHM PHARMACEUTICALS INC",
+   "weight_pct": 1.492796,
+   "shares": 1281174.0,
+   "cusip": "76243J105",
+   "sector": null
+  },
+  {
+   "ticker": "TVTX",
+   "name": "TRAVERE THERAPEUTICS INC",
+   "weight_pct": 1.467102,
+   "shares": 2775191.0,
+   "cusip": "89422G107",
+   "sector": null
+  },
+  {
+   "ticker": "SYRE",
+   "name": "SPYRE THERAPEUTICS INC",
+   "weight_pct": 1.460643,
+   "shares": 1545283.0,
+   "cusip": "00773J202",
+   "sector": null
+  },
+  {
+   "ticker": "HALO",
+   "name": "HALOZYME THERAPEUTICS INC",
+   "weight_pct": 1.439403,
+   "shares": 1542138.0,
+   "cusip": "40637H109",
+   "sector": null
+  },
+  {
+   "ticker": "UTHR",
+   "name": "UNITED THERAPEUTICS CORP",
+   "weight_pct": 1.437574,
+   "shares": 283596.0,
+   "cusip": "91307C102",
+   "sector": null
+  },
+  {
+   "ticker": "INSM",
+   "name": "INSMED INC",
+   "weight_pct": 1.431104,
+   "shares": 923536.0,
+   "cusip": "457669307",
+   "sector": null
+  },
+  {
+   "ticker": "MRNA",
+   "name": "MODERNA INC",
+   "weight_pct": 1.426898,
+   "shares": 628150.0,
+   "cusip": "60770K107",
+   "sector": null
+  },
+  {
+   "ticker": "PTGX",
+   "name": "PROTAGONIST THERAPEUTICS INC",
+   "weight_pct": 1.416501,
+   "shares": 1052916.0,
+   "cusip": "74366E102",
+   "sector": null
+  },
+  {
+   "ticker": "ABBV",
+   "name": "ABBVIE INC",
+   "weight_pct": 1.416074,
+   "shares": 539321.0,
+   "cusip": "00287Y109",
+   "sector": null
+  },
+  {
+   "ticker": "BBIO",
+   "name": "BRIDGEBIO PHARMA INC",
+   "weight_pct": 1.415425,
+   "shares": 1749774.0,
+   "cusip": "10806X102",
+   "sector": null
+  },
+  {
+   "ticker": "BIIB",
+   "name": "BIOGEN INC",
+   "weight_pct": 1.413875,
+   "shares": 520389.0,
+   "cusip": "09062X103",
+   "sector": null
+  },
+  {
+   "ticker": "REGN",
+   "name": "REGENERON PHARMACEUTICALS",
+   "weight_pct": 1.40582,
+   "shares": 149479.0,
+   "cusip": "75886F107",
+   "sector": null
+  },
+  {
+   "ticker": "EXEL",
+   "name": "EXELIXIS INC",
+   "weight_pct": 1.395203,
+   "shares": 2275607.0,
+   "cusip": "30161Q104",
+   "sector": null
+  },
+  {
+   "ticker": "AMGN",
+   "name": "AMGEN INC",
+   "weight_pct": 1.388378,
+   "shares": 326316.0,
+   "cusip": "031162100",
+   "sector": null
+  },
+  {
+   "ticker": "DNTH",
+   "name": "DIANTHUS THERAPEUTICS INC",
+   "weight_pct": 1.386906,
+   "shares": 1522149.0,
+   "cusip": "252828108",
+   "sector": null
+  },
+  {
+   "ticker": "ERAS",
+   "name": "ERASCA INC",
+   "weight_pct": 1.386342,
+   "shares": 8346299.0,
+   "cusip": "29479A108",
+   "sector": null
+  },
+  {
+   "ticker": "INCY",
+   "name": "INCYTE CORP",
+   "weight_pct": 1.375585,
+   "shares": 1323623.0,
+   "cusip": "45337C102",
+   "sector": null
+  },
+  {
+   "ticker": "KRYS",
+   "name": "KRYSTAL BIOTECH INC",
+   "weight_pct": 1.374078,
+   "shares": 435739.0,
+   "cusip": "501147102",
+   "sector": null
+  },
+  {
+   "ticker": "NBIX",
+   "name": "NEUROCRINE BIOSCIENCES INC",
+   "weight_pct": 1.372556,
+   "shares": 930796.0,
+   "cusip": "64125C109",
+   "sector": null
+  },
+  {
+   "ticker": "VRTX",
+   "name": "VERTEX PHARMACEUTICALS INC",
+   "weight_pct": 1.370243,
+   "shares": 290635.0,
+   "cusip": "92532F100",
+   "sector": null
+  },
+  {
+   "ticker": "ALNY",
+   "name": "ALNYLAM PHARMACEUTICALS INC",
+   "weight_pct": 1.369353,
+   "shares": 875705.0,
+   "cusip": "02043Q107",
+   "sector": null
+  },
+  {
+   "ticker": "RVMD",
+   "name": "REVOLUTION MEDICINES INC",
+   "weight_pct": 1.355979,
+   "shares": 848416.0,
+   "cusip": "76155X100",
+   "sector": null
+  },
+  {
+   "ticker": "KOD",
+   "name": "KODIAK SCIENCES INC",
+   "weight_pct": 1.354673,
+   "shares": 1349037.0,
+   "cusip": "50015M109",
+   "sector": null
+  },
+  {
+   "ticker": "TGTX",
+   "name": "TG THERAPEUTICS INC",
+   "weight_pct": 1.351552,
+   "shares": 2255014.0,
+   "cusip": "88322Q108",
+   "sector": null
+  },
+  {
+   "ticker": "CYTK",
+   "name": "CYTOKINETICS INC",
+   "weight_pct": 1.350155,
+   "shares": 2952999.0,
+   "cusip": "23282W605",
+   "sector": null
+  },
+  {
+   "ticker": "GILD",
+   "name": "GILEAD SCIENCES INC",
+   "weight_pct": 1.348734,
+   "shares": 916510.0,
+   "cusip": "375558103",
+   "sector": null
+  },
+  {
+   "ticker": "MDGL",
+   "name": "MADRIGAL PHARMACEUTICALS INC",
+   "weight_pct": 1.347725,
+   "shares": 335857.0,
+   "cusip": "558868105",
+   "sector": null
+  },
+  {
+   "ticker": "BMRN",
+   "name": "BIOMARIN PHARMACEUTICAL INC",
+   "weight_pct": 1.3347,
+   "shares": 2318538.0,
+   "cusip": "09061G101",
+   "sector": null
+  },
+  {
+   "ticker": "KYMR",
+   "name": "KYMERA THERAPEUTICS INC",
+   "weight_pct": 1.326346,
+   "shares": 955675.0,
+   "cusip": "501575104",
+   "sector": null
+  },
+  {
+   "ticker": "PCVX",
+   "name": "VAXCYTE INC",
+   "weight_pct": 1.324689,
+   "shares": 3235486.0,
+   "cusip": "92243G108",
+   "sector": null
+  },
+  {
+   "ticker": "ROIV",
+   "name": "ROIVANT SCIENCES LTD",
+   "weight_pct": 1.322983,
+   "shares": 3433419.0,
+   "cusip": "G76279101",
+   "sector": null
+  },
+  {
+   "ticker": "RLAY",
+   "name": "RELAY THERAPEUTICS INC",
+   "weight_pct": 1.279045,
+   "shares": 5502823.0,
+   "cusip": "75943R102",
+   "sector": null
+  },
+  {
+   "ticker": "PRAX",
+   "name": "PRAXIS PRECISION MEDICINES I",
+   "weight_pct": 1.273327,
+   "shares": 419328.0,
+   "cusip": "74006W207",
+   "sector": null
+  },
+  {
+   "ticker": "PTCT",
+   "name": "PTC THERAPEUTICS INC",
+   "weight_pct": 1.265867,
+   "shares": 2289187.0,
+   "cusip": "69366J200",
+   "sector": null
+  },
+  {
+   "ticker": "ARWR",
+   "name": "ARROWHEAD PHARMACEUTICALS IN",
+   "weight_pct": 1.26406,
+   "shares": 3176109.0,
+   "cusip": "04280A100",
+   "sector": null
+  },
+  {
+   "ticker": "IONS",
+   "name": "IONIS PHARMACEUTICALS INC",
+   "weight_pct": 1.262957,
+   "shares": 5185611.0,
+   "cusip": "462222100",
+   "sector": null
+  },
+  {
+   "ticker": "SRRK",
+   "name": "SCHOLAR ROCK HOLDING CORP",
+   "weight_pct": 1.233696,
+   "shares": 3033152.0,
+   "cusip": "80706P103",
+   "sector": null
+  },
+  {
+   "ticker": "CGON",
+   "name": "CG ONCOLOGY INC",
+   "weight_pct": 1.228986,
+   "shares": 1747416.0,
+   "cusip": "156944100",
+   "sector": null
+  },
+  {
+   "ticker": "CDNA",
+   "name": "CAREDX INC",
+   "weight_pct": 1.228877,
+   "shares": 1565355.0,
+   "cusip": "14167L103",
+   "sector": null
+  },
+  {
+   "ticker": "COGT",
+   "name": "COGENT BIOSCIENCES INC",
+   "weight_pct": 1.22088,
+   "shares": 5081280.0,
+   "cusip": "19240Q201",
+   "sector": null
+  },
+  {
+   "ticker": "MIRM",
+   "name": "MIRUM PHARMACEUTICALS INC",
+   "weight_pct": 1.144426,
+   "shares": 1157946.0,
+   "cusip": "604749101",
+   "sector": null
+  },
+  {
+   "ticker": "GRAL",
+   "name": "GRAIL INC",
+   "weight_pct": 1.122917,
+   "shares": 1417224.0,
+   "cusip": "384747101",
+   "sector": null
+  },
+  {
+   "ticker": "ARQT",
+   "name": "ARCUTIS BIOTHERAPEUTICS INC",
+   "weight_pct": 1.092695,
+   "shares": 3552278.0,
+   "cusip": "03969K108",
+   "sector": null
+  },
+  {
+   "ticker": "TNGX",
+   "name": "TANGO THERAPEUTICS INC",
+   "weight_pct": 1.081472,
+   "shares": 4407469.0,
+   "cusip": "87583X109",
+   "sector": null
+  },
+  {
+   "ticker": "CRSP",
+   "name": "CRISPR THERAPEUTICS AG",
+   "weight_pct": 1.032132,
+   "shares": 2886798.0,
+   "cusip": "H17182108",
+   "sector": null
+  },
+  {
+   "ticker": "VKTX",
+   "name": "VIKING THERAPEUTICS INC",
+   "weight_pct": 0.965306,
+   "shares": 3795907.0,
+   "cusip": "92686J106",
+   "sector": null
+  },
+  {
+   "ticker": "VRDN",
+   "name": "VIRIDIAN THERAPEUTICS INC",
+   "weight_pct": 0.896504,
+   "shares": 2433653.0,
+   "cusip": "92790C104",
+   "sector": null
+  },
+  {
+   "ticker": "IRON",
+   "name": "DISC MEDICINE INC",
+   "weight_pct": 0.869348,
+   "shares": 1154133.0,
+   "cusip": "254604101",
+   "sector": null
+  },
+  {
+   "ticker": "DYN",
+   "name": "DYNE THERAPEUTICS INC",
+   "weight_pct": 0.853113,
+   "shares": 5102475.0,
+   "cusip": "26818M108",
+   "sector": null
+  },
+  {
+   "ticker": "SMMT",
+   "name": "SUMMIT THERAPEUTICS INC",
+   "weight_pct": 0.839261,
+   "shares": 4039917.0,
+   "cusip": "86627T108",
+   "sector": null
+  },
+  {
+   "ticker": "IMVT",
+   "name": "IMMUNOVANT INC",
+   "weight_pct": 0.787486,
+   "shares": 2479281.0,
+   "cusip": "45258J102",
+   "sector": null
+  },
+  {
+   "ticker": "IOVA",
+   "name": "IOVANCE BIOTHERAPEUTICS INC",
+   "weight_pct": 0.758478,
+   "shares": 13535625.0,
+   "cusip": "462260100",
+   "sector": null
+  },
+  {
+   "ticker": "CELC",
+   "name": "CELCUITY INC",
+   "weight_pct": 0.742059,
+   "shares": 1360314.0,
+   "cusip": "15102K100",
+   "sector": null
+  },
+  {
+   "ticker": "VCYT",
+   "name": "VERACYTE INC",
+   "weight_pct": 0.716112,
+   "shares": 2207705.0,
+   "cusip": "92337F107",
+   "sector": null
+  },
+  {
+   "ticker": "BEAM",
+   "name": "BEAM THERAPEUTICS INC",
+   "weight_pct": 0.656154,
+   "shares": 2750720.0,
+   "cusip": "07373V105",
+   "sector": null
+  },
+  {
+   "ticker": "ACAD",
+   "name": "ACADIA PHARMACEUTICALS INC",
+   "weight_pct": 0.648989,
+   "shares": 3957081.0,
+   "cusip": "004225108",
+   "sector": null
+  },
+  {
+   "ticker": "PVLA",
+   "name": "PALVELLA THERAPEUTICS INC",
+   "weight_pct": 0.643131,
+   "shares": 422308.0,
+   "cusip": "697947109",
+   "sector": null
+  },
+  {
+   "ticker": "CAI",
+   "name": "CARIS LIFE SCIENCES INC",
+   "weight_pct": 0.637371,
+   "shares": 4126983.0,
+   "cusip": "142152107",
+   "sector": null
+  },
+  {
+   "ticker": "XNCR",
+   "name": "XENCOR INC",
+   "weight_pct": 0.636821,
+   "shares": 1939289.0,
+   "cusip": "98401F105",
+   "sector": null
+  },
+  {
+   "ticker": "ADMA",
+   "name": "ADMA BIOLOGICS INC",
+   "weight_pct": 0.615568,
+   "shares": 5220978.0,
+   "cusip": "000899104",
+   "sector": null
+  },
+  {
+   "ticker": "DNLI",
+   "name": "DENALI THERAPEUTICS INC",
+   "weight_pct": 0.608184,
+   "shares": 3014864.0,
+   "cusip": "24823R105",
+   "sector": null
+  },
+  {
+   "ticker": "VERA",
+   "name": "VERA THERAPEUTICS INC",
+   "weight_pct": 0.591735,
+   "shares": 2294834.0,
+   "cusip": "92337R101",
+   "sector": null
+  },
+  {
+   "ticker": "CLDX",
+   "name": "CELLDEX THERAPEUTICS INC",
+   "weight_pct": 0.574493,
+   "shares": 2237452.0,
+   "cusip": "15117B202",
+   "sector": null
+  },
+  {
+   "ticker": "IDYA",
+   "name": "IDEAYA BIOSCIENCES INC",
+   "weight_pct": 0.550377,
+   "shares": 2229778.0,
+   "cusip": "45166A102",
+   "sector": null
+  },
+  {
+   "ticker": "REPL",
+   "name": "REPLIMUNE GROUP INC",
+   "weight_pct": 0.54042,
+   "shares": 2530372.0,
+   "cusip": "76029N106",
+   "sector": null
+  },
+  {
+   "ticker": "RARE",
+   "name": "ULTRAGENYX PHARMACEUTICAL IN",
+   "weight_pct": 0.530283,
+   "shares": 3018637.0,
+   "cusip": "90400D108",
+   "sector": null
+  },
+  {
+   "ticker": "SLS",
+   "name": "SELLAS LIFE SCIENCES GROUP I",
+   "weight_pct": 0.522489,
+   "shares": 5660799.0,
+   "cusip": "81642T209",
+   "sector": null
+  },
+  {
+   "ticker": "IBRX",
+   "name": "IMMUNITYBIO INC",
+   "weight_pct": 0.520976,
+   "shares": 14567598.0,
+   "cusip": "45256X103",
+   "sector": null
+  },
+  {
+   "ticker": "RXRX",
+   "name": "RECURSION PHARMACEUTICALS A",
+   "weight_pct": 0.520475,
+   "shares": 19298288.0,
+   "cusip": "75629V104",
+   "sector": null
+  },
+  {
+   "ticker": "AGIO",
+   "name": "AGIOS PHARMACEUTICALS INC",
+   "weight_pct": 0.508654,
+   "shares": 1841820.0,
+   "cusip": "00847X104",
+   "sector": null
+  },
+  {
+   "ticker": "BCRX",
+   "name": "BIOCRYST PHARMACEUTICALS INC",
+   "weight_pct": 0.502967,
+   "shares": 7785809.0,
+   "cusip": "09058V103",
+   "sector": null
+  },
+  {
+   "ticker": "TRAX",
+   "name": "FIRST TRACKS BIOTHERAPEU W/I",
+   "weight_pct": 0.491352,
+   "shares": 1093180.0,
+   "cusip": "337185102",
+   "sector": null
+  },
+  {
+   "ticker": "BHVN",
+   "name": "BIOHAVEN LTD",
+   "weight_pct": 0.48824,
+   "shares": 4118758.0,
+   "cusip": "G1110E107",
+   "sector": null
+  },
+  {
+   "ticker": "VCEL",
+   "name": "VERICEL CORP",
+   "weight_pct": 0.479125,
+   "shares": 848824.0,
+   "cusip": "92346J108",
+   "sector": null
+  },
+  {
+   "ticker": "RCUS",
+   "name": "ARCUS BIOSCIENCES INC",
+   "weight_pct": 0.465561,
+   "shares": 3317920.0,
+   "cusip": "03969F109",
+   "sector": null
+  },
+  {
+   "ticker": "STOK",
+   "name": "STOKE THERAPEUTICS INC",
+   "weight_pct": 0.433132,
+   "shares": 1432696.0,
+   "cusip": "86150R107",
+   "sector": null
+  },
+  {
+   "ticker": "NRIX",
+   "name": "NURIX THERAPEUTICS INC",
+   "weight_pct": 0.417817,
+   "shares": 2952735.0,
+   "cusip": "67080M103",
+   "sector": null
+  },
+  {
+   "ticker": "SRPT",
+   "name": "SAREPTA THERAPEUTICS INC",
+   "weight_pct": 0.414261,
+   "shares": 3431373.0,
+   "cusip": "803607100",
+   "sector": null
+  },
+  {
+   "ticker": "PBLS",
+   "name": "PARABILIS MEDICINES INC",
+   "weight_pct": 0.410418,
+   "shares": 1167246.0,
+   "cusip": "698955101",
+   "sector": null
+  },
+  {
+   "ticker": "QURE",
+   "name": "UNIQURE NV",
+   "weight_pct": 0.3839,
+   "shares": 2196745.0,
+   "cusip": "N90064101",
+   "sector": null
+  },
+  {
+   "ticker": "NVAX",
+   "name": "NOVAVAX INC",
+   "weight_pct": 0.374495,
+   "shares": 5480178.0,
+   "cusip": "670002401",
+   "sector": null
+  },
+  {
+   "ticker": "NTLA",
+   "name": "INTELLIA THERAPEUTICS INC",
+   "weight_pct": 0.363898,
+   "shares": 4253285.0,
+   "cusip": "45826J105",
+   "sector": null
+  },
+  {
+   "ticker": "ABSI",
+   "name": "ABSCI CORP",
+   "weight_pct": 0.350853,
+   "shares": 4557003.0,
+   "cusip": "00091E109",
+   "sector": null
+  },
+  {
+   "ticker": "IMNM",
+   "name": "IMMUNOME INC",
+   "weight_pct": 0.324151,
+   "shares": 2627479.0,
+   "cusip": "45257U108",
+   "sector": null
+  },
+  {
+   "ticker": "NKTR",
+   "name": "NEKTAR THERAPEUTICS",
+   "weight_pct": 0.317219,
+   "shares": 1261880.0,
+   "cusip": "640268306",
+   "sector": null
+  },
+  {
+   "ticker": "VIR",
+   "name": "VIR BIOTECHNOLOGY INC",
+   "weight_pct": 0.313758,
+   "shares": 3895411.0,
+   "cusip": "92764N102",
+   "sector": null
+  },
+  {
+   "ticker": "ANAB",
+   "name": "ANAPTYSBIO INC",
+   "weight_pct": 0.308207,
+   "shares": 690190.0,
+   "cusip": "032724106",
+   "sector": null
+  },
+  {
+   "ticker": "VSTM",
+   "name": "VERASTEM INC",
+   "weight_pct": 0.29987,
+   "shares": 4023367.0,
+   "cusip": "92337C203",
+   "sector": null
+  },
+  {
+   "ticker": "MLYS",
+   "name": "MINERALYS THERAPEUTICS INC",
+   "weight_pct": 0.285644,
+   "shares": 2393115.0,
+   "cusip": "603170101",
+   "sector": null
+  },
+  {
+   "ticker": "TYRA",
+   "name": "TYRA BIOSCIENCES INC",
+   "weight_pct": 0.284611,
+   "shares": 1248460.0,
+   "cusip": "90240B106",
+   "sector": null
+  },
+  {
+   "ticker": "DMRA",
+   "name": "DAMORA THERAPEUTICS INC",
+   "weight_pct": 0.269136,
+   "shares": 893198.0,
+   "cusip": "G2646Y104",
+   "sector": null
+  },
+  {
+   "ticker": "TSHA",
+   "name": "TAYSHA GENE THERAPIES INC",
+   "weight_pct": 0.266541,
+   "shares": 7558970.0,
+   "cusip": "877619106",
+   "sector": null
+  },
+  {
+   "ticker": "ZBIO",
+   "name": "ZENAS BIOPHARMA INC",
+   "weight_pct": 0.253778,
+   "shares": 1133135.0,
+   "cusip": "98937L105",
+   "sector": null
+  },
+  {
+   "ticker": "COAG",
+   "name": "HEMAB THERAPEUTICS HOLDINGS",
+   "weight_pct": 0.249449,
+   "shares": 563902.0,
+   "cusip": "423494103",
+   "sector": null
+  },
+  {
+   "ticker": "PGEN",
+   "name": "PRECIGEN INC",
+   "weight_pct": 0.246294,
+   "shares": 6101837.0,
+   "cusip": "74017N105",
+   "sector": null
+  },
+  {
+   "ticker": "MNKD",
+   "name": "MANNKIND CORP",
+   "weight_pct": 0.242942,
+   "shares": 6229731.0,
+   "cusip": "56400P706",
+   "sector": null
+  },
+  {
+   "ticker": "ARDX",
+   "name": "ARDELYX INC",
+   "weight_pct": 0.242875,
+   "shares": 8278239.0,
+   "cusip": "039697107",
+   "sector": null
+  },
+  {
+   "ticker": "JBIO",
+   "name": "JADE BIOSCIENCES INC",
+   "weight_pct": 0.242289,
+   "shares": 1599976.0,
+   "cusip": "008064206",
+   "sector": null
+  },
+  {
+   "ticker": "ORIC",
+   "name": "ORIC PHARMACEUTICALS INC",
+   "weight_pct": 0.239215,
+   "shares": 2980043.0,
+   "cusip": "68622P109",
+   "sector": null
+  },
+  {
+   "ticker": "SVRA",
+   "name": "SAVARA INC",
+   "weight_pct": 0.233119,
+   "shares": 6077230.0,
+   "cusip": "805111101",
+   "sector": null
+  },
+  {
+   "ticker": "INBX",
+   "name": "INHIBRX BIOSCIENCES INC",
+   "weight_pct": 0.233092,
+   "shares": 342924.0,
+   "cusip": "45720N103",
+   "sector": null
+  },
+  {
+   "ticker": "SNDX",
+   "name": "SYNDAX PHARMACEUTICALS INC",
+   "weight_pct": 0.220214,
+   "shares": 3036288.0,
+   "cusip": "87164F105",
+   "sector": null
+  },
+  {
+   "ticker": "VOR",
+   "name": "VOR BIOPHARMA INC",
+   "weight_pct": 0.217522,
+   "shares": 1132512.0,
+   "cusip": "929033207",
+   "sector": null
+  },
+  {
+   "ticker": "KURA",
+   "name": "KURA ONCOLOGY INC",
+   "weight_pct": 0.205313,
+   "shares": 3301595.0,
+   "cusip": "50127T109",
+   "sector": null
+  },
+  {
+   "ticker": "SGMT",
+   "name": "SAGIMET BIOSCIENCES INC A",
+   "weight_pct": 0.200348,
+   "shares": 2207678.0,
+   "cusip": "786700104",
+   "sector": null
+  },
+  {
+   "ticker": "FRNM",
+   "name": "FREENOME INC",
+   "weight_pct": 0.1949,
+   "shares": 2031387.0,
+   "cusip": "35661P100",
+   "sector": null
+  },
+  {
+   "ticker": "CRVS",
+   "name": "CORVUS PHARMACEUTICALS INC",
+   "weight_pct": 0.190952,
+   "shares": 2048606.0,
+   "cusip": "221015100",
+   "sector": null
+  },
+  {
+   "ticker": "GLUE",
+   "name": "MONTE ROSA THERAPEUTICS INC",
+   "weight_pct": 0.189438,
+   "shares": 2233203.0,
+   "cusip": "61225M102",
+   "sector": null
+  },
+  {
+   "ticker": "PRME",
+   "name": "PRIME MEDICINE INC",
+   "weight_pct": 0.181012,
+   "shares": 4905270.0,
+   "cusip": "74168J101",
+   "sector": null
+  },
+  {
+   "ticker": "RIGL",
+   "name": "RIGEL PHARMACEUTICALS INC",
+   "weight_pct": 0.173345,
+   "shares": 501445.0,
+   "cusip": "766559702",
+   "sector": null
+  },
+  {
+   "ticker": "IRWD",
+   "name": "IRONWOOD PHARMACEUTICALS INC",
+   "weight_pct": 0.166668,
+   "shares": 2792676.0,
+   "cusip": "46333X108",
+   "sector": null
+  },
+  {
+   "ticker": "GERN",
+   "name": "GERON CORP",
+   "weight_pct": 0.164054,
+   "shares": 18440378.0,
+   "cusip": "374163103",
+   "sector": null
+  },
+  {
+   "ticker": "KLRA",
+   "name": "KAILERA THERAPEUTICS INC",
+   "weight_pct": 0.16024,
+   "shares": 1269790.0,
+   "cusip": "482931102",
+   "sector": null
+  },
+  {
+   "ticker": "MYGN",
+   "name": "MYRIAD GENETICS INC",
+   "weight_pct": 0.15761,
+   "shares": 2817252.0,
+   "cusip": "62855J104",
+   "sector": null
+  },
+  {
+   "ticker": "OLMA",
+   "name": "OLEMA ONCOLOGY INC",
+   "weight_pct": 0.152428,
+   "shares": 2192558.0,
+   "cusip": "68062P106",
+   "sector": null
+  },
+  {
+   "ticker": "JANX",
+   "name": "JANUX THERAPEUTICS INC",
+   "weight_pct": 0.150977,
+   "shares": 1689085.0,
+   "cusip": "47103J105",
+   "sector": null
+  },
+  {
+   "ticker": "AVBP",
+   "name": "ARRIVENT BIOPHARMA INC",
+   "weight_pct": 0.147723,
+   "shares": 1532402.0,
+   "cusip": "04272N102",
+   "sector": null
+  },
+  {
+   "ticker": "FDMT",
+   "name": "4D MOLECULAR THERAPEUTICS IN",
+   "weight_pct": 0.145594,
+   "shares": 1680247.0,
+   "cusip": "35104E100",
+   "sector": null
+  },
+  {
+   "ticker": "ABUS",
+   "name": "ARBUTUS BIOPHARMA CORP",
+   "weight_pct": 0.145009,
+   "shares": 3881704.0,
+   "cusip": "03879J100",
+   "sector": null
+  },
+  {
+   "ticker": "QUIT",
+   "name": "ACHIEVE LIFE SCIENCES INC",
+   "weight_pct": 0.143677,
+   "shares": 3147447.0,
+   "cusip": "004468500",
+   "sector": null
+  },
+  {
+   "ticker": "RGNX",
+   "name": "REGENXBIO INC",
+   "weight_pct": 0.13808,
+   "shares": 2272040.0,
+   "cusip": "75901B107",
+   "sector": null
+  },
+  {
+   "ticker": "SLDB",
+   "name": "SOLID BIOSCIENCES INC",
+   "weight_pct": 0.136866,
+   "shares": 2155123.0,
+   "cusip": "83422E204",
+   "sector": null
+  },
+  {
+   "ticker": "IMMX",
+   "name": "IMMIX BIOPHARMA INC",
+   "weight_pct": 0.135891,
+   "shares": 2461098.0,
+   "cusip": "45258H106",
+   "sector": null
+  },
+  {
+   "ticker": "SANA",
+   "name": "SANA BIOTECHNOLOGY INC",
+   "weight_pct": 0.130923,
+   "shares": 5312001.0,
+   "cusip": "799566104",
+   "sector": null
+  },
+  {
+   "ticker": "CTMX",
+   "name": "CYTOMX THERAPEUTICS INC",
+   "weight_pct": 0.130518,
+   "shares": 7056418.0,
+   "cusip": "23284F105",
+   "sector": null
+  },
+  {
+   "ticker": "IRD",
+   "name": "OPUS GENETICS INC",
+   "weight_pct": 0.129593,
+   "shares": 2464997.0,
+   "cusip": "67577R102",
+   "sector": null
+  },
+  {
+   "ticker": "AVTX",
+   "name": "AVALO THERAPEUTICS INC",
+   "weight_pct": 0.128454,
+   "shares": 1889812.0,
+   "cusip": "05338F306",
+   "sector": null
+  },
+  {
+   "ticker": "SRZN",
+   "name": "SURROZEN INC",
+   "weight_pct": 0.127827,
+   "shares": 438140.0,
+   "cusip": "86889P208",
+   "sector": null
+  },
+  {
+   "ticker": "ANNX",
+   "name": "ANNEXON INC",
+   "weight_pct": 0.127205,
+   "shares": 8359820.0,
+   "cusip": "03589W102",
+   "sector": null
+  },
+  {
+   "ticker": "CGEM",
+   "name": "CULLINAN THERAPEUTICS INC",
+   "weight_pct": 0.125896,
+   "shares": 1849697.0,
+   "cusip": "230031106",
+   "sector": null
+  },
+  {
+   "ticker": "AKTS",
+   "name": "AKTIS ONCOLOGY INC",
+   "weight_pct": 0.116931,
+   "shares": 765712.0,
+   "cusip": "01021M104",
+   "sector": null
+  },
+  {
+   "ticker": "CLYM",
+   "name": "CLIMB BIO INC",
+   "weight_pct": 0.115526,
+   "shares": 1102538.0,
+   "cusip": "28658R106",
+   "sector": null
+  },
+  {
+   "ticker": "BCAX",
+   "name": "BICARA THERAPEUTICS INC",
+   "weight_pct": 0.113019,
+   "shares": 1336643.0,
+   "cusip": "055477103",
+   "sector": null
+  },
+  {
+   "ticker": "RCEL",
+   "name": "AVITA MEDICAL INC",
+   "weight_pct": 0.111322,
+   "shares": 640341.0,
+   "cusip": "05380C102",
+   "sector": null
+  },
+  {
+   "ticker": "MNPR",
+   "name": "MONOPAR THERAPEUTICS INC",
+   "weight_pct": 0.110645,
+   "shares": 160606.0,
+   "cusip": "61023L207",
+   "sector": null
+  },
+  {
+   "ticker": "STTK",
+   "name": "SHATTUCK LABS INC",
+   "weight_pct": 0.107305,
+   "shares": 2886480.0,
+   "cusip": "82024L103",
+   "sector": null
+  },
+  {
+   "ticker": "ASMB",
+   "name": "ASSEMBLY BIOSCIENCES INC",
+   "weight_pct": 0.097543,
+   "shares": 464247.0,
+   "cusip": "045396207",
+   "sector": null
+  },
+  {
+   "ticker": "OBX",
+   "name": "OBSIDIAN THERAPEUTICS INC",
+   "weight_pct": 0.097401,
+   "shares": 697320.0,
+   "cusip": "67448A106",
+   "sector": null
+  },
+  {
+   "ticker": "NGNE",
+   "name": "NEUROGENE INC",
+   "weight_pct": 0.097273,
+   "shares": 573660.0,
+   "cusip": "64135M105",
+   "sector": null
+  },
+  {
+   "ticker": "DSGN",
+   "name": "DESIGN THERAPEUTICS INC",
+   "weight_pct": 0.09587,
+   "shares": 1230623.0,
+   "cusip": "25056L103",
+   "sector": null
+  },
+  {
+   "ticker": "MDXG",
+   "name": "MIMEDX GROUP INC",
+   "weight_pct": 0.095028,
+   "shares": 3571718.0,
+   "cusip": "602496101",
+   "sector": null
+  },
+  {
+   "ticker": "AURA",
+   "name": "AURA BIOSCIENCES INC",
+   "weight_pct": 0.089759,
+   "shares": 1405307.0,
+   "cusip": "05153U107",
+   "sector": null
+  },
+  {
+   "ticker": "CBIO",
+   "name": "CRESCENT BIOPHARMA INC",
+   "weight_pct": 0.082387,
+   "shares": 383952.0,
+   "cusip": "G2545C104",
+   "sector": null
+  },
+  {
+   "ticker": "OVID",
+   "name": "OVID THERAPEUTICS INC",
+   "weight_pct": 0.071465,
+   "shares": 3028319.0,
+   "cusip": "690469101",
+   "sector": null
+  },
+  {
+   "ticker": "KRSA",
+   "name": "KORSANA BIOSCIENCES INC",
+   "weight_pct": 0.069335,
+   "shares": 189105.0,
+   "cusip": "G53152107",
+   "sector": null
+  },
+  {
+   "ticker": "PRTA",
+   "name": "PROTHENA CORP PLC",
+   "weight_pct": 0.068572,
+   "shares": 977380.0,
+   "cusip": "G72800108",
+   "sector": null
+  }
+ ],
+ "dropped": [
+  {
+   "raw": "-",
+   "name": "CONTRA METSERA INC",
+   "reason": "non-equity row"
+  },
+  {
+   "raw": "-",
+   "name": "SSI US GOV MONEY MARKET CLASS",
+   "reason": "non-equity row"
+  },
+  {
+   "raw": "-",
+   "name": "CONTRA AKERO THERAPEUT",
+   "reason": "non-equity row"
+  },
+  {
+   "raw": "-",
+   "name": "CONTRA INHIBRX INC",
+   "reason": "non-equity row"
+  },
+  {
+   "raw": "-",
+   "name": "CONTRA MIRATI THERAPEU",
+   "reason": "non-equity row"
+  },
+  {
+   "raw": "-",
+   "name": "CONTRA VERVE THERAPEUT",
+   "reason": "non-equity row"
+  },
+  {
+   "raw": "-",
+   "name": "CONTRA BLUEPRINT MEDIC",
+   "reason": "non-equity row"
+  },
+  {
+   "raw": "-",
+   "name": "US DOLLAR",
+   "reason": "non-equity row"
+  },
+  {
+   "raw": "2200963D",
+   "name": "OMNIAB INC   12.5 EARNOUT",
+   "reason": "not a US equity symbol"
+  },
+  {
+   "raw": "2200964D",
+   "name": "OMNIAB INC   15.00 EARNOUT",
+   "reason": "not a US equity symbol"
+  }
+ ]
+}
