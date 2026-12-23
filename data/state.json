@@ -1,16 +1,16 @@
 {
   "contract_version": "1",
   "emitted_by": "breadth-thrust-etf",
-  "emitted_at": "2026-12-22T02:50:47+00:00",
+  "emitted_at": "2026-12-23T01:36:00+00:00",
   "signals": {
     "engine_phase19_gate": {
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "state": "RISK_ON",
-      "value": 0.4215,
+      "value": 0.4235,
       "zone": "since 2026-04-14",
       "horizon": "weeks-months",
       "source_file": "data/risk_overlay.json",
-      "computed_at": "2026-12-19T16:30:51+00:00",
+      "computed_at": "2026-12-22T13:33:27+00:00",
       "role": "engine-internal",
       "evidence_grade": "deployed-engine",
       "licence": "public",
@@ -18,13 +18,13 @@
       "action_hint": "none"
     },
     "engine_phase22_em_tilt": {
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "state": "OFF",
       "value": 0.0784,
       "zone": "since 2026-09-15",
       "horizon": "weeks-months",
       "source_file": "data/risk_overlay.json",
-      "computed_at": "2026-12-19T16:30:51+00:00",
+      "computed_at": "2026-12-22T13:33:27+00:00",
       "role": "engine-internal",
       "evidence_grade": "deployed-engine",
       "licence": "public",
@@ -32,13 +32,13 @@
       "action_hint": "none"
     },
     "engine_live_blend": {
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "state": "DEPLOYED",
-      "value": 13,
+      "value": 11,
       "zone": "blend_35_35_10_20_gated_eem_tilted",
       "horizon": "weekly rebalance",
       "source_file": "data/live_track.json",
-      "computed_at": "2026-12-22 02:47 UTC",
+      "computed_at": "2026-12-23 01:31 UTC",
       "role": "engine-internal",
       "evidence_grade": "deployed-engine",
       "licence": "public",
