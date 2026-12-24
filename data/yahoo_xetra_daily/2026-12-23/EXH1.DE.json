@@ -1,0 +1,99 @@
+{
+  "acquired_at": "2026-12-24T01:38:16.220897+00:00",
+  "chart": {
+    "meta": {
+      "currency": "EUR",
+      "symbol": "EXH1.DE",
+      "exchangeName": "GER",
+      "isCMEFuture": false,
+      "fullExchangeName": "XETRA",
+      "instrumentType": "ETF",
+      "firstTradeDate": 1199260800,
+      "regularMarketTime": 1798043753,
+      "hasPrePostMarketData": false,
+      "gmtoffset": 3600,
+      "timezone": "CET",
+      "exchangeTimezoneName": "Europe/Berlin",
+      "regularMarketPrice": 56.37,
+      "regularMarketChangePercent": 0.374,
+      "fulldayPrice": 56.37,
+      "fulldayChange": 0.21,
+      "fulldayChangePercent": 0.374,
+      "fiftyTwoWeekHigh": 60.35,
+      "fiftyTwoWeekLow": 40.135,
+      "regularMarketDayHigh": 56.37,
+      "regularMarketDayLow": 55.85,
+      "regularMarketVolume": 10871,
+      "longName": "iShares STOXX Europe 600 Oil & Gas UCITS ETF (DE)",
+      "shortName": "iSh.ST.Eu.600 Oil&Gas U.ETF DEI",
+      "chartPreviousClose": 56.16,
+      "priceHint": 2,
+      "currentTradingPeriod": {
+        "pre": {
+          "timezone": "CET",
+          "start": 1798005600,
+          "end": 1798012800,
+          "gmtoffset": 3600
+        },
+        "regular": {
+          "timezone": "CET",
+          "start": 1798012800,
+          "end": 1798043400,
+          "gmtoffset": 3600
+        },
+        "post": {
+          "timezone": "CET",
+          "start": 1798043400,
+          "end": 1798054200,
+          "gmtoffset": 3600
+        }
+      },
+      "dataGranularity": "1d",
+      "range": "1d",
+      "validRanges": [
+        "1d",
+        "5d",
+        "1mo",
+        "3mo",
+        "6mo",
+        "1y",
+        "2y",
+        "5y",
+        "10y",
+        "ytd",
+        "max"
+      ]
+    },
+    "timestamp": [
+      1798043753
+    ],
+    "indicators": {
+      "quote": [
+        {
+          "low": [
+            55.849998474121094
+          ],
+          "high": [
+            56.369998931884766
+          ],
+          "volume": [
+            10871
+          ],
+          "open": [
+            56.029998779296875
+          ],
+          "close": [
+            56.369998931884766
+          ]
+        }
+      ],
+      "adjclose": [
+        {
+          "adjclose": [
+            56.369998931884766
+          ]
+        }
+      ]
+    }
+  }
+}
