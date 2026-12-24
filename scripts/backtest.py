@@ -408,12 +408,16 @@ def _settle_spy_tail(out: pd.DataFrame, start: str, end: str,
     re-source the sessions it withheld. Returns ``(frame, record)``."""
     import os  # noqa: PLC0415
 
+    # A live quote for the open session can hide a missing previous close.
+    # Bound the whole frame before deciding whether the gap is at the tail.
+    cap = spy_tail_cap(end, now_utc)
+    if cap is not None:
+        out = out.loc[out.index <= cap]
     close = pd.to_numeric(out["Close"], errors="coerce")
     priced = close.dropna()
     if priced.empty:
         return out, None
     last = priced.index.max()
-    cap = spy_tail_cap(end, now_utc)
     blank = [d for d in close.index[close.isna()]
              if d > last and (cap is None or d <= cap)]
     behind = cap is not None and last < cap
@@ -484,6 +488,7 @@ def download_spy_close(start: str, end: str,
     """
     from price_panel_guard import fetched_frame_is_worse  # noqa: PLC0415
 
+    acquisition_started = now_utc or datetime.now(timezone.utc)
     cached = None
     if SPY_CACHE.exists():
         try:
@@ -493,8 +498,12 @@ def download_spy_close(start: str, end: str,
         if cached is not None and len(cached):
             if (cached.index.min() <= pd.Timestamp(start)
                     and cached.index.max() >= pd.Timestamp(end)):
-                return cached["Close"].loc[start:end]
-    acquisition_started = now_utc or datetime.now(timezone.utc)
+                window = cached.loc[start:end, ["Close"]]
+                settled, record = _settle_spy_tail(window, start, end, acquisition_started)
+                series = settled["Close"]
+                if record is not None:
+                    series.attrs["tail_from_norgate"] = record
+                return series
     raw = yf.download("SPY", start=start, end=end, auto_adjust=True,
                       progress=False, threads=False)
     if isinstance(raw.columns, pd.MultiIndex):

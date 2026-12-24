@@ -360,6 +360,42 @@ def test_a_complete_fetch_never_asks_norgate(site, monkeypatch, capsys):
     assert "SPY benchmark" not in capsys.readouterr().out
 
 
+@pytest.mark.parametrize("open_day,previous", [
+    ("2026-12-23", "2026-12-22"),
+    ("2026-12-01", "2026-11-30"),
+    ("2027-01-04", "2026-12-31"),
+])
+@pytest.mark.parametrize("cached", [False, True])
+def test_intraday_quote_cannot_hide_missing_last_close(site, monkeypatch,
+                                                       open_day, previous, cached):
+    # Python months are 1-indexed. 16:00 UTC is inside these NYSE sessions.
+    now = datetime.fromisoformat(open_day + "T16:00:00+00:00")
+    truth, ng = _pair(open_day)
+    assert truth.index[-2] == pd.Timestamp(previous)
+    yahoo = truth.drop(truth.index[-2])
+    _serve(monkeypatch, yahoo, ng, "norgate")
+    if cached:
+        _yahoo_frame(yahoo).to_parquet(site)
+        monkeypatch.setattr(bt.yf, "download", lambda *a, **k: pytest.fail("cache hit"))
+    end = open_day if cached else (truth.index[-1] + pd.Timedelta(days=3)).date().isoformat()
+    out = bt.download_spy_close(truth.index[0].date().isoformat(), end, now_utc=now)
+    assert out.index.equals(truth.index[:-1])
+    assert out.iloc[-1] == ng.iloc[-2]
+    assert out.attrs["tail_from_norgate"]["filled"]["SPY"]["dates"] == [previous]
+    if not cached:
+        assert pd.read_parquet(site).index[-1] == pd.Timestamp(previous)
+
+
+def test_session_in_progress_does_not_permit_an_interior_repair(site, monkeypatch):
+    truth, ng = _pair("2026-12-23")
+    yahoo = truth.drop(truth.index[-3])
+    _serve(monkeypatch, yahoo, source="norgate")
+    out = bt.download_spy_close("2026-06-01", "2026-12-27",
+                                now_utc=datetime.fromisoformat("2026-12-23T16:00:00+00:00"))
+    assert out.index.equals(yahoo.index[:-1])
+    assert rp.spy_benchmark_problem(out, truth.index[:-1], truth.index[0])
+
+
 def test_a_session_dated_end_is_outside_the_request_and_not_added(site, monkeypatch):
     """Year boundary on the exclusive ``end``: a window ending 2027-01-04
     stops at 31 December even though Norgate carries 4 January."""
