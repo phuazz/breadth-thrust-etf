@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-25T03:20:25+00:00",
+  "built_at_utc": "2026-12-25T03:31:14+00:00",
   "as_of": "2026-12-25",
   "as_of_modal": "2026-12-24",
   "as_of_modal_share": "48/54",
@@ -2028,46 +2028,6 @@
       "flow_alert": null
     },
     {
-      "ticker": "159801.SZ",
-      "name": "Bosera CSI Chip (China A-share semis \u2014 USD-adj from CNY)",
-      "long_name": "GF CNI Semi-Conductor Chip ETF",
-      "sleeves": [
-        "C"
-      ],
-      "engine_tickers": [
-        "159801.SZ"
-      ],
-      "proxy_notes": [],
-      "is_proxied": false,
-      "currency": "CNY",
-      "fx": "CNY->USD via USDCNY=X (divide)",
-      "as_of": "2026-12-25",
-      "sessions_behind": 0,
-      "stale": false,
-      "rank": 49,
-      "rank_delta": -5,
-      "rank_truncated": false,
-      "trend": "Strong down",
-      "mom_12_1": -0.04570011794334261,
-      "vs_52w_high": -0.5191879089270817,
-      "rv_pctl": 81.25,
-      "rv_truncated": false,
-      "bbw_pctl": 62.79761904761905,
-      "bbw_truncated": false,
-      "atr_pct": 0.046655500395132284,
-      "ret_1d": -0.008876919262687855,
-      "vol_ratio": 0.47865773280424945,
-      "ret_1m": 0.028641326582157012,
-      "rs_1m": -0.0011667201447784596,
-      "dev_200d": -0.24434583456770864,
-      "rsi14": 37.1247156188628,
-      "n_bars": 1669,
-      "pd_pct": null,
-      "flow_5d": null,
-      "pd_alert": null,
-      "flow_alert": null
-    },
-    {
       "ticker": "CQQQ",
       "name": "Invesco China Technology",
       "long_name": "Invesco China Technology ETF",
@@ -2084,8 +2044,8 @@
       "as_of": "2026-12-24",
       "sessions_behind": 1,
       "stale": false,
-      "rank": 50,
-      "rank_delta": -3,
+      "rank": 49,
+      "rank_delta": -2,
       "rank_truncated": false,
       "trend": "Strong down",
       "mom_12_1": -0.31342124548086747,
@@ -2103,6 +2063,46 @@
       "rsi14": 46.788712057365295,
       "n_bars": 3265,
       "pd_pct": -0.001901657158380865,
+      "flow_5d": null,
+      "pd_alert": null,
+      "flow_alert": null
+    },
+    {
+      "ticker": "159801.SZ",
+      "name": "Bosera CSI Chip (China A-share semis \u2014 USD-adj from CNY)",
+      "long_name": "GF CNI Semi-Conductor Chip ETF",
+      "sleeves": [
+        "C"
+      ],
+      "engine_tickers": [
+        "159801.SZ"
+      ],
+      "proxy_notes": [],
+      "is_proxied": false,
+      "currency": "CNY",
+      "fx": "CNY->USD via USDCNY=X (divide)",
+      "as_of": "2026-12-25",
+      "sessions_behind": 0,
+      "stale": false,
+      "rank": 50,
+      "rank_delta": -6,
+      "rank_truncated": false,
+      "trend": "Strong down",
+      "mom_12_1": -0.04570011794334261,
+      "vs_52w_high": -0.519794987087957,
+      "rv_pctl": 81.25,
+      "rv_truncated": false,
+      "bbw_pctl": 62.79761904761905,
+      "bbw_truncated": false,
+      "atr_pct": 0.04671448256860615,
+      "ret_1d": -0.010128321189192047,
+      "vol_ratio": 0.4902033567464209,
+      "ret_1m": 0.027342553742754516,
+      "rs_1m": -0.0024301279220374818,
+      "dev_200d": -0.24529633078313628,
+      "rsi14": 36.98298877157582,
+      "n_bars": 1669,
+      "pd_pct": null,
       "flow_5d": null,
       "pd_alert": null,
       "flow_alert": null
@@ -2274,7 +2274,6 @@
     "failures": [],
     "stale": [],
     "notes": [
-      "snapshots not refreshed this run (--skip-snapshots)",
       "naive-recompute check passed on DBC, EEM, EFA"
     ],
     "stale_threshold_sessions": 3
