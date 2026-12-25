@@ -2334,10 +2334,10 @@
     86.18,
     85.34,
     86.1,
-    86.27,
+    86.28,
     86.39,
     86.87,
-    87.62,
+    87.63,
     88.23,
     89.31,
     87.65,
@@ -3359,7 +3359,7 @@
  },
  "charts_unavailable": [],
  "panel_end_date": "2026-12-21",
- "computed_at_utc": "2026-12-24 05:33 UTC",
+ "computed_at_utc": "2026-12-25 01:29 UTC",
  "holdings": [
   {
    "ticker": "SHY",
@@ -3557,15 +3557,15 @@
  "n_positions": 11,
  "defensive_engaged": false,
  "freshness": {
-  "computed_at_utc": "2026-12-24T05:33:38.229691+00:00",
+  "computed_at_utc": "2026-12-25T01:30:01.233720+00:00",
   "all_current": false,
   "strategies": [
    {
     "sleeve": "A",
     "label": "US sectors",
     "data_through": "2026-12-18",
-    "venue_last_session": "2026-12-23",
-    "sessions_behind": 3,
+    "venue_last_session": "2026-12-24",
+    "sessions_behind": 4,
     "status": "behind",
     "laggards": [
      "CNDX",
@@ -3588,21 +3588,21 @@
     "sleeve": "B",
     "label": "Asset classes",
     "data_through": "2026-12-21",
-    "venue_last_session": "2026-12-23",
-    "sessions_behind": 2,
+    "venue_last_session": "2026-12-24",
+    "sessions_behind": 3,
     "status": "behind",
     "laggards": [],
-    "why_plain": "the data behind this strategy stops on 2026-12-21, while the market has traded to 2026-12-23 — it has not been rebuilt since."
+    "why_plain": "the data behind this strategy stops on 2026-12-21, while the market has traded to 2026-12-24 — it has not been rebuilt since."
    },
    {
     "sleeve": "C",
     "label": "Thematic",
     "data_through": "2026-12-21",
-    "venue_last_session": "2026-12-23",
-    "sessions_behind": 2,
+    "venue_last_session": "2026-12-24",
+    "sessions_behind": 3,
     "status": "behind",
     "laggards": [],
-    "why_plain": "the data behind this strategy stops on 2026-12-21, while the market has traded to 2026-12-23 — it has not been rebuilt since."
+    "why_plain": "the data behind this strategy stops on 2026-12-21, while the market has traded to 2026-12-24 — it has not been rebuilt since."
    },
    {
     "sleeve": "D",
