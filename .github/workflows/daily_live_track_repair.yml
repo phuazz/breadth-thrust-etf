@@ -1,50 +1,19 @@
 name: Daily live track repair slot
 
-# The daily mark-to-market cron (daily_live_track.yml, 21:30 UTC) fired 1h54m
-# to 3h35m late on every weekday from 15 to 30 September 2026, and from 25
-# September its start sat past 00:00 UTC - the hour Yahoo withdraws the
-# just-completed US daily bar for its overnight rebuild (served as a NaN row
-# until about 03:45 UTC). A run that fetches inside that window captures the
-# PREVIOUS session, emails "[WARN] Capture lag", and publishes a close a day
-# old; five of the eight weekday runs for the sessions 21-30 September did.
-# The vendor probe never sees the gap: its slots (about 21:xx and 03:45 UTC)
-# straddle it.
-#
-# This workflow asks one question of the COMMITTED data/live_track.json,
-# using check_capture_integrity's own evaluator: does the deployed series
-# already reach the last completed NYSE session? If yes it stops, and nothing
-# downstream runs (no rebuild, no scanner, no state emission, no commit
-# churn). If no it dispatches the daily workflow (reason=repair-slot), which
-# re-marks from the anchor under the same guards as the scheduled slot and
-# emails the capture warning only if the bar is STILL missing after the
-# vendor window - the real "feed stuck" signal.
-#
-# Schedule: Tue-Fri 08:17 UTC (16:17 SGT), i.e. the sessions Mon-Thu.
-#   - after about 03:45 UTC, when Yahoo has restored the bar;
-#   - after the local scheduled refresh's window: its clone runs from 01:00
-#     UTC with hourly catch-up firings to 06:00 UTC and a run has taken 77
-#     minutes, and a CI commit landing between one of those runs' preflight
-#     pull and its push rejects the local push, whose retry then has to
-#     rebase two versions of the same data files (scheduled_refresh.py exit
-#     5, by hand);
-#   - never Saturday: the weekend refresh re-anchors Friday between 01:00 and
-#     07:35 UTC, and Monday's 21:30 slot marks Friday regardless;
-#   - an odd minute, because GitHub's delay is worst on the hour and half
-#     hour.
-#   Xetra is open at this hour. That is safe for the daily job, which never
-#   ranks: mark_to_market_live caps at the last completed NYSE session and
-#   export_holdings_prices trims each line to its own venue's last completed
-#   session (tests/test_session_bounds.py). The README's "never refresh after
-#   15:00 SGT" rule is about the engines, which this never runs.
-#
-# Verification: dispatch by hand with force=true to prove the plumbing once
-# (it costs one full publish); without it, a manual dispatch only reports.
-# Watched by the vault's fleet_watch.json as a run heartbeat: this workflow
-# commits nothing itself.
+# UTC. The primary daily mark is at 05:30 Singapore time. Morning
+# probes reprice only a missing close, in a disposable directory. A current
+# candidate can request the normal guarded publisher, never publish directly.
+# Keep the late operator backstop even if the morning vendor is still offline.
+# No ranking, weekly rebalance or signal calculation runs in a probe.
+# Manual dispatch is diagnostic unless the operator explicitly sets force.
 
 on:
   schedule:
-    - cron: '17 8 * * 2-5'
+    - cron: '30 23 * * 1-5'  # 07:30 SGT
+    - cron: '30 0 * * 2-6'   # 08:30
+    - cron: '0,30 1-5 * * 2-6'
+    - cron: '0 6 * * 2-6'    # 14:00
+    - cron: '17 8 * * 2-5'   # existing late backstop
   workflow_dispatch:
     inputs:
       force:
@@ -69,6 +38,7 @@ jobs:
         uses: actions/checkout@v5
         with:
           fetch-depth: 1
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v6
@@ -87,13 +57,32 @@ jobs:
           LIVE_TRACK_REPAIR_FORCE: ${{ inputs.force }}
         run: python scripts/live_track_repair_slot.py
 
-      - name: Dispatch the daily mark-to-market run
-        if: steps.decide.outputs.dispatch == 'true'
+      - name: Avoid a second daily run while the publisher is active
+        id: idle
+        if: steps.decide.outputs.dispatch == 'true' && (github.event_name == 'schedule' || inputs.force)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh workflow run daily_live_track.yml --ref main -f reason=repair-slot
-          echo "dispatched daily_live_track.yml: ${{ steps.decide.outputs.summary }}"
+          active=$(gh run list --workflow daily_live_track.yml --limit 30 --json status --jq '[.[] | select(.status != "completed")] | length')
+          if [ "$active" -eq 0 ]; then echo "idle=true" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Price the missing close without publishing
+        id: probe
+        if: steps.idle.outputs.idle == 'true' && github.event_name == 'schedule' && github.event.schedule != '17 8 * * 2-5'
+        run: |
+          pip install -r requirements.txt
+          python scripts/live_track_repair_slot.py --probe
+
+      - name: Dispatch the daily mark-to-market run
+        if: steps.idle.outputs.idle == 'true' && (steps.probe.outputs.ready == 'true' || github.event.schedule == '17 8 * * 2-5' || inputs.force)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ steps.probe.outputs.ready }}" = "true" ]; then
+            gh workflow run daily_live_track.yml --ref main -f reason=morning-recovery
+          else
+            gh workflow run daily_live_track.yml --ref main -f reason=repair-slot
+          fi
 
       - name: Email failure alert
         if: failure()
@@ -109,9 +98,7 @@ jobs:
           to: ${{ secrets.GMAIL_USER }}
           from: 'Dashboard Ops <${{ secrets.GMAIL_USER }}>'
           body: |
-            The 08:17 UTC repair slot could not decide or could not dispatch
-            daily_live_track.yml. The dashboard keeps whatever the 21:30 UTC
-            slot published (one session behind on a late-firing day) until
-            the next 21:30 run, which marks the session this slot would have.
+            The live track check failed. Inspect the run and the last verified close.
+            The next scheduled check will retry missing inputs.
 
             Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

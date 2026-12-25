@@ -140,9 +140,15 @@ def test_live_verdict_judges_an_empty_splice_on_its_anchor(tmp_path):
 # The two workflow files, pinned as text (test_check_pretrade_ready style)
 # ---------------------------------------------------------------------------
 
-def test_repair_workflow_runs_after_the_vendor_window_and_outside_the_local_clone_window():
+def test_morning_probes_retain_late_repair_and_guarded_dispatch():
     wf = (WORKFLOWS / "daily_live_track_repair.yml").read_text(encoding="utf-8")
     assert "cron: '17 8 * * 2-5'" in wf      # Tue-Fri 08:17 UTC, never Saturday
+    for cron in ("30 23 * * 1-5", "30 0 * * 2-6", "0,30 1-5 * * 2-6", "0 6 * * 2-6"):
+        assert f"cron: '{cron}'" in wf
+    assert "steps.probe.outputs.ready == 'true'" in wf
+    assert "steps.idle.outputs.idle == 'true'" in wf
+    assert "github.event_name == 'schedule' || inputs.force" in wf
+    assert "--probe" in wf and "-f reason=morning-recovery" in wf
     assert "actions: write" in wf             # gh workflow run needs it
     assert ("gh workflow run daily_live_track.yml --ref main "
             "-f reason=repair-slot") in wf
@@ -219,3 +225,38 @@ def test_an_origin_still_behind_does_not_supersede(tmp_path, monkeypatch):
 def test_an_unreadable_origin_file_is_not_superseded(tmp_path, monkeypatch):
     repo = _committed_live_track(tmp_path, monkeypatch, None)
     assert superseded_main(["--ref", "HEAD"], repo_root=repo, now_utc=NOW) == 2
+
+
+def test_probe_never_advances_the_book_or_retries_a_current_close(tmp_path, monkeypatch):
+    from scripts import live_track_repair_slot as slot
+    import pytest
+    # Python months are 1-indexed. Exercise month and year changes, including New Year.
+    for now, anchor, expected in [
+        ("2026-12-01T00:30:00+00:00", "2026-11-27", "2026-11-30"),
+        ("2027-01-02T01:00:00+00:00", "2026-12-30", "2026-12-31"),
+    ]:
+        clock = datetime.fromisoformat(now)
+        assert slot.last_completed_session(clock).isoformat() == expected
+        _write_live_track(tmp_path, anchor, [], [])
+        original = (tmp_path / "live_track.json").read_bytes()
+        for dates, levels, ready in [([], [], "false"), ([expected], [2.91], "true")]:
+            def price(cmd, **kwargs):
+                assert cmd[-2] == "--out"
+                directory = Path(cmd[-1]).parent
+                assert directory != tmp_path
+                _write_live_track(directory, anchor, dates, levels)
+            monkeypatch.setattr(slot.subprocess, "run", price)
+            output = tmp_path / "output"
+            output.write_text("")
+            monkeypatch.setenv("GITHUB_OUTPUT", str(output))
+            assert main(["--probe"], data_dir=tmp_path, now_utc=clock) == 0
+            assert _outputs(output)["ready"] == ready
+            assert (tmp_path / "live_track.json").read_bytes() == original
+        def corrupt(cmd, **kwargs):
+            Path(cmd[-1]).write_text("{}")
+        monkeypatch.setattr(slot.subprocess, "run", corrupt)
+        with pytest.raises(ValueError, match="Invalid candidate"):
+            main(["--probe"], data_dir=tmp_path, now_utc=clock)
+        _write_live_track(tmp_path, anchor, [expected], [2.91])
+        assert main(["--probe"], data_dir=tmp_path, now_utc=clock) == 0
+        assert _outputs(output)["ready"] == "false"
