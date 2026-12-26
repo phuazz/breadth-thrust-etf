@@ -1,5 +1,5 @@
 {
-  "computed_at_utc": "2026-12-22T13:33:46.657493+00:00",
+  "computed_at_utc": "2026-12-26T01:42:37.266342+00:00",
   "common_monthly_window": [
     "2018-11-30",
     "2026-12-31"
@@ -9,19 +9,19 @@
       "label": "Strategy A \u2014 US sector breadth (standalone)",
       "date_range": [
         "2018-10-12",
-        "2026-12-21"
+        "2026-12-24"
       ],
-      "n_days": 2058,
+      "n_days": 2061,
       "n_months": 98,
-      "sharpe": 0.846219901712185,
-      "sortino": 0.800034432478308,
-      "calmar": 0.47121661343031546,
-      "skew_daily": -0.5515398797465241,
-      "skew_monthly": -0.06813160367310626,
-      "cagr": 0.14909190205407863,
-      "max_dd": -0.3163978047563611,
-      "rolling_12m_best": 0.8326237683980049,
-      "rolling_12m_worst": -0.21390323197552108,
+      "sharpe": 0.8561054880649404,
+      "sortino": 0.8094046673870895,
+      "calmar": 0.4778016642160822,
+      "skew_daily": -0.5531067013299165,
+      "skew_monthly": -0.07476995321469443,
+      "cagr": 0.15116933738450067,
+      "max_dd": -0.31638512107847216,
+      "rolling_12m_best": 0.8326232501521607,
+      "rolling_12m_worst": -0.21455206042642705,
       "rolling_12m_best_window": [
         "2020-03-23",
         "2021-03-23"
@@ -30,10 +30,10 @@
         "2019-03-22",
         "2020-03-23"
       ],
-      "hit_rate_12m_pct": 91.19601328903654,
-      "hit_rate_12m_n_windows": 1806,
-      "hit_rate_12m_n_positive": 1647,
-      "longest_dd_depth": -0.2183514774494557,
+      "hit_rate_12m_pct": 91.21061359867329,
+      "hit_rate_12m_n_windows": 1809,
+      "hit_rate_12m_n_positive": 1650,
+      "longest_dd_depth": -0.2184063083627309,
       "longest_dd_duration_days": 405,
       "longest_dd_duration_months": 13.3,
       "longest_dd_peak_date": "2022-06-07",
@@ -45,16 +45,16 @@
       "label": "Strategy B \u2014 asset-class momentum (standalone)",
       "date_range": [
         "2007-10-18",
-        "2026-12-21"
+        "2026-12-24"
       ],
-      "n_days": 4824,
+      "n_days": 4827,
       "n_months": 230,
-      "sharpe": 0.7169369921873211,
-      "sortino": 0.6599855599886812,
-      "calmar": 0.43837692289406566,
-      "skew_daily": -0.5591769498188813,
-      "skew_monthly": -0.3537338984941298,
-      "cagr": 0.07762105355390903,
+      "sharpe": 0.718876364993472,
+      "sortino": 0.6615722237541377,
+      "calmar": 0.4396766744219483,
+      "skew_daily": -0.5596542118422929,
+      "skew_monthly": -0.3559178805220381,
+      "cagr": 0.07785119359478188,
       "max_dd": -0.17706464346132164,
       "rolling_12m_best": 0.42405415430267057,
       "rolling_12m_worst": -0.1687599323319835,
@@ -66,9 +66,9 @@
         "2015-01-26",
         "2016-01-26"
       ],
-      "hit_rate_12m_pct": 81.97725284339458,
-      "hit_rate_12m_n_windows": 4572,
-      "hit_rate_12m_n_positive": 3748,
+      "hit_rate_12m_pct": 81.94535519125682,
+      "hit_rate_12m_n_windows": 4575,
+      "hit_rate_12m_n_positive": 3749,
       "longest_dd_depth": -0.17706464346132167,
       "longest_dd_duration_days": 1012,
       "longest_dd_duration_months": 33.2,
@@ -81,16 +81,16 @@
       "label": "Strategy C \u2014 thematic momentum (standalone, equal-weight)",
       "date_range": [
         "2018-10-31",
-        "2026-12-21"
+        "2026-12-24"
       ],
-      "n_days": 2045,
+      "n_days": 2048,
       "n_months": 98,
-      "sharpe": 0.7094561745548708,
-      "sortino": 0.7016020612343222,
-      "calmar": 0.3873561413210839,
-      "skew_daily": -0.21162277177998548,
-      "skew_monthly": 0.7050011440332211,
-      "cagr": 0.15042040630346976,
+      "sharpe": 0.7094479437452984,
+      "sortino": 0.7010802472462242,
+      "calmar": 0.3872977572522327,
+      "skew_daily": -0.21167784352537564,
+      "skew_monthly": 0.7046181481171035,
+      "cagr": 0.1503977342597833,
       "max_dd": -0.3883258589639465,
       "rolling_12m_best": 1.8155806415558287,
       "rolling_12m_worst": -0.2666407712136728,
@@ -102,9 +102,9 @@
         "2021-11-08",
         "2022-11-08"
       ],
-      "hit_rate_12m_pct": 56.051310652537644,
-      "hit_rate_12m_n_windows": 1793,
-      "hit_rate_12m_n_positive": 1005,
+      "hit_rate_12m_pct": 56.12472160356348,
+      "hit_rate_12m_n_windows": 1796,
+      "hit_rate_12m_n_positive": 1008,
       "longest_dd_depth": -0.38832585896394645,
       "longest_dd_duration_days": 1526,
       "longest_dd_duration_months": 50.1,
@@ -157,15 +157,15 @@
       ],
       "n_days": 2010,
       "n_months": 98,
-      "sharpe": 1.0763113256529298,
-      "sortino": 0.9834545982360365,
-      "calmar": 0.6282646244028347,
-      "skew_daily": -0.7725446495713206,
-      "skew_monthly": 0.13417391673825602,
-      "cagr": 0.13688171720860365,
-      "max_dd": -0.2178727114210985,
-      "rolling_12m_best": 0.7182030988741501,
-      "rolling_12m_worst": -0.12682499513334633,
+      "sharpe": 1.0760995829172832,
+      "sortino": 0.9837663189847743,
+      "calmar": 0.6281937586002546,
+      "skew_daily": -0.77284738114856,
+      "skew_monthly": 0.13394717463073336,
+      "cagr": 0.1368473017339702,
+      "max_dd": -0.2178425045783553,
+      "rolling_12m_best": 0.7181402608986507,
+      "rolling_12m_worst": -0.12701966128090325,
       "rolling_12m_best_window": [
         "2020-03-23",
         "2021-03-30"
@@ -174,10 +174,10 @@
         "2019-03-13",
         "2020-03-23"
       ],
-      "hit_rate_12m_pct": 88.96473265073948,
+      "hit_rate_12m_pct": 88.79408418657565,
       "hit_rate_12m_n_windows": 1758,
-      "hit_rate_12m_n_positive": 1564,
-      "longest_dd_depth": -0.1413012487882762,
+      "hit_rate_12m_n_positive": 1561,
+      "longest_dd_depth": -0.1412845083276295,
       "longest_dd_duration_days": 233,
       "longest_dd_duration_months": 7.7,
       "longest_dd_peak_date": "2022-06-07",
@@ -193,15 +193,15 @@
       ],
       "n_days": 2010,
       "n_months": 98,
-      "sharpe": 1.0086405575631092,
-      "sortino": 0.9271756850980561,
-      "calmar": 0.699399297997633,
-      "skew_daily": -0.6277652893103194,
-      "skew_monthly": 0.11407914257194446,
-      "cagr": 0.12993834999167309,
-      "max_dd": -0.18578564542984835,
-      "rolling_12m_best": 0.653212786567646,
-      "rolling_12m_worst": -0.08813426243988609,
+      "sharpe": 1.0085102133630737,
+      "sortino": 0.9276641159586458,
+      "calmar": 0.6992352192867063,
+      "skew_daily": -0.62695105347982,
+      "skew_monthly": 0.11454059351316359,
+      "cagr": 0.12989212147528106,
+      "max_dd": -0.18576312790391872,
+      "rolling_12m_best": 0.6532084409991388,
+      "rolling_12m_worst": -0.08842869761507499,
       "rolling_12m_best_window": [
         "2020-03-23",
         "2021-03-30"
@@ -213,7 +213,7 @@
       "hit_rate_12m_pct": 92.71899886234357,
       "hit_rate_12m_n_windows": 1758,
       "hit_rate_12m_n_positive": 1630,
-      "longest_dd_depth": -0.12296075837742504,
+      "longest_dd_depth": -0.12300143345462566,
       "longest_dd_duration_days": 240,
       "longest_dd_duration_months": 7.9,
       "longest_dd_peak_date": "2022-06-07",
@@ -229,15 +229,15 @@
       ],
       "n_days": 2010,
       "n_months": 98,
-      "sharpe": 0.9808060661484418,
-      "sortino": 0.901365222518765,
-      "calmar": 0.6345734766315337,
-      "skew_daily": -0.6549178353949473,
-      "skew_monthly": -0.14307731597015363,
-      "cagr": 0.1252895547389825,
-      "max_dd": -0.19743900328776604,
-      "rolling_12m_best": 0.5701613765095652,
-      "rolling_12m_worst": -0.09049906853613099,
+      "sharpe": 0.9803904934374879,
+      "sortino": 0.8999795930605774,
+      "calmar": 0.634335901426313,
+      "skew_daily": -0.6550417100194765,
+      "skew_monthly": -0.14235490509106652,
+      "cagr": 0.12524194504920105,
+      "max_dd": -0.1974378949190686,
+      "rolling_12m_best": 0.5700235193500105,
+      "rolling_12m_worst": -0.09089126384939705,
       "rolling_12m_best_window": [
         "2020-03-19",
         "2021-03-26"
@@ -249,7 +249,7 @@
       "hit_rate_12m_pct": 95.56313993174061,
       "hit_rate_12m_n_windows": 1758,
       "hit_rate_12m_n_positive": 1680,
-      "longest_dd_depth": -0.13417119565217384,
+      "longest_dd_depth": -0.13421678559293249,
       "longest_dd_duration_days": 372,
       "longest_dd_duration_months": 12.2,
       "longest_dd_peak_date": "2022-06-07",
@@ -268,7 +268,7 @@
         "strategy_a": {
           "total_return": -0.051100000000000034,
           "max_dd": -0.10845588235294125,
-          "sharpe": -1.4844035603449206,
+          "sharpe": -1.4843935237288135,
           "n_days": 54
         },
         "strategy_b": {
@@ -298,13 +298,13 @@
         "blend_45_45_10": {
           "total_return": -0.030299999999999994,
           "max_dd": -0.05036324366777921,
-          "sharpe": -2.536271668412438,
+          "sharpe": -2.5386394207466116,
           "n_days": 38
         },
         "blend_50_50": {
           "total_return": -0.03490000000000004,
           "max_dd": -0.05655199451141819,
-          "sharpe": -2.6344292783277363,
+          "sharpe": -2.6328868317211946,
           "n_days": 38
         }
       }
@@ -316,9 +316,9 @@
       "narrative": "Maximum stimulus + ZIRP environment. ARKK +152%, clean energy doubled, biotech surged. The single best window for Strategy C-style thematic exposure in living memory.",
       "per_strategy": {
         "strategy_a": {
-          "total_return": 0.8137696144021409,
-          "max_dd": -0.08320238843494653,
-          "sharpe": 2.8757891732562757,
+          "total_return": 0.8137553256238588,
+          "max_dd": -0.08311055197358085,
+          "sharpe": 2.8770421664675965,
           "n_days": 227
         },
         "strategy_b": {
@@ -340,21 +340,21 @@
           "n_days": 228
         },
         "blend_35_35_10_20": {
-          "total_return": 0.7031546092966225,
-          "max_dd": -0.07531645569620257,
-          "sharpe": 3.610576581324991,
+          "total_return": 0.703088415653919,
+          "max_dd": -0.07533433568093688,
+          "sharpe": 3.6130920979075114,
           "n_days": 222
         },
         "blend_45_45_10": {
-          "total_return": 0.6469701862017005,
-          "max_dd": -0.07831035588329603,
-          "sharpe": 3.413588205874245,
+          "total_return": 0.6469638242894058,
+          "max_dd": -0.07826156683505744,
+          "sharpe": 3.4147425231063138,
           "n_days": 222
         },
         "blend_50_50": {
-          "total_return": 0.547434238896076,
-          "max_dd": -0.08047738085638241,
-          "sharpe": 3.0710915879912837,
+          "total_return": 0.5475625539257982,
+          "max_dd": -0.08050334758409301,
+          "sharpe": 3.070770700302421,
           "n_days": 222
         }
       }
@@ -366,9 +366,9 @@
       "narrative": "Fed pivot to aggressive hiking. SPY -25%, NASDAQ -35%, thematic ETFs (ARKK, ICLN) -50%+. Test of downside protection.",
       "per_strategy": {
         "strategy_a": {
-          "total_return": -0.05312737698203729,
-          "max_dd": -0.21835147744945568,
-          "sharpe": -0.2042941221388957,
+          "total_return": -0.0530507085138775,
+          "max_dd": -0.21840630836273078,
+          "sharpe": -0.2038359587406401,
           "n_days": 196
         },
         "strategy_b": {
@@ -390,21 +390,21 @@
           "n_days": 201
         },
         "blend_35_35_10_20": {
-          "total_return": -0.0979336182169408,
-          "max_dd": -0.14130124878827613,
-          "sharpe": -0.9972701280987567,
+          "total_return": -0.09784518093453565,
+          "max_dd": -0.14128450832762945,
+          "sharpe": -0.9961717526091457,
           "n_days": 195
         },
         "blend_45_45_10": {
-          "total_return": -0.0420991253644315,
-          "max_dd": -0.12296075837742514,
-          "sharpe": -0.38030607117932763,
+          "total_return": -0.042055529631357835,
+          "max_dd": -0.12300143345462564,
+          "sharpe": -0.379937890282985,
           "n_days": 195
         },
         "blend_50_50": {
-          "total_return": -0.03514221328948164,
-          "max_dd": -0.1341711956521739,
-          "sharpe": -0.2690695798990105,
+          "total_return": -0.035094132699689196,
+          "max_dd": -0.13421678559293237,
+          "sharpe": -0.2685885937199421,
           "n_days": 195
         }
       }
@@ -416,9 +416,9 @@
       "narrative": "Nvidia +170%, large-cap AI plays drove the index. Test of whether the rotation engines caught the move or chased it.",
       "per_strategy": {
         "strategy_a": {
-          "total_return": 0.17729618163054695,
-          "max_dd": -0.06649374176548067,
-          "sharpe": 1.5289860227180945,
+          "total_return": 0.1772086538958022,
+          "max_dd": -0.06650459433845646,
+          "sharpe": 1.5285821234417092,
           "n_days": 252
         },
         "strategy_b": {
@@ -440,21 +440,21 @@
           "n_days": 254
         },
         "blend_35_35_10_20": {
-          "total_return": 0.11430730206703021,
-          "max_dd": -0.05996438712161314,
-          "sharpe": 1.0976004945343303,
+          "total_return": 0.1142240215924426,
+          "max_dd": -0.06002695677288913,
+          "sharpe": 1.0965983172509461,
           "n_days": 247
         },
         "blend_45_45_10": {
-          "total_return": 0.1208509273611631,
-          "max_dd": -0.05576564070652461,
-          "sharpe": 1.0896976031621972,
+          "total_return": 0.12078276212372341,
+          "max_dd": -0.05578433250335181,
+          "sharpe": 1.0892607346358738,
           "n_days": 247
         },
         "blend_50_50": {
-          "total_return": 0.12465328764888217,
-          "max_dd": -0.05711791195662171,
-          "sharpe": 1.1803172239330697,
+          "total_return": 0.12458516946847276,
+          "max_dd": -0.05709557302441053,
+          "sharpe": 1.1795636741279523,
           "n_days": 247
         }
       }
@@ -467,14 +467,14 @@
       "pct_top": 25.510204081632654
     },
     "strategy_b": {
-      "n_months_top": 10,
+      "n_months_top": 11,
       "n_months_total": 98,
-      "pct_top": 10.204081632653061
+      "pct_top": 11.224489795918368
     },
     "strategy_c": {
-      "n_months_top": 35,
+      "n_months_top": 34,
       "n_months_total": 98,
-      "pct_top": 35.714285714285715
+      "pct_top": 34.69387755102041
     },
     "strategy_d": {
       "n_months_top": 28,

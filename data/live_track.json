@@ -1,8 +1,8 @@
 {
-  "computed_at_utc": "2026-12-26 01:27 UTC",
+  "computed_at_utc": "2026-12-26 01:43 UTC",
   "deployed_key": "blend_35_35_10_20_gated_eem_tilted",
   "anchor_date": "2026-12-21",
-  "anchor_equity": 2.73245,
+  "anchor_equity": 2.731754,
   "regime_state": "RISK_ON",
   "eem_tilt_active": false,
   "eem_tilt_signal_as_of": "2026-12-21",
@@ -26,15 +26,15 @@
     "2026-12-24"
   ],
   "live_equity": [
-    2.736014,
-    2.749571,
-    2.759289
+    2.735317,
+    2.748871,
+    2.758586
   ],
   "deployed_series_end": "2026-12-24",
   "sleeve_extensions": {
     "strategy_a": {
       "anchor_date": "2026-12-21",
-      "anchor_equity": 3.1262,
+      "anchor_equity": 3.124,
       "weights": {
         "CNDX": 0.086865,
         "CSP1": 0.071781,
@@ -49,9 +49,9 @@
         "2026-12-24"
       ],
       "equity": [
-        3.131177,
-        3.154305,
-        3.178672
+        3.128974,
+        3.152085,
+        3.176435
       ]
     },
     "strategy_b": {

@@ -1,31 +1,40 @@
 {
   "etf": "NDIA",
-  "computed_at_utc": "2026-12-19T15:13:24.718132+00:00",
+  "computed_at_utc": "2026-12-26T01:20:39.667669+00:00",
   "constituents_source": "data\\constituents_ndia.json",
   "trading_calendar": "NYSE",
   "start_date": "2018-05-25",
-  "end_date": "2026-12-18",
-  "tail_cap": null,
+  "end_date": "2026-12-24",
+  "tail_cap": {
+    "capped_at": "2026-12-24",
+    "venue_last_completed": "2026-12-25",
+    "constituents_priced_to": "2026-12-24",
+    "roster_end_friday": "2026-12-25"
+  },
   "tail_verification": null,
   "tail_from_norgate": null,
   "current_capture": {
     "schema_version": 1,
-    "roster_fingerprint": "a7579d7bd377934d8fc63b6c78c28c1df47113936475d34b2c34ec0022a475e4",
-    "roster_target": "2026-12-18",
-    "roster_actual": "2026-12-18",
+    "roster_fingerprint": "44d9ba7aa3c92d31ba6bc8744b1ac09a9efbd7b77d274c76a376649d8cb7117e",
+    "roster_target": "2026-12-25",
+    "roster_actual": "2026-12-24",
     "roster_carried": false,
     "roster_endpoint_status": "ok",
     "roster_staleness": "fresh",
     "requested_price_source": "auto",
-    "required_price_session": "2026-12-18",
-    "panel_through": "2026-12-18",
+    "required_price_session": "2026-12-24",
+    "panel_through": "2026-12-24",
     "panel_current": true,
     "n_active": 168,
-    "n_priced_through_required": 159,
-    "no_price_history": [],
+    "n_priced_through_required": 156,
+    "no_price_history": [
+      "CIFC.NS"
+    ],
     "behind_required_session": {
       "ASHOKLEY.NS": "2026-11-16",
       "AUROPHARMA.NS": "2026-11-09",
+      "BOSCHLTD.NS": "2026-12-21",
+      "GAIL.NS": "2026-12-18",
       "HINDUNILVR.NS": "2026-11-09",
       "MRF.NS": "2026-11-13",
       "OIL.NS": "2026-11-16",
@@ -36,7 +45,7 @@
     },
     "note": "Availability of active constituents; breadth coverage rules are unchanged."
   },
-  "n_trading_days": 2055,
+  "n_trading_days": 2059,
   "n_signals": 35,
   "first_eligible_signal_date": "2019-06-20",
   "config": {
@@ -55,16 +64,16 @@
     "price_warmup_calendar_days": 180
   },
   "data_quality": {
-    "roster_coverage_latest": 0.9464285714285714,
+    "roster_coverage_latest": 0.9345238095238095,
     "roster_coverage_warn_floor": 0.9,
     "roster_coverage_fail_floor": 0.5,
-    "universe_size": 247,
+    "universe_size": 248,
     "tickers_with_any_yf_data": 200,
-    "tickers_with_no_yf_data": 47,
+    "tickers_with_no_yf_data": 48,
     "max_missing_constituent_pct": 1.0,
-    "mean_missing_constituent_pct": 0.06649195327644483,
+    "mean_missing_constituent_pct": 0.06648708905490362,
     "first_date_below_10pct_missing": "2019-10-18",
-    "note": "47 of 247 historical constituents have no yfinance price history (delisted or acquired names, plus identifiers yfinance does not resolve \u2014 e.g. 1514983D.NS, 1704627D.NS, 1906272D.NS, 1915213D.NS, 1964717D.NS, 2311004D.NS, 2360335D.NS, 2461539D.NS). They are dropped from both numerator and denominator, which biases breadth toward survivors until a delisted-price source is integrated. Daily n_with_price vs n_constituents lets Step 3 quarantine suspect periods."
+    "note": "48 of 248 historical constituents have no yfinance price history (delisted or acquired names, plus identifiers yfinance does not resolve \u2014 e.g. 1514983D.NS, 1704627D.NS, 1906272D.NS, 1915213D.NS, 1964717D.NS, 2311004D.NS, 2360335D.NS, 2461539D.NS). They are dropped from both numerator and denominator, which biases breadth toward survivors until a delisted-price source is integrated. Daily n_with_price vs n_constituents lets Step 3 quarantine suspect periods."
   },
   "signals": [
     {
@@ -2624,7 +2633,11 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24"
     ],
     "n_constituents": [
       77,
@@ -4671,6 +4684,10 @@
       166,
       166,
       166,
+      168,
+      168,
+      168,
+      168,
       168,
       168,
       168,
@@ -6738,7 +6755,11 @@
       159,
       159,
       159,
-      159
+      159,
+      158,
+      157,
+      157,
+      157
     ],
     "n_with_rsi": [
       68,
@@ -8795,7 +8816,11 @@
       159,
       159,
       159,
-      159
+      159,
+      158,
+      157,
+      157,
+      157
     ],
     "n_with_ma50": [
       68,
@@ -10852,7 +10877,11 @@
       159,
       159,
       159,
-      159
+      159,
+      158,
+      157,
+      157,
+      157
     ],
     "n_with_high63": [
       68,
@@ -12909,7 +12938,11 @@
       159,
       159,
       159,
-      159
+      159,
+      158,
+      157,
+      157,
+      157
     ],
     "rsi_breadth": [
       0.029412,
@@ -14966,7 +14999,11 @@
       0.062893,
       0.025157,
       0.031447,
-      0.062893
+      0.062893,
+      0.018987,
+      0.025478,
+      0.019108,
+      0.006369
     ],
     "ma_breadth": [
       0.352941,
@@ -17023,7 +17060,11 @@
       0.735849,
       0.704403,
       0.666667,
-      0.704403
+      0.704403,
+      0.607595,
+      0.55414,
+      0.547771,
+      0.464968
     ],
     "highs_breadth": [
       0.088235,
@@ -19080,7 +19121,11 @@
       0.119497,
       0.037736,
       0.050314,
-      0.125786
+      0.125786,
+      0.012658,
+      0.012739,
+      0.019108,
+      0.012739
     ],
     "rsi_breadth_z": [
       null,
@@ -21137,7 +21182,11 @@
       -0.075385,
       -0.595179,
       -0.508333,
-      -0.074853
+      -0.074853,
+      -0.67999,
+      -0.590279,
+      -0.677901,
+      -0.853314
     ],
     "ma_breadth_z": [
       null,
@@ -23194,7 +23243,11 @@
       0.798458,
       0.658383,
       0.490422,
-      0.658036
+      0.658036,
+      0.227371,
+      -0.010418,
+      -0.038749,
+      -0.407169
     ],
     "highs_breadth_z": [
       null,
@@ -25251,7 +25304,11 @@
       0.502092,
       -0.594463,
       -0.425563,
-      0.586985
+      0.586985,
+      -0.93102,
+      -0.929515,
+      -0.843631,
+      -0.928748
     ],
     "composite_z": [
       null,
@@ -27308,7 +27365,11 @@
       0.408389,
       -0.177086,
       -0.147825,
-      0.390056
+      0.390056,
+      -0.461213,
+      -0.510071,
+      -0.520093,
+      -0.729744
     ],
     "composite_p90": [
       null,
@@ -29365,7 +29426,11 @@
       1.354441,
       1.354163,
       1.353885,
-      1.353607
+      1.353607,
+      1.353272,
+      1.352938,
+      1.352603,
+      1.352268
     ],
     "composite_p10": [
       null,
@@ -31422,7 +31487,11 @@
       -1.041634,
       -1.041614,
       -1.041594,
-      -1.041574
+      -1.041574,
+      -1.041452,
+      -1.04133,
+      -1.041208,
+      -1.041085
     ],
     "rsi_p90": [
       null,
@@ -33479,6 +33548,10 @@
       0.163836,
       0.163821,
       0.163807,
+      0.163793,
+      0.163793,
+      0.163793,
+      0.163793,
       0.163793
     ],
     "highs_p90": [
@@ -35536,7 +35609,11 @@
       0.186029,
       0.185985,
       0.185941,
-      0.185897
+      0.185897,
+      0.185826,
+      0.185755,
+      0.185684,
+      0.185613
     ],
     "rsi_trigger": [
       0,
@@ -37575,6 +37652,10 @@
       0,
       0,
       1,
+      0,
+      0,
+      0,
+      0,
       0,
       0,
       0,
@@ -39650,6 +39731,10 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
+      0,
       0
     ],
     "highs_trigger": [
@@ -41694,6 +41779,10 @@
       0,
       0,
       1,
+      0,
+      0,
+      0,
+      0,
       0,
       0,
       0,
@@ -43764,6 +43853,10 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
+      0,
       0
     ],
     "composite_above_p90": [
@@ -45803,6 +45896,10 @@
       0,
       0,
       1,
+      0,
+      0,
+      0,
+      0,
       0,
       0,
       0,
@@ -47878,6 +47975,10 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
+      0,
       0
     ],
     "signal_eligible": [
@@ -48133,6 +48234,10 @@
       0,
       0,
       0,
+      1,
+      1,
+      1,
+      1,
       1,
       1,
       1,
@@ -51974,6 +52079,10 @@
       0,
       0,
       1,
+      0,
+      0,
+      0,
+      0,
       0,
       0,
       0,
