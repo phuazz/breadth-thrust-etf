@@ -1,11 +1,11 @@
 {
-  "computed_at_utc": "2026-12-26 01:43 UTC",
+  "computed_at_utc": "2026-12-26 02:16 UTC",
   "deployed_key": "blend_35_35_10_20_gated_eem_tilted",
-  "anchor_date": "2026-12-21",
-  "anchor_equity": 2.731754,
+  "anchor_date": "2026-12-23",
+  "anchor_equity": 2.748849,
   "regime_state": "RISK_ON",
   "eem_tilt_active": false,
-  "eem_tilt_signal_as_of": "2026-12-21",
+  "eem_tilt_signal_as_of": "2026-12-23",
   "eem_tilt_signal_stale": false,
   "effective_weights": {
     "SHY": 0.4,
@@ -21,20 +21,16 @@
     "CSP1": 0.025123
   },
   "live_dates": [
-    "2026-12-22",
-    "2026-12-23",
     "2026-12-24"
   ],
   "live_equity": [
-    2.735317,
-    2.748871,
-    2.758586
+    2.758531
   ],
   "deployed_series_end": "2026-12-24",
   "sleeve_extensions": {
     "strategy_a": {
-      "anchor_date": "2026-12-21",
-      "anchor_equity": 3.124,
+      "anchor_date": "2026-12-23",
+      "anchor_equity": 3.1521,
       "weights": {
         "CNDX": 0.086865,
         "CSP1": 0.071781,
@@ -44,68 +40,52 @@
         "IUIS": 0.148354
       },
       "dates": [
-        "2026-12-22",
-        "2026-12-23",
         "2026-12-24"
       ],
       "equity": [
-        3.128974,
-        3.152085,
-        3.176435
+        3.176444
       ]
     },
     "strategy_b": {
-      "anchor_date": "2026-12-21",
-      "anchor_equity": 2.1021,
+      "anchor_date": "2026-12-23",
+      "anchor_equity": 2.1074,
       "weights": {
         "SHY": 0.857143,
         "VNQ": 0.142857
       },
       "dates": [
-        "2026-12-22",
-        "2026-12-23",
         "2026-12-24"
       ],
       "equity": [
-        2.104495,
-        2.107455,
-        2.112059
+        2.111961
       ]
     },
     "strategy_c": {
-      "anchor_date": "2026-12-21",
-      "anchor_equity": 3.1286,
+      "anchor_date": "2026-12-23",
+      "anchor_equity": 3.1297,
       "weights": {
         "SHY": 1.0
       },
       "dates": [
-        "2026-12-22",
-        "2026-12-23",
         "2026-12-24"
       ],
       "equity": [
-        3.129372,
-        3.129758,
-        3.131688
+        3.13163
       ]
     },
     "strategy_d": {
-      "anchor_date": "2026-12-21",
-      "anchor_equity": 3.1191,
+      "anchor_date": "2026-12-23",
+      "anchor_equity": 3.1533,
       "weights": {
         "EXH3": 0.333026,
         "EXH9": 0.36746,
         "EXV3": 0.299514
       },
       "dates": [
-        "2026-12-22",
-        "2026-12-23",
         "2026-12-24"
       ],
       "equity": [
-        3.124145,
-        3.153266,
-        3.153266
+        3.1533
       ]
     }
   },

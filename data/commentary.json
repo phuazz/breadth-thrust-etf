@@ -1,8 +1,8 @@
 {
-  "computed_at_utc": "2026-12-26T01:43:50+00:00",
+  "computed_at_utc": "2026-12-26T02:16:53+00:00",
   "as_of": "2026-12-24",
   "next_fill": {
-    "summary": "10 moves at the next fill (NYSE Mon 28 Dec 2026, XETR Mon 28 Dec 2026), ranked on the Thu 24 Dec 2026 close; one-way turnover 8.72% of NAV; 2 new names. Signals compared with the previous decision close.",
+    "summary": "13 moves at the next fill (NYSE Mon 28 Dec 2026, XETR Mon 28 Dec 2026), ranked on the Thu 24 Dec 2026 close; one-way turnover 9.09% of NAV; 2 new names. Signals compared with the previous decision close.",
     "moves": [
       {
         "sleeve": "B",
@@ -181,6 +181,50 @@
         "text": "IUHC (iShares S&P 500 Health Care) 13.2% \u2192 13.9% of NAV (+0.7pp): breadth +28.8pp \u2192 +27.6pp against the sector average, rank 1 of 14."
       },
       {
+        "sleeve": "D",
+        "etf": "EXH9",
+        "traded": "EXH9",
+        "name": "STOXX Europe 600 Utilities",
+        "action": "TRIM",
+        "held": 0.0735,
+        "target": 0.06984900000000001,
+        "delta": -0.0036509999999999876,
+        "signal_now": 0.6944,
+        "signal_prev": 0.6944,
+        "signal_now_fmt": "69.4",
+        "signal_prev_fmt": "69.4",
+        "rank_now": 1,
+        "rank_prev": 1,
+        "n": 5,
+        "cut": null,
+        "cash_proxy": false,
+        "driver": "signal",
+        "signal_kind": "breadth",
+        "text": "EXH9 (STOXX Europe 600 Utilities) 7.3% \u2192 7.0% of NAV (-0.4pp): breadth 69.4% \u2192 69.4%, rank 1 of 5."
+      },
+      {
+        "sleeve": "D",
+        "etf": "EXV3",
+        "traded": "EXV3",
+        "name": "STOXX Europe 600 Technology",
+        "action": "ADD",
+        "held": 0.0599,
+        "target": 0.062627,
+        "delta": 0.0027270000000000003,
+        "signal_now": 0.6226,
+        "signal_prev": 0.566,
+        "signal_now_fmt": "62.3",
+        "signal_prev_fmt": "56.6",
+        "rank_now": 3,
+        "rank_prev": 3,
+        "n": 5,
+        "cut": null,
+        "cash_proxy": false,
+        "driver": "signal",
+        "signal_kind": "breadth",
+        "text": "EXV3 (STOXX Europe 600 Technology) 6.0% \u2192 6.3% of NAV (+0.3pp): breadth 56.6% \u2192 62.3%, rank 3 of 5."
+      },
+      {
         "sleeve": "A",
         "etf": "CSP1",
         "traded": "CSP1",
@@ -223,6 +267,28 @@
         "driver": "signal",
         "signal_kind": "breadth_relative",
         "text": "IUCS (iShares S&P 500 Consumer Staples) 8.2% \u2192 8.0% of NAV (-0.2pp): breadth +17.7pp \u2192 +15.9pp against the sector average, rank 2 of 14."
+      },
+      {
+        "sleeve": "D",
+        "etf": "EXH3",
+        "traded": "EXH4",
+        "name": "STOXX Europe 600 Industrial Goods & Services",
+        "action": "ADD",
+        "held": 0.0666,
+        "target": 0.067524,
+        "delta": 0.0009239999999999943,
+        "signal_now": 0.6713,
+        "signal_prev": 0.6294,
+        "signal_now_fmt": "67.1",
+        "signal_prev_fmt": "62.9",
+        "rank_now": 2,
+        "rank_prev": 2,
+        "n": 5,
+        "cut": null,
+        "cash_proxy": false,
+        "driver": "signal",
+        "signal_kind": "breadth",
+        "text": "EXH4 (STOXX Europe 600 Industrial Goods & Services) 6.7% \u2192 6.8% of NAV (+0.1pp): breadth 62.9% \u2192 67.1%, rank 2 of 5."
       }
     ],
     "sleeves": [
@@ -473,11 +539,89 @@
             "text": "SPY (S&P 500 (US large)) enters at 1.7% of NAV: -0.6% \u2192 +1.0% against its 200-day average, rank 3 \u2192 2 of 12."
           }
         ]
+      },
+      {
+        "sleeve": "D",
+        "label": "Europe sectors",
+        "signal_kind": "breadth",
+        "signal_unit": "breadth (%)",
+        "signal_desc": "share of constituents above their 200-day average",
+        "top_k": 3,
+        "n": 5,
+        "heading": "Sleeve D \u00b7 Europe sectors \u00b7 ranks 5 on share of constituents above their 200-day average, holds the top 3",
+        "story": "3 smaller resizes under 0.5pp of NAV follow the signal.",
+        "gate": null,
+        "moves": [
+          {
+            "sleeve": "D",
+            "etf": "EXH9",
+            "traded": "EXH9",
+            "name": "STOXX Europe 600 Utilities",
+            "action": "TRIM",
+            "held": 0.0735,
+            "target": 0.06984900000000001,
+            "delta": -0.0036509999999999876,
+            "signal_now": 0.6944,
+            "signal_prev": 0.6944,
+            "signal_now_fmt": "69.4",
+            "signal_prev_fmt": "69.4",
+            "rank_now": 1,
+            "rank_prev": 1,
+            "n": 5,
+            "cut": null,
+            "cash_proxy": false,
+            "driver": "signal",
+            "signal_kind": "breadth",
+            "text": "EXH9 (STOXX Europe 600 Utilities) 7.3% \u2192 7.0% of NAV (-0.4pp): breadth 69.4% \u2192 69.4%, rank 1 of 5."
+          },
+          {
+            "sleeve": "D",
+            "etf": "EXV3",
+            "traded": "EXV3",
+            "name": "STOXX Europe 600 Technology",
+            "action": "ADD",
+            "held": 0.0599,
+            "target": 0.062627,
+            "delta": 0.0027270000000000003,
+            "signal_now": 0.6226,
+            "signal_prev": 0.566,
+            "signal_now_fmt": "62.3",
+            "signal_prev_fmt": "56.6",
+            "rank_now": 3,
+            "rank_prev": 3,
+            "n": 5,
+            "cut": null,
+            "cash_proxy": false,
+            "driver": "signal",
+            "signal_kind": "breadth",
+            "text": "EXV3 (STOXX Europe 600 Technology) 6.0% \u2192 6.3% of NAV (+0.3pp): breadth 56.6% \u2192 62.3%, rank 3 of 5."
+          },
+          {
+            "sleeve": "D",
+            "etf": "EXH3",
+            "traded": "EXH4",
+            "name": "STOXX Europe 600 Industrial Goods & Services",
+            "action": "ADD",
+            "held": 0.0666,
+            "target": 0.067524,
+            "delta": 0.0009239999999999943,
+            "signal_now": 0.6713,
+            "signal_prev": 0.6294,
+            "signal_now_fmt": "67.1",
+            "signal_prev_fmt": "62.9",
+            "rank_now": 2,
+            "rank_prev": 2,
+            "n": 5,
+            "cut": null,
+            "cash_proxy": false,
+            "driver": "signal",
+            "signal_kind": "breadth",
+            "text": "EXH4 (STOXX Europe 600 Industrial Goods & Services) 6.7% \u2192 6.8% of NAV (+0.1pp): breadth 62.9% \u2192 67.1%, rank 2 of 5."
+          }
+        ]
       }
     ],
-    "holds": [
-      "Sleeve D is held and its book is unchanged: signal reaches 2026-12-18 but the last completed XETR session is 2026-12-23 \u2014 ranking now would use an earlier session."
-    ],
+    "holds": [],
     "notes": [],
     "decision_session": "2026-12-24",
     "fill_by_venue": {
@@ -486,12 +630,12 @@
     }
   },
   "week": {
-    "text": "Week Fri 18 Dec 2026 close \u2192 Thu 24 Dec 2026 close: the blend returned +1.07% against SPY +1.76%. By sleeve: Sleeve A +0.63pp (+1.80% at 35% of NAV), Sleeve B +0.16pp (+0.47% at 35% of NAV), Sleeve D +0.06pp (+0.28% at 20% of NAV), Sleeve C +0.00pp (+0.03% at 10% of NAV). Largest contributors: XLV (iShares S&P 500 Health Care) +0.25pp (+1.9% at 13.2%); XLP (iShares S&P 500 Consumer Staples) +0.16pp (+2.0% at 8.2%); VNQ (US Real Estate (REITs)) +0.14pp (+2.7% at 5.0%). Largest detractors: EXV3.DE (STOXX Europe 600 Technology) -0.05pp (-0.8% at 6.0%). Holding contributions are weight \u00d7 return from the Mon 21 Dec 2026 close to the Thu 24 Dec 2026 close, 12 of 12 holdings priced from the one-year price panel. Regime RISK_ON since Tue 14 Apr 2026, S&P 500 breadth 53.1% above the 50-day average (+9.7pp on the week).",
+    "text": "Week Fri 18 Dec 2026 close \u2192 Thu 24 Dec 2026 close: the blend returned +1.07% against SPY +1.76%. By sleeve: Sleeve A +0.63pp (+1.80% at 35% of NAV), Sleeve D +0.28pp (+1.38% at 20% of NAV), Sleeve B +0.16pp (+0.47% at 35% of NAV), Sleeve C +0.00pp (+0.03% at 10% of NAV). Largest contributors: XLV (iShares S&P 500 Health Care) +0.25pp (+1.9% at 13.2%); XLP (iShares S&P 500 Consumer Staples) +0.16pp (+2.0% at 8.2%); VNQ (US Real Estate (REITs)) +0.14pp (+2.7% at 5.0%). Largest detractors: EXV3.DE (STOXX Europe 600 Technology) -0.05pp (-0.8% at 6.0%). Holding contributions are weight \u00d7 return from the Mon 21 Dec 2026 close to the Thu 24 Dec 2026 close, 12 of 12 holdings priced from the one-year price panel. Regime RISK_ON since Tue 14 Apr 2026, S&P 500 breadth 53.1% above the 50-day average (+9.7pp on the week).",
     "headline": "Blend +1.07% \u00b7 SPY +1.76% \u00b7 Fri 18 Dec 2026 \u2192 Thu 24 Dec 2026 close",
     "lines": [
       {
         "label": "By sleeve",
-        "text": "A +0.63pp (+1.8% on 35%) \u00b7 B +0.16pp (+0.5% on 35%) \u00b7 D +0.06pp (+0.3% on 20%) \u00b7 C +0.00pp (+0.0% on 10%)"
+        "text": "A +0.63pp (+1.8% on 35%) \u00b7 D +0.28pp (+1.4% on 20%) \u00b7 B +0.16pp (+0.5% on 35%) \u00b7 C +0.00pp (+0.0% on 10%)"
       },
       {
         "label": "Helped",
@@ -509,7 +653,7 @@
     "basis": "Holding contributions are weight \u00d7 return from the Mon 21 Dec 2026 close to the Thu 24 Dec 2026 close, 12 of 12 holdings priced from the one-year price panel.",
     "start": "2026-12-18",
     "end": "2026-12-24",
-    "blend_return": 0.010714300108121355,
+    "blend_return": 0.010693408125392878,
     "spy_return": 0.017596920538905714,
     "holdings": [
       {
