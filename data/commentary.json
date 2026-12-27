@@ -1,5 +1,5 @@
 {
-  "computed_at_utc": "2026-12-26T02:16:53+00:00",
+  "computed_at_utc": "2026-12-27T01:27:17+00:00",
   "as_of": "2026-12-24",
   "next_fill": {
     "summary": "13 moves at the next fill (NYSE Mon 28 Dec 2026, XETR Mon 28 Dec 2026), ranked on the Thu 24 Dec 2026 close; one-way turnover 9.09% of NAV; 2 new names. Signals compared with the previous decision close.",
@@ -653,7 +653,7 @@
     "basis": "Holding contributions are weight \u00d7 return from the Mon 21 Dec 2026 close to the Thu 24 Dec 2026 close, 12 of 12 holdings priced from the one-year price panel.",
     "start": "2026-12-18",
     "end": "2026-12-24",
-    "blend_return": 0.010693408125392878,
+    "blend_return": 0.010693419879223676,
     "spy_return": 0.017596920538905714,
     "holdings": [
       {
