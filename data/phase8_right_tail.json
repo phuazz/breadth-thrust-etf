@@ -1,5 +1,5 @@
 {
-  "computed_at_utc": "2026-12-27T01:26:37.632191+00:00",
+  "computed_at_utc": "2026-12-29T02:36:39.351973+00:00",
   "common_monthly_window": [
     "2018-11-30",
     "2026-12-31"
@@ -9,16 +9,16 @@
       "label": "Strategy A \u2014 US sector breadth (standalone)",
       "date_range": [
         "2018-10-12",
-        "2026-12-24"
+        "2026-12-28"
       ],
-      "n_days": 2061,
+      "n_days": 2062,
       "n_months": 98,
-      "sharpe": 0.8561054880649404,
-      "sortino": 0.8094046673870895,
-      "calmar": 0.4778016642160822,
-      "skew_daily": -0.5531067013299165,
-      "skew_monthly": -0.07476995321469443,
-      "cagr": 0.15116933738450067,
+      "sharpe": 0.8556672700368886,
+      "sortino": 0.8092280529244918,
+      "calmar": 0.4769648700737986,
+      "skew_daily": -0.5531165490645336,
+      "skew_monthly": -0.07458119121918154,
+      "cagr": 0.15090458816847652,
       "max_dd": -0.31638512107847216,
       "rolling_12m_best": 0.8326232501521607,
       "rolling_12m_worst": -0.21455206042642705,
@@ -30,9 +30,9 @@
         "2019-03-22",
         "2020-03-23"
       ],
-      "hit_rate_12m_pct": 91.21061359867329,
-      "hit_rate_12m_n_windows": 1809,
-      "hit_rate_12m_n_positive": 1650,
+      "hit_rate_12m_pct": 91.21546961325967,
+      "hit_rate_12m_n_windows": 1810,
+      "hit_rate_12m_n_positive": 1651,
       "longest_dd_depth": -0.2184063083627309,
       "longest_dd_duration_days": 405,
       "longest_dd_duration_months": 13.3,
@@ -45,16 +45,16 @@
       "label": "Strategy B \u2014 asset-class momentum (standalone)",
       "date_range": [
         "2007-10-18",
-        "2026-12-24"
+        "2026-12-28"
       ],
-      "n_days": 4827,
+      "n_days": 4828,
       "n_months": 230,
-      "sharpe": 0.718876364993472,
-      "sortino": 0.6615722237541377,
-      "calmar": 0.4396766744219483,
-      "skew_daily": -0.5596542118422929,
-      "skew_monthly": -0.3559178805220381,
-      "cagr": 0.07785119359478188,
+      "sharpe": 0.7187470147900399,
+      "sortino": 0.661538057320367,
+      "calmar": 0.4393786740772869,
+      "skew_daily": -0.5596731003923591,
+      "skew_monthly": -0.35586316821784414,
+      "cagr": 0.07779842827000305,
       "max_dd": -0.17706464346132164,
       "rolling_12m_best": 0.42405415430267057,
       "rolling_12m_worst": -0.1687599323319835,
@@ -66,8 +66,8 @@
         "2015-01-26",
         "2016-01-26"
       ],
-      "hit_rate_12m_pct": 81.94535519125682,
-      "hit_rate_12m_n_windows": 4575,
+      "hit_rate_12m_pct": 81.92744755244755,
+      "hit_rate_12m_n_windows": 4576,
       "hit_rate_12m_n_positive": 3749,
       "longest_dd_depth": -0.17706464346132167,
       "longest_dd_duration_days": 1012,
@@ -81,16 +81,16 @@
       "label": "Strategy C \u2014 thematic momentum (standalone, equal-weight)",
       "date_range": [
         "2018-10-31",
-        "2026-12-24"
+        "2026-12-28"
       ],
-      "n_days": 2048,
+      "n_days": 2049,
       "n_months": 98,
-      "sharpe": 0.7094479437452984,
-      "sortino": 0.7010802472462242,
-      "calmar": 0.3872977572522327,
-      "skew_daily": -0.21167784352537564,
-      "skew_monthly": 0.7046181481171035,
-      "cagr": 0.1503977342597833,
+      "sharpe": 0.7092083171819802,
+      "sortino": 0.7010339422791544,
+      "calmar": 0.38669430715720327,
+      "skew_daily": -0.2116512299366297,
+      "skew_monthly": 0.7046679990699688,
+      "cagr": 0.15016339898328912,
       "max_dd": -0.3883258589639465,
       "rolling_12m_best": 1.8155806415558287,
       "rolling_12m_worst": -0.2666407712136728,
@@ -102,9 +102,9 @@
         "2021-11-08",
         "2022-11-08"
       ],
-      "hit_rate_12m_pct": 56.12472160356348,
-      "hit_rate_12m_n_windows": 1796,
-      "hit_rate_12m_n_positive": 1008,
+      "hit_rate_12m_pct": 56.14913745130774,
+      "hit_rate_12m_n_windows": 1797,
+      "hit_rate_12m_n_positive": 1009,
       "longest_dd_depth": -0.38832585896394645,
       "longest_dd_duration_days": 1526,
       "longest_dd_duration_months": 50.1,
@@ -117,16 +117,16 @@
       "label": "Strategy D \u2014 Europe sector breadth (standalone)",
       "date_range": [
         "2018-10-02",
-        "2026-12-23"
+        "2026-12-28"
       ],
-      "n_days": 2089,
+      "n_days": 2090,
       "n_months": 98,
-      "sharpe": 0.791675734040127,
-      "sortino": 0.7300671619685357,
-      "calmar": 0.4069017019645737,
-      "skew_daily": -0.8171454968403414,
-      "skew_monthly": -0.12615470050738628,
-      "cagr": 0.14248825670580878,
+      "sharpe": 0.7975045726839902,
+      "sortino": 0.7353619778575519,
+      "calmar": 0.4099893331331173,
+      "skew_daily": -0.8179390558749446,
+      "skew_monthly": -0.1313547552530119,
+      "cagr": 0.14356947897750771,
       "max_dd": -0.3501785714285715,
       "rolling_12m_best": 0.8756218905472637,
       "rolling_12m_worst": -0.2992489890236857,
@@ -138,9 +138,9 @@
         "2019-03-21",
         "2020-03-23"
       ],
-      "hit_rate_12m_pct": 83.01578660860099,
-      "hit_rate_12m_n_windows": 1837,
-      "hit_rate_12m_n_positive": 1525,
+      "hit_rate_12m_pct": 83.02502720348205,
+      "hit_rate_12m_n_windows": 1838,
+      "hit_rate_12m_n_positive": 1526,
       "longest_dd_depth": -0.31856763925729437,
       "longest_dd_duration_days": 518,
       "longest_dd_duration_months": 17.0,
@@ -153,16 +153,16 @@
       "label": "35% A + 35% B + 10% C + 20% D (Phase 4 ungated reference \u2014 overlay disabled)",
       "date_range": [
         "2018-10-31",
-        "2026-12-23"
+        "2026-12-28"
       ],
-      "n_days": 2012,
+      "n_days": 2013,
       "n_months": 98,
-      "sharpe": 1.0815692367214187,
-      "sortino": 0.988354890378825,
-      "calmar": 0.63174748596227,
-      "skew_daily": -0.7739082131931381,
-      "skew_monthly": 0.13064056881778566,
-      "cagr": 0.13762145460310027,
+      "sharpe": 1.0863343244442596,
+      "sortino": 0.9925423479555822,
+      "calmar": 0.634012981644289,
+      "skew_daily": -0.7746973227821669,
+      "skew_monthly": 0.12709374977974033,
+      "cagr": 0.13811497585658272,
       "max_dd": -0.2178425045783553,
       "rolling_12m_best": 0.7181402608986507,
       "rolling_12m_worst": -0.12701966128090325,
@@ -174,9 +174,9 @@
         "2019-03-13",
         "2020-03-23"
       ],
-      "hit_rate_12m_pct": 88.80681818181819,
-      "hit_rate_12m_n_windows": 1760,
-      "hit_rate_12m_n_positive": 1563,
+      "hit_rate_12m_pct": 88.81317433276547,
+      "hit_rate_12m_n_windows": 1761,
+      "hit_rate_12m_n_positive": 1564,
       "longest_dd_depth": -0.1412845083276295,
       "longest_dd_duration_days": 233,
       "longest_dd_duration_months": 7.7,
@@ -189,16 +189,16 @@
       "label": "45% A + 45% B + 10% C (3-way baseline \u2014 pre-Europe)",
       "date_range": [
         "2018-10-31",
-        "2026-12-23"
+        "2026-12-28"
       ],
-      "n_days": 2012,
+      "n_days": 2013,
       "n_months": 98,
-      "sharpe": 1.0129358818245693,
-      "sortino": 0.9313135196240379,
-      "calmar": 0.702650890217202,
-      "skew_daily": -0.6278927072307641,
-      "skew_monthly": 0.11149314383265262,
-      "cagr": 0.13052662719122043,
+      "sharpe": 1.016710657738851,
+      "sortino": 0.9345995878840129,
+      "calmar": 0.7046045081432425,
+      "skew_daily": -0.628581903366801,
+      "skew_monthly": 0.10847321645625133,
+      "cagr": 0.13088953736789088,
       "max_dd": -0.18576312790391872,
       "rolling_12m_best": 0.6532084409991388,
       "rolling_12m_worst": -0.08842869761507499,
@@ -210,9 +210,9 @@
         "2019-03-13",
         "2020-03-23"
       ],
-      "hit_rate_12m_pct": 92.72727272727272,
-      "hit_rate_12m_n_windows": 1760,
-      "hit_rate_12m_n_positive": 1632,
+      "hit_rate_12m_pct": 92.7314026121522,
+      "hit_rate_12m_n_windows": 1761,
+      "hit_rate_12m_n_positive": 1633,
       "longest_dd_depth": -0.12300143345462566,
       "longest_dd_duration_days": 240,
       "longest_dd_duration_months": 7.9,
@@ -225,16 +225,16 @@
       "label": "50% A + 50% B (no thematic)",
       "date_range": [
         "2018-10-31",
-        "2026-12-23"
+        "2026-12-28"
       ],
-      "n_days": 2012,
+      "n_days": 2013,
       "n_months": 98,
-      "sharpe": 0.9853383092670744,
-      "sortino": 0.9041235564471508,
-      "calmar": 0.6379169309539707,
-      "skew_daily": -0.6560571769346091,
-      "skew_monthly": -0.14630572697920716,
-      "cagr": 0.1259489759807848,
+      "sharpe": 0.9895174046165464,
+      "sortino": 0.9077905474732026,
+      "calmar": 0.6400725714114649,
+      "skew_daily": -0.6567853298092206,
+      "skew_monthly": -0.15003814480668773,
+      "cagr": 0.12637458109491484,
       "max_dd": -0.1974378949190686,
       "rolling_12m_best": 0.5700235193500105,
       "rolling_12m_worst": -0.09089126384939705,
@@ -246,9 +246,9 @@
         "2019-03-13",
         "2020-03-23"
       ],
-      "hit_rate_12m_pct": 95.56818181818181,
-      "hit_rate_12m_n_windows": 1760,
-      "hit_rate_12m_n_positive": 1682,
+      "hit_rate_12m_pct": 95.57069846678023,
+      "hit_rate_12m_n_windows": 1761,
+      "hit_rate_12m_n_positive": 1683,
       "longest_dd_depth": -0.13421678559293249,
       "longest_dd_duration_days": 372,
       "longest_dd_duration_months": 12.2,
@@ -342,7 +342,7 @@
         "blend_35_35_10_20": {
           "total_return": 0.703088415653919,
           "max_dd": -0.07533433568093688,
-          "sharpe": 3.6130235010301797,
+          "sharpe": 3.6130920979075114,
           "n_days": 222
         },
         "blend_45_45_10": {
@@ -392,7 +392,7 @@
         "blend_35_35_10_20": {
           "total_return": -0.09784518093453565,
           "max_dd": -0.14128450832762945,
-          "sharpe": -0.9962763560615201,
+          "sharpe": -0.9961717526091457,
           "n_days": 195
         },
         "blend_45_45_10": {
@@ -436,13 +436,13 @@
         "strategy_d": {
           "total_return": 0.08506053115294399,
           "max_dd": -0.11169091292430944,
-          "sharpe": 0.6625016572876629,
+          "sharpe": 0.6625327328068935,
           "n_days": 254
         },
         "blend_35_35_10_20": {
           "total_return": 0.1142240215924426,
           "max_dd": -0.06002695677288913,
-          "sharpe": 1.0965983172509461,
+          "sharpe": 1.0966415385504722,
           "n_days": 247
         },
         "blend_45_45_10": {
@@ -511,9 +511,9 @@
     },
     "common_window": [
       "2018-11-01",
-      "2026-12-23"
+      "2026-12-28"
     ],
-    "n_days": 2011,
+    "n_days": 2012,
     "most_diversifying_pair": {
       "a": "strategy_c",
       "b": "strategy_d",

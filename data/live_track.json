@@ -1,102 +1,76 @@
 {
-  "computed_at_utc": "2026-12-29 03:50 UTC",
+  "computed_at_utc": "2026-12-29 02:37 UTC",
   "deployed_key": "blend_35_35_10_20_gated_eem_tilted",
-  "anchor_date": "2026-12-23",
-  "anchor_equity": 2.748846,
+  "anchor_date": "2026-12-28",
+  "anchor_equity": 2.763351,
   "regime_state": "RISK_ON",
   "eem_tilt_active": false,
-  "eem_tilt_signal_as_of": "2026-12-23",
+  "eem_tilt_signal_as_of": "2026-12-28",
   "eem_tilt_signal_stale": false,
   "effective_weights": {
-    "SHY": 0.4,
-    "IUHC": 0.132491,
-    "IUCS": 0.081995,
-    "EXH9": 0.073492,
-    "EXH3": 0.066605,
-    "EXV3": 0.059903,
-    "IUIS": 0.051924,
-    "VNQ": 0.05,
-    "CNDX": 0.030403,
-    "IUCD": 0.028063,
-    "CSP1": 0.025123
+    "SHY": 0.35,
+    "IUHC": 0.139191,
+    "VNQ": 0.082871,
+    "IUCS": 0.080233,
+    "EXH9": 0.069849,
+    "EXH3": 0.067524,
+    "EXV3": 0.062627,
+    "IUIS": 0.061757,
+    "CSP1": 0.023063,
+    "IUSP": 0.020704,
+    "CNDX": 0.018861,
+    "SPY": 0.017129,
+    "IUCD": 0.006191
   },
-  "live_dates": [
-    "2026-12-24",
-    "2026-12-28"
-  ],
-  "live_equity": [
-    2.758528,
-    2.763487
-  ],
+  "live_dates": [],
+  "live_equity": [],
   "deployed_series_end": "2026-12-28",
   "sleeve_extensions": {
     "strategy_a": {
-      "anchor_date": "2026-12-23",
-      "anchor_equity": 3.1521,
+      "anchor_date": "2026-12-28",
+      "anchor_equity": 3.1753,
       "weights": {
-        "CNDX": 0.086865,
-        "CSP1": 0.071781,
-        "IUCD": 0.080181,
-        "IUCS": 0.234272,
-        "IUHC": 0.378547,
-        "IUIS": 0.148354
+        "CNDX": 0.053888,
+        "CSP1": 0.065895,
+        "IUCD": 0.017688,
+        "IUCS": 0.229237,
+        "IUHC": 0.39769,
+        "IUIS": 0.176448,
+        "IUSP": 0.059154
       },
-      "dates": [
-        "2026-12-24",
-        "2026-12-28"
-      ],
-      "equity": [
-        3.176444,
-        3.175467
-      ]
+      "dates": [],
+      "equity": []
     },
     "strategy_b": {
-      "anchor_date": "2026-12-23",
-      "anchor_equity": 2.1074,
+      "anchor_date": "2026-12-28",
+      "anchor_equity": 2.1117,
       "weights": {
-        "SHY": 0.857143,
-        "VNQ": 0.142857
+        "SHY": 0.714286,
+        "SPY": 0.04894,
+        "VNQ": 0.236774
       },
-      "dates": [
-        "2026-12-24",
-        "2026-12-28"
-      ],
-      "equity": [
-        2.111961,
-        2.111863
-      ]
+      "dates": [],
+      "equity": []
     },
     "strategy_c": {
-      "anchor_date": "2026-12-23",
-      "anchor_equity": 3.1297,
+      "anchor_date": "2026-12-28",
+      "anchor_equity": 3.1313,
       "weights": {
         "SHY": 1.0
       },
-      "dates": [
-        "2026-12-24",
-        "2026-12-28"
-      ],
-      "equity": [
-        3.13163,
-        3.131244
-      ]
+      "dates": [],
+      "equity": []
     },
     "strategy_d": {
-      "anchor_date": "2026-12-23",
-      "anchor_equity": 3.1533,
+      "anchor_date": "2026-12-28",
+      "anchor_equity": 3.1838,
       "weights": {
-        "EXH3": 0.333026,
-        "EXH9": 0.36746,
-        "EXV3": 0.299514
+        "EXH3": 0.33762,
+        "EXH9": 0.349245,
+        "EXV3": 0.313135
       },
-      "dates": [
-        "2026-12-24",
-        "2026-12-28"
-      ],
-      "equity": [
-        3.1533,
-        3.183905
-      ]
+      "dates": [],
+      "equity": []
     }
   },
   "notes": "Daily mark-to-market overlay. Deployed-blend section uses the same effective NAV weights as renderPositionsPreview (EEM tilt + breadth-gate aware). Per-sleeve extensions (strategy_a/b/c/d) use within-sleeve weights anchored at each sleeve's multi.strategies last-date, so the Performance chart lines all advance through the live week."
