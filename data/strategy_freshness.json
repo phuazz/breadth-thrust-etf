@@ -1,14 +1,14 @@
 {
- "computed_at_utc": "2026-12-27T01:27:08.246681+00:00",
+ "computed_at_utc": "2026-12-29T03:50:18.772122+00:00",
  "strategies": [
   {
    "sleeve": "A",
    "label": "US sectors",
    "venue": "NYSE",
    "data_through": "2026-12-24",
-   "venue_last_session": "2026-12-24",
-   "sessions_behind": 0,
-   "status": "current",
+   "venue_last_session": "2026-12-28",
+   "sessions_behind": 1,
+   "status": "behind",
    "laggards": [],
    "source": "breadth panels (constituents above their 200-day average)",
    "carried": false,
@@ -20,28 +20,28 @@
    "label": "Asset classes",
    "venue": "NYSE",
    "data_through": "2026-12-24",
-   "venue_last_session": "2026-12-24",
-   "sessions_behind": 0,
-   "status": "current",
+   "venue_last_session": "2026-12-28",
+   "sessions_behind": 1,
+   "status": "behind",
    "laggards": [],
-   "source": "price cache (asset-class ETFs)",
-   "carried": false,
-   "why": null,
-   "why_plain": null
+   "source": "price cache (asset-class ETFs) \u2014 bound carried from the committed report of 2026-12-27T01:27Z; the cache is not present on this checkout",
+   "carried": true,
+   "why": "every one of the cached price series stops at 2026-12-24 while NYSE has completed 2026-12-28 \u2014 none lags the others, so they have not been rebuilt since.",
+   "why_plain": "the data behind this strategy stops on 2026-12-24, while the market has traded to 2026-12-28 \u2014 it has not been rebuilt since."
   },
   {
    "sleeve": "C",
    "label": "Thematic",
    "venue": "NYSE",
    "data_through": "2026-12-24",
-   "venue_last_session": "2026-12-24",
-   "sessions_behind": 0,
-   "status": "current",
+   "venue_last_session": "2026-12-28",
+   "sessions_behind": 1,
+   "status": "behind",
    "laggards": [],
-   "source": "price cache (thematic ETFs)",
-   "carried": false,
-   "why": null,
-   "why_plain": null,
+   "source": "price cache (thematic ETFs) \u2014 bound carried from the committed report of 2026-12-27T01:27Z; the cache is not present on this checkout",
+   "carried": true,
+   "why": "every one of the cached price series stops at 2026-12-24 while NYSE has completed 2026-12-28 \u2014 none lags the others, so they have not been rebuilt since.",
+   "why_plain": "the data behind this strategy stops on 2026-12-24, while the market has traded to 2026-12-28 \u2014 it has not been rebuilt since.",
    "native_provenance": {
     "159801.SZ": {
      "venue": "XSHG",
@@ -83,9 +83,9 @@
    "label": "Europe sectors",
    "venue": "XETR",
    "data_through": "2026-12-23",
-   "venue_last_session": "2026-12-23",
-   "sessions_behind": 0,
-   "status": "current",
+   "venue_last_session": "2026-12-28",
+   "sessions_behind": 1,
+   "status": "behind",
    "laggards": [],
    "source": "breadth panels (constituents above their 200-day average)",
    "carried": false,
@@ -93,8 +93,8 @@
    "why_plain": "the shares held inside these funds are priced up to 2026-12-23, while the exchange itself has traded to 2026-12-25 \u2014 the newest day's prices were not available when this was built."
   }
  ],
- "all_current": true,
+ "all_current": false,
  "n_unknown": 0,
  "stalest": "2026-12-23",
- "n_behind": 0
+ "n_behind": 4
 }
