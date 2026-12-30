@@ -60,3 +60,41 @@ def test_component_read_from_environment(monkeypatch):
     assert not pipeline.stale_cache_fails_capture(EUROPE)
     monkeypatch.delenv("BTE_COMPONENT_REFRESH")
     assert pipeline.stale_cache_fails_capture(EUROPE)
+
+
+@pytest.mark.parametrize("expected", ["2026-12-01", "2027-01-04"])
+def test_daily_capture_requires_verified_release_and_daily_cache(monkeypatch, tmp_path, expected):
+    import pandas as pd
+    import subprocess
+    import postfill_inputs as book
+    import build_panel_series as panels
+    from datetime import date
+    # Python calendar months are 1-indexed.
+    day = date.fromisoformat(expected)
+    docs = tmp_path / "docs"
+    (docs / "panel").mkdir(parents=True)
+    for name in ["data_audit.json", *(f"panel/{t}.json" for t in ETFS_ALL)]:
+        (docs / name).write_text("{}")
+    monkeypatch.setattr(pipeline, "DOCS", docs)
+    monkeypatch.setattr(pipeline, "PROJECT_ROOT", tmp_path)
+    monkeypatch.setattr(book, "prepare", lambda *a: ("rev", {"identity": "sealed"}))
+    calls = []
+    monkeypatch.setattr(book, "verify_fills", lambda *a: calls.append("fills"))
+    monkeypatch.setattr(panels, "last_completed_session", lambda now: day)
+    monkeypatch.setattr(panels, "_current_roster", lambda t: {"TEST"})
+    monkeypatch.setattr(subprocess, "run", lambda *a, **kw: calls.append("diff"))
+    def read(path):
+        calls.append(path.name)
+        return pd.DataFrame({"TEST": [100.]}, index=[pd.Timestamp(day)])
+    monkeypatch.setattr(pd, "read_parquet", read)
+    with pytest.raises(ValueError, match="scope"):
+        pipeline.verify_daily_capture("other")
+    pipeline.verify_daily_capture("sealed")
+    assert calls == ["fills", "prices_cache_csp1.parquet", "diff"]
+    monkeypatch.setattr(pd, "read_parquet", lambda p: pd.DataFrame())
+    with pytest.raises(ValueError, match="missing daily"):
+        pipeline.verify_daily_capture("sealed")
+    monkeypatch.setattr(pd, "read_parquet", read)
+    (docs / "data_audit.json").write_text("")
+    with pytest.raises(ValueError, match="Missing weekly"):
+        pipeline.verify_daily_capture("sealed")

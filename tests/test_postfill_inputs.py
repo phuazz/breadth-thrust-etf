@@ -154,7 +154,9 @@ def test_postfill_updates_daily_risk_and_prices_without_reselecting(monkeypatch)
     assert ra.main() == 0
     assert all("scripts/fetch_constituents.py" not in c for c in commands)
     assert [c[c.index("--etf")+1] for c in commands if "scripts/compute_breadth.py" in c] == ["CSP1"]
-    assert sum("--weekly-release" in c for c in commands) == 5
+    assert sum("--weekly-release" in c for c in commands) == 6
+    capture, = [c for c in commands if "scripts/pipeline.py" in c]
+    assert capture[-3:] == ["--strict-capture", "--weekly-release", "id"]
     guard = next(c for c in commands if "scripts/check_refresh_guard.py" in c)
     assert guard[-2:] == ["--weekly-release", "id"]
     assert "--post-fill" in next(c for c in commands if "scripts/run_ma200_sweep.py" in c)

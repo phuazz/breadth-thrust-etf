@@ -665,6 +665,8 @@ def main() -> int:
         cmd = [py, script]
         if script == "scripts/pipeline.py":
             cmd.append("--strict-capture")
+            if weekly is not None:
+                cmd.extend(["--weekly-release", weekly["identity"]])
         ok, dt = run_step(label, cmd)
         timings.append((label, dt))
         if not ok:

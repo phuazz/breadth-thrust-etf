@@ -1278,7 +1278,86 @@ def stale_cache_fails_capture(stale_etfs, component: str | None = None) -> bool:
     return bool(set(stale_etfs) & set(select_panels(ETFS_ALL, component)))
 
 
-def main(dashboard_only: bool = False, strict_capture: bool = False) -> int:
+def build_data_tab():
+    capture_failed = False
+    # Data tab payload — built here rather than inlined between the
+    # __DASHBOARD_DATA_*__ markers because index.html is already ~7.3MB and
+    # this ~1.2MB payload serves a tab most visits never open. Built in the
+    # SAME run as the page so the two cannot drift: the Data tab always
+    # describes the panels this dashboard was built from.
+    print(f"\nBuilding Data tab payload ...")
+    try:
+        import build_data_audit
+        # Per-panel weekly series for the Data tab's expandable charts.
+        # Separate files under docs/panel/ so opening one panel does not
+        # pull the other 37; weekly rather than daily to keep the committed
+        # footprint at ~2.2MB instead of ~9.2MB.
+        import build_panel_series
+    except Exception as exc:
+        print(f"  WARN: data audit build unavailable (non-fatal): {exc}",
+              file=sys.stderr)
+        capture_failed = True
+    else:
+        # Run the two independently. They read the same price caches, so a
+        # stale cache stops BOTH — but each must still get its own attempt,
+        # or one refusing to publish would silently suppress the other.
+        stale: list[str] = []
+        for label, fn in (("data audit", build_data_audit.write),
+                          ("panel series", build_panel_series.write_all)):
+            try:
+                fn()
+            except build_panel_series.StalePriceCacheError as exc:
+                stale.append(str(exc))
+                if stale_cache_fails_capture(exc.etfs):
+                    capture_failed = True
+            except Exception as exc:
+                print(f"  WARN: {label} build failed (non-fatal): {exc}",
+                      file=sys.stderr)
+                capture_failed = True
+        if stale:
+            # Distinct from a crash: the build worked and deliberately
+            # declined to publish. A banner rather than a one-liner because
+            # what it protects looks perfectly healthy when wrong — a
+            # correct date label sitting over a days-old price.
+            print("\n" + "!" * 72, file=sys.stderr)
+            print("  STALE PRICE CACHE — Data tab outputs NOT rewritten",
+                  file=sys.stderr)
+            for message in stale:
+                print(f"  {message}", file=sys.stderr)
+            print("!" * 72 + "\n", file=sys.stderr)
+
+    return capture_failed
+
+
+def verify_daily_capture(identity):
+    """Keep weekly constituent charts intact while checking daily overlay inputs."""
+    from datetime import date
+    import pandas as pd
+    import postfill_inputs
+    from refresh_all import ETFS_ALL, latest_completed_friday
+    from build_panel_series import check_price_frame_freshness, _current_roster, last_completed_session
+
+    _, release = postfill_inputs.prepare(PROJECT_ROOT, ETFS_ALL, latest_completed_friday(date.today()))
+    if release["identity"] != identity or not postfill_inputs.DAILY_BREADTH:
+        raise ValueError("Unverified daily capture scope")
+    postfill_inputs.verify_fills(PROJECT_ROOT, release)
+    from datetime import datetime, timezone
+    expected = last_completed_session(datetime.now(timezone.utc))
+    for ticker in postfill_inputs.DAILY_BREADTH:
+        prices = pd.read_parquet(PROJECT_ROOT / "data" / f"prices_cache_{ticker.lower()}.parquet")
+        if prices.empty or prices.index.max().date() != expected:
+            raise ValueError(f"{ticker}: missing daily breadth close for {expected}")
+        check_price_frame_freshness(ticker, prices, expected, _current_roster(ticker))
+    for path in [DOCS / "data_audit.json", *(DOCS / "panel" / f"{t}.json" for t in ETFS_ALL)]:
+        if not path.is_file() or not path.stat().st_size:
+            raise ValueError(f"Missing weekly Data tab file {path.name}")
+    import subprocess
+    subprocess.run(["git", "diff", "--exit-code", "--quiet", "HEAD", "--",
+                    "docs/data_audit.json", "docs/panel"], cwd=PROJECT_ROOT, check=True, timeout=30)
+    print(f"Post-fill valuation through {expected}. Weekly Data tab files retained at their published dates.")
+
+
+def main(dashboard_only: bool = False, strict_capture: bool = False, weekly_release=None) -> int:
     # Freshness guard: every derived JSON the dashboard renders live must
     # not lag its sources by more than a week. Catches the silent-
     # staleness class that surfaced on 2026-06-17 (Live Signal chart
@@ -1863,51 +1942,12 @@ def main(dashboard_only: bool = False, strict_capture: bool = False) -> int:
         return 0
     capture_failed = False
 
-    # Data tab payload — built here rather than inlined between the
-    # __DASHBOARD_DATA_*__ markers because index.html is already ~7.3MB and
-    # this ~1.2MB payload serves a tab most visits never open. Built in the
-    # SAME run as the page so the two cannot drift: the Data tab always
-    # describes the panels this dashboard was built from.
-    print(f"\nBuilding Data tab payload ...")
-    try:
-        import build_data_audit
-        # Per-panel weekly series for the Data tab's expandable charts.
-        # Separate files under docs/panel/ so opening one panel does not
-        # pull the other 37; weekly rather than daily to keep the committed
-        # footprint at ~2.2MB instead of ~9.2MB.
-        import build_panel_series
-    except Exception as exc:
-        print(f"  WARN: data audit build unavailable (non-fatal): {exc}",
-              file=sys.stderr)
-        capture_failed = True
+    if weekly_release is not None:
+        if not strict_capture:
+            raise ValueError("Post-fill valuation requires strict capture")
+        verify_daily_capture(weekly_release)
     else:
-        # Run the two independently. They read the same price caches, so a
-        # stale cache stops BOTH — but each must still get its own attempt,
-        # or one refusing to publish would silently suppress the other.
-        stale: list[str] = []
-        for label, fn in (("data audit", build_data_audit.write),
-                          ("panel series", build_panel_series.write_all)):
-            try:
-                fn()
-            except build_panel_series.StalePriceCacheError as exc:
-                stale.append(str(exc))
-                if stale_cache_fails_capture(exc.etfs):
-                    capture_failed = True
-            except Exception as exc:
-                print(f"  WARN: {label} build failed (non-fatal): {exc}",
-                      file=sys.stderr)
-                capture_failed = True
-        if stale:
-            # Distinct from a crash: the build worked and deliberately
-            # declined to publish. A banner rather than a one-liner because
-            # what it protects looks perfectly healthy when wrong — a
-            # correct date label sitting over a days-old price.
-            print("\n" + "!" * 72, file=sys.stderr)
-            print("  STALE PRICE CACHE — Data tab outputs NOT rewritten",
-                  file=sys.stderr)
-            for message in stale:
-                print(f"  {message}", file=sys.stderr)
-            print("!" * 72 + "\n", file=sys.stderr)
+        capture_failed = build_data_tab()
 
     # B28 — Auto-generate the monthly factsheet PDF from the same data
     # the dashboard uses. Soft-fail if matplotlib is unavailable so a
@@ -1929,5 +1969,9 @@ if __name__ == "__main__":
                         help="Rebuild HTML from existing artefacts; do not fetch Data tab prices or build PDF.")
     parser.add_argument("--strict-capture", action="store_true",
                         help="Fail a local refresh when deployed Data tab inputs could not be rebuilt.")
+    parser.add_argument("--weekly-release", help="Recheck the sealed post-fill book and retain weekly charts.")
     args = parser.parse_args()
-    sys.exit(main(dashboard_only=args.dashboard_only, strict_capture=args.strict_capture))
+    if args.weekly_release is not None and (not args.strict_capture or args.dashboard_only):
+        parser.error("--weekly-release requires --strict-capture and a full valuation")
+    sys.exit(main(dashboard_only=args.dashboard_only, strict_capture=args.strict_capture,
+                  weekly_release=args.weekly_release))
