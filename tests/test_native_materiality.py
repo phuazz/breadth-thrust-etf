@@ -103,7 +103,7 @@ def test_a_shenzhen_session_on_a_us_holiday_still_counts():
         "depth": 2, "max_gap": 2, "missing": 1, "filled_rows": 1}
 
 
-def test_year_boundary_counts_unannounced_sessions_as_missing():
+def test_year_boundary_counts_unannounced_sessions_as_missing(xshg_through_2026):
     """Across New Year, past the Shenzhen holiday data (2027 is not yet
     announced): 1, 4 and 5 January all count as sessions the price may have
     moved over. If any is a closure the true extent is smaller, so counting it

@@ -83,7 +83,7 @@ def test_the_filled_column_alone_would_claim_the_missing_session(tmp_path):
     assert sf.cache_reach(cache, TICKERS) == ("2026-10-28", [])
 
 
-def test_missing_native_bar_is_behind_and_names_the_line(tmp_path):
+def test_missing_native_bar_is_behind_and_names_the_line(tmp_path, xshg_through_2026):
     cache = _cache(tmp_path)
     _sidecar(cache, _sessions("XSHG", HIST, "2026-10-27"))
     reach, lag, source, carried, native = _measure(cache)

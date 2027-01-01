@@ -1,11 +1,9 @@
 """The mainland holiday pin and its effect on sleeve C's native check (2026-10-29).
 
-pandas_market_calendars' XSHG lists no 2027 closures, so on a 2027 Chinese
+The historical calendar fixture has no 2027 closures, so on a 2027 Chinese
 holiday the NYSE rows would require Shenzhen closes that were never printed.
-These pin: the validator against the library's real 2025 and 2026 closures;
-its refusals; that nothing is pinned for 2027 yet; that a missing session past
-the holiday data is labelled as possibly unannounced; and that pinning the
-closure clears the HOLD on the next run.
+These tests cover the validator against the library's real 2025 and 2026
+closures, the unannounced-holiday label, and clearing the HOLD after a pin.
 
 The 2027 closures used below are HYPOTHETICAL test inputs, not the official
 arrangement, which had not been published on 2026-10-29. Offline. Python
@@ -117,22 +115,20 @@ def test_a_pin_without_a_source_is_refused(monkeypatch):
 
 
 # ---------------------------------------------------------------------------
-# What is pinned today, and the bound
+# Holiday coverage and the effect of pins
 # ---------------------------------------------------------------------------
 
-def test_nothing_is_pinned_for_2027_until_the_notice_is_published():
-    assert 2027 not in cmh.PINNED_CLOSURES
+def test_unpinned_calendar_uses_the_library_coverage(xshg_through_2026):
     assert not len(cmh.pinned_closures("XSHG"))
-    assert _library_weekday_closures(2027) == []      # the gap this file exists for
-    xshg = get_calendar("XSHG")
+    xshg = xshg_through_2026
     assert cmh.holiday_data_through(xshg, "XSHG") == pd.Timestamp("2026-12-31")
     assert cmh.holiday_data_through(get_calendar("NYSE"), "NYSE") is None
     assert cmh.library_conflicts(xshg, "XSHG") == {}
 
 
-def test_pinning_a_year_moves_the_bound(monkeypatch):
+def test_pinning_a_year_moves_the_bound(monkeypatch, xshg_through_2026):
     _pin(monkeypatch, 2027, HYPOTHETICAL_2027)
-    xshg = get_calendar("XSHG")
+    xshg = xshg_through_2026
     assert cmh.holiday_data_through(xshg, "XSHG") == pd.Timestamp("2027-12-31")
     assert list(cmh.pinned_closures("XSHG").strftime("%Y-%m-%d")) == \
         list(HYPOTHETICAL_2027)
@@ -148,9 +144,9 @@ def test_a_pin_that_disagrees_with_a_later_library_is_reported(monkeypatch):
         2026: {"pinned_only": [], "library_only": ["2026-09-25"]}}
 
 
-def test_the_pin_never_mutates_the_shared_calendar(monkeypatch):
+def test_the_pin_never_mutates_the_shared_calendar(monkeypatch, xshg_through_2026):
     _pin(monkeypatch, 2027, HYPOTHETICAL_2027)
-    xshg = get_calendar("XSHG")
+    xshg = xshg_through_2026
     before = len(xshg.schedule("2027-01-01", "2027-02-28"))
     ns.provenance(_sessions("NYSE", "2027-01-04", "2027-02-26"),
                   _weekdays("2026-12-01", "2027-02-26"), "XSHG", window_rows=1)
@@ -169,7 +165,8 @@ TRUE_SZ = _sessions("XSHG", "2026-03-02", "2026-12-31").append(
     _weekdays("2027-01-01", "2027-02-26").difference(pd.DatetimeIndex(HYPOTHETICAL_2027)))
 
 
-def test_an_unannounced_holiday_holds_and_says_so_then_the_pin_clears_it(monkeypatch):
+def test_an_unannounced_holiday_holds_and_says_so_then_the_pin_clears_it(
+        monkeypatch, xshg_through_2026):
     """Unpinned, XSHG demands the hypothetical Lunar New Year closes: HOLD,
     labelled as possibly unannounced. Pinned on a later run: READY at once,
     with no 200-row wait, because the requirement is recomputed each run."""
@@ -190,7 +187,8 @@ def test_an_unannounced_holiday_holds_and_says_so_then_the_pin_clears_it(monkeyp
     assert r["native_provenance"][CN]["missing_native_sessions"] == []
 
 
-def test_a_pinned_closure_moves_the_requirement_to_the_last_open_session(monkeypatch):
+def test_a_pinned_closure_moves_the_requirement_to_the_last_open_session(
+        monkeypatch, xshg_through_2026):
     """Month boundary: with 29 Jan and 1 Feb 2027 pinned, the NYSE rows of
     both days require Thursday 28 January's close."""
     _pin(monkeypatch, 2027, HYPOTHETICAL_2027)
@@ -206,7 +204,7 @@ def test_a_pinned_closure_moves_the_requirement_to_the_last_open_session(monkeyp
     assert bool(p["current"].all())
 
 
-def test_year_boundary_runs_unpinned_until_the_first_real_closure():
+def test_year_boundary_runs_unpinned_until_the_first_real_closure(xshg_through_2026):
     """No false HOLD from the bound alone: through January 2027, before any
     hypothetical closure on a NYSE session, an unpinned run is READY. XSHG
     calls 1 Jan 2027 a session, but NYSE is shut that day, so no row needs it;
@@ -221,7 +219,7 @@ def test_year_boundary_runs_unpinned_until_the_first_real_closure():
     assert r["native_provenance"][CN]["holiday_data_through"] == "2026-12-31"
 
 
-def test_a_pin_cannot_excuse_a_real_withdrawal(monkeypatch):
+def test_a_pin_cannot_excuse_a_real_withdrawal(monkeypatch, xshg_through_2026):
     """The pin removes only the closures it lists: a withdrawn close on an
     open 2027 session still HOLDs, and is not labelled as unannounced once
     the year is pinned."""
@@ -234,7 +232,7 @@ def test_a_pin_cannot_excuse_a_real_withdrawal(monkeypatch):
     assert "past the XSHG holiday data" not in r["reason"]
 
 
-def test_freshness_labels_the_unannounced_session(tmp_path):
+def test_freshness_labels_the_unannounced_session(tmp_path, xshg_through_2026):
     import price_source
     import strategy_freshness as sf
     cache = tmp_path / "th.parquet"

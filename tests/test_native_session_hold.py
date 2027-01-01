@@ -130,7 +130,7 @@ def test_unknown_provenance_reads_as_none_not_as_current(monkeypatch):
 # Missing, withdrawn, stale, restored
 # ---------------------------------------------------------------------------
 
-def test_withdrawn_required_bar_holds_with_provenance_and_last_valid():
+def test_withdrawn_required_bar_holds_with_provenance_and_last_valid(xshg_through_2026):
     observed = _sessions("XSHG", HIST, "2026-10-27")   # 10-28 withdrawn
     r = _rank(OCT_ROWS, observed, OCT_NOW, weight_fn=_must_not_rank)
     assert r["status"] == "HOLD"

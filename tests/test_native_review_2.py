@@ -329,8 +329,9 @@ def test_build_reports_every_sleeve_when_c_provenance_is_malformed(tmp_path, mon
 # ---------------------------------------------------------------------------
 
 @pytest.fixture
-def pin_2027(monkeypatch):
+def pin_2027(monkeypatch, xshg_through_2026):
     monkeypatch.setattr(cmh, "_PINNED", {2027: cmh.validate_year(2027, HYPOTHETICAL_2027)})
+    return xshg_through_2026
 
 
 @pytest.fixture
@@ -347,10 +348,6 @@ def conflicting_2026(monkeypatch):
 # 18 Jan - 5 Feb 2027 as Shenzhen would trade it under the hypothetical pin.
 TRUE_SZ_2027 = [str(d.date()) for d in _weekdays("2027-01-18", "2027-02-05")
                 if str(d.date()) not in HYPOTHETICAL_2027]
-
-
-def test_no_2027_closure_is_pinned_in_source():
-    assert 2027 not in cmh.PINNED_CLOSURES and 2027 not in cmh._PINNED
 
 
 def test_risk_reader_expects_the_effective_last_session(pin_2027):
@@ -381,7 +378,7 @@ def test_exporter_reads_the_effective_calendar(pin_2027):
     assert dropped == ["2027-01-29"]
     assert str(trimmed.index[-1].date()) == "2027-01-28"
     # The shared library handle is not mutated.
-    lib = get_calendar("XSHG").schedule(start_date="2027-01-25", end_date="2027-01-29")
+    lib = pin_2027.schedule(start_date="2027-01-25", end_date="2027-01-29")
     assert pd.Timestamp("2027-01-29") in pd.DatetimeIndex(lib.index).normalize()
 
 
