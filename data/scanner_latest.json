@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2027-01-01T03:53:29+00:00",
+  "built_at_utc": "2027-01-01T03:59:34+00:00",
   "as_of": "2026-12-31",
   "as_of_modal": "2026-12-31",
   "as_of_modal_share": "49/54",
@@ -2310,7 +2310,7 @@
     "failures": [],
     "stale": [],
     "notes": [
-      "ETF layer observed 2027-01-01, prices as of 2026-12-31",
+      "snapshots not refreshed this run (--skip-snapshots)",
       "naive-recompute check passed on CIBR, COPX, CQQQ"
     ],
     "stale_threshold_sessions": 3
