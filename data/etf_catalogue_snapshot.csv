@@ -1,4 +1,4 @@
-# derived from nasdaqtrader.com symbol directory; file creation time 2026-10-30T18:02:00
+# derived from nasdaqtrader.com symbol directory; file creation time 2026-12-31T18:02:00
 symbol,name,exchange
 AAA,Alternative Access First Priority CLO Bond ETF,P
 AAAA,Amplius Aggressive Asset Allocation ETF,Z
@@ -9,6 +9,7 @@ AAAP,Pacer Barings CLO Market Flex ETF,Q
 AAAU,Goldman Sachs Physical Gold ETF Shares,Z
 AADR,AdvisorShares Dorsey Wright ADR ETF,Q
 AAEQ,Alpha Architect US Equity 2 ETF,Q
+AAIB,Direxion AAPL Defined Income Boost ETF,Z
 AALG,Leverage Shares 2X Long AAL Daily ETF,Q
 AAOG,Leverage Shares 2X Long AAOI Daily ETF,Z
 AAOX,Tradr 2X Long AAOI Daily ETF,Z
@@ -23,6 +24,7 @@ AAPX,T-Rex 2X Long Apple Daily Target ETF,Z
 AAPY,Kurv Yield Premium Strategy Apple (AAPL) ETF,Z
 AAUA,Alpha Architect US Equity 3 ETF,Z
 AAUB,Alpha Architect US Equity 4 ETF,Q
+AAUD,Alpha Architect US Equity 5 ETF,Q
 AAUS,Alpha Architect US Equity ETF,Q
 AAVM,Alpha Architect Global Factor Equity ETF,Q
 AAXJ,iShares MSCI All Country Asia ex Japan ETF,Q
@@ -41,6 +43,7 @@ ABXB,Abacus Flexible Bond Leaders ETF,Z
 ACBE,Pacer Metaurus Enhanced Core Income Autocallable ETF,Q
 ACBH,Pacer Metaurus High Income Autocallable ETF,Q
 ACEI,Innovator Equity Autocallable Income Strategy ETF,P
+ACEM,American Century Emerging Markets Insights ETF,Q
 ACEP,ARS Core Equity Portfolio ETF,Q
 ACES,ALPS Clean Energy ETF,P
 ACGO,Hartford Alpha Capture Growth ETF,Z
@@ -52,6 +55,7 @@ ACII,Innovator Index Autocallable Income Strategy ETF,P
 ACIN,Hartford Alpha Capture International Equity ETF,Z
 ACIO,Aptus Collared Investment Opportunity ETF,Z
 ACIV,Hartford Alpha Capture International Value ETF,Z
+ACJL,"Buffered Bulldog ETF by C.J. Lawrence, a division of Apollon",P
 ACKY,VistaShares Target 15 ACKtivist Distribution ETF,P
 ACLC,American Century Large Cap Equity ETF,P
 ACLO,TCW AAA CLO ETF,N
@@ -59,6 +63,7 @@ ACLZ,Corgi ACLS 2x Daily ETF,Z
 ACMG,American Century Mid Cap Growth Insights ETF,Z
 ACMM,Corgi ACMR 2x Daily ETF,Z
 ACOM,Harbor Active Commodity ETF,P
+ACOR,Allspring Large Cap Core Fund,Q
 ACQQ,ProShares Nasdaq-100 Autocallable Income ETF,Q
 ACRT,ProShares Russell 2000 Autocallable Income ETF,Q
 ACSG,American Century Small Cap Growth Insights ETF,Z
@@ -84,6 +89,7 @@ ADIV,Guinness Atkinson Asia Pacific Dividend Builder ETF,P
 ADME,Aptus Drawdown Managed Equity ETF,Z
 ADPV,Adaptiv Select ETF,P
 ADVE,Matthews Asia Dividend Active ETF,P
+AECO,Wedbush Analog Economy ETF,F
 AEHG,Leverage Shares 2X Long AEHR Daily ETF,Z
 AEMC,Harbor AlphaEdge Mid Cap Core ETF,P
 AEMG,Harbor AlphaEdge Mid Cap Growth ETF,P
@@ -99,9 +105,9 @@ AFIF,Anfield Universal Fixed Income ETF,Z
 AFIX,Allspring Broad Market Core Bond ETF,P
 AFK,VanEck Africa Index ETF,P
 AFLG,First Trust Active Factor Large Cap ETF,P
+AFLR,Aligned Pathway Flourishing ETF,P
 AFMC,First Trust Active Factor Mid Cap ETF,P
 AFOS,ARS Focused Opportunity Strategy ETF,Q
-AFRU,T-REX 2X Long AFRM Daily Target ETF,Z
 AFSC,abrdn Focused U.S. Small Cap Active ETF,Q
 AFSM,First Trust Active Factor Small Cap ETF,P
 AGEM,abrdn Emerging Markets Dividend Active ETF,Q
@@ -112,6 +118,7 @@ AGGH,Simplify Aggregate Bond ETF,P
 AGGM,iShares 1-10 Year U.S. Aggregate Bond ETF,P
 AGGS,Harbor Disciplined Bond ETF,P
 AGGY,WisdomTree Yield Enhanced U.S. Aggregate Bond Fund,P
+AGII,REX AI Growth & Income ETF,Q
 AGIQ,SoFi Agentic AI ETF,P
 AGIX,KraneShares Public-Private AI & Technology ETF,Q
 AGMI,Themes Silver Miners ETF,Q
@@ -130,15 +137,18 @@ AHYB,American Century Select High Yield ETF,P
 AHYM,Allspring High Yield Municipal Bond Fund ETF,Q
 AIA,iShares Asia 50 ETF,Q
 AIBD,Direxion Daily AI and Big Data Bear 2X ETF,P
+AIBE,FINQ CORE U.S. Large Cap AI-Managed Equity ETF,P
 AIBF,iShares Future AI Beneficiaries ETF,P
 AIBN,Defiance AI Infrastructure Bond ETF,P
 AIBU,Direxion Daily AI and Big Data Bull 2X ETF,P
 AICH,China AI ETF,Q
+AIDI,Vident International Equity Strategy ETF,P
 AIED,Defiance LLM Catalyst Momentum ETF,P
 AIEQ,Amplify AI Powered Equity ETF,P
 AIFD,TCW Artificial Intelligence ETF,Q
 AIFR,Defiance Global Foundries ETF,Q
 AIHY,Defiance AI Hyperscale Leaders ETF,P
+AIL,GraniteShares 2x Long Anthropic Daily ETF,Q
 AIMG,Defiance AI Magnificent 10 ETF,Q
 AIMS,Acuitas Small Cap Active ETF,Q
 AINF,Defiance Inference AI Chip ETF,Q
@@ -160,7 +170,6 @@ AIX,Defiance US 100 Tech AI Moat ETF,Q
 AIYY,YieldMax AI Option Income Strategy ETF,P
 AJAN,Innovator Equity Defined Protection ETF - 2 Yr to January 2028,Z
 AJUL,Innovator Equity Defined Protection ETF - 2 Yr to July 2026,Z
-AKAF,The Frontier Economic Fund,N
 AKAL,T-REX 2X Long AKAM Daily Target ETF,Z
 AKRE,Akre Focus ETF,P
 ALA,Corgi ALAB 2x Daily ETF,Z
@@ -168,6 +177,7 @@ ALAI,Alger AI Enablers & Adopters ETF,P
 ALDB,Aptus Laddered Deep Buffer ETF,Z
 ALIL,Argent Focused Small Cap ETF,Q
 ALLW,State Street Bridgewater All Weather ETF,Q
+ALLZ,Zacks All-Cap Core ETF,Z
 ALRG,Allspring LT Large Core ETF,P
 ALTL,Pacer Lunt Large Cap Alternator ETF,P
 ALTY,Global X Alternative Income ETF,Q
@@ -185,13 +195,12 @@ AMEI,Amana Equity Income ETF,Q
 AMEM,Amana Developing World ETF,Q
 AMGR,Amana Growth ETF,Q
 AMHI,American Beacon Aberdeen Municipal High Income ETF,P
+AMIB,Direxion AMZN Defined Income Boost ETF,Z
 AMID,Argent Mid Cap ETF,Q
 AMJB,Alerian MLP Index ETN,P
-AMKL,Defiance Daily Target 2X Long AMKR ETF,Z
 AMKX,Corgi AMKR 2x Daily ETF,Z
 AMLP,Alerian MLP ETF,P
 AMMO,VistaShares Defense Supercycle ETF,P
-AMPU,Defiance Daily Target 2X Long AMPX ETF,Z
 AMUN,abrdn Ultra Short Municipal Income Active ETF,Q
 AMUU,Direxion Daily AMD Bull 2X ETF,Q
 AMYY,GraniteShares YieldBOOST AMD ETF,Q
@@ -204,11 +213,25 @@ AMZU,Direxion Daily AMZN Bull 2X ETF,Q
 AMZW,Roundhill AMZN WeeklyPay ETF,Z
 AMZY,YieldMax AMZN Option Income Strategy ETF,P
 AMZZ,GraniteShares 2x Long AMZN Daily ETF,Q
+ANDD,Leverage Shares 2X Short Anthropic Daily ETF,Z
 ANEL,Defiance Daily Target 2x Long ANET ETF,Q
 ANG,Corgi FTSE Fallen Angels Bond ETF,Z
+ANGG,SEI Ang Research Enhanced U.S. Large Cap Growth ETF,Q
 ANGL,VanEck Fallen Angel High Yield Bond ETF,Q
 ANGU,SEI Ang Research Enhanced U.S. Large Cap ETF,Q
+ANGV,SEI Ang Research Enhanced U.S. Large Cap Value ETF,Q
+ANS,GraniteShares 2x Short Anthropic Daily ETF,Q
+ANSS,Leverage Shares 1X Short Anthropic Daily ETF,Z
+ANTC,Defiance 2X ANT Long Daily ETF,Q
+ANTD,Direxion Daily Anthropic Bear 2X ETF,Q
+ANTO,Direxion Daily Anthropic Bull 2X ETF,Q
+ANTQ,Defiance 2X ANT Short Daily ETF,Q
+ANTT,Tradr 2X Long Anthropic Daily ETF,Z
+ANTU,ProShares Ultra Anthropic,Q
 ANTW,Anthropic AI Lab Ecosystem ETF,P
+ANTY,ProShares UltraShort Anthropic,Q
+ANTZ,Tradr 2X Short Anthropic Daily ETF,Z
+ANUU,Leverage Shares 2X Long Anthropic Daily ETF,Z
 ANV,GraniteShares Autocallable NVDA ETF,Q
 AOA,iShares Core 80/20 Aggressive Allocation ETF,P
 AOCT,Innovator Equity Defined Protection ETF - 2 Yr to October 2028,Z
@@ -219,15 +242,18 @@ AOR,iShares Core 60/40 Balanced Allocation ETF,P
 AOTG,AOT Growth and Innovation ETF,Q
 APCB,ActivePassive Core Bond ETF,P
 APDB,Aptus April Deep Buffer ETF,Z
+APFS,Artisan Focus Fund: ETF Class Shares,P
 APHG,Leverage Shares 2X Long APH Daily ETF,Z
 APHU,T-REX 2X Long APH Daily Target ETF,Z
 APIE,ActivePassive International Equity ETF,P
+APLG,Allspring Premier Large Company Growth Fund,Q
 APLU,Allspring Core Plus ETF,P
 APLX,Tradr 2X Long APLD Daily ETF,Z
 APLY,YieldMax AAPL Option Income Strategy ETF,P
 APLZ,Tradr 2X Short APLD Daily ETF,Z
 APMI,Corgi AMAT 2x Daily ETF,Z
 APMU,ActivePassive Intermediate Municipal Bond ETF,P
+APNX,Artisan Select Equity Fund: ETF Class Shares,P
 APOC,Innovator Equity Defined Protection ETF - 6mo Apr/Oct,Z
 APPC,Corgi APP 2x Daily ETF,Z
 APPX,Tradr 2X Long APP Daily ETF,Q
@@ -245,16 +271,16 @@ AQLG,HCM Large Cap Growth ETF,Q
 AQLT,iShares MSCI Global Quality Factor ETF,Z
 AQWA,Global X Clean Water ETF,Q
 ARB,AltShares Merger Arbitrage ETF,P
-ARCM,Arrow Reserve Capital Management ETF,Z
+ARCM,Arrow Reserve Capital Management ETF,F
 ARCP,Aristotle Core Plus Income ETF,P
 ARCX,Tradr 2X Long ACHR Daily ETF,Z
 ARGT,Global X MSCI Argentina ETF,P
 ARIA,ARIA Opportunities ETF,P
-ARKB,ARK 21Shares Bitcoin ETF,Z
 ARKD,ARK DIET Q1 Buffer ETF,Z
 ARKE,ARK DIET Q3 Buffer ETF,Z
 ARKF,ARK Blockchain & Fintech Innovation ETF,Z
 ARKG,ARK Genomic Revolution ETF,Z
+ARKH,ARK Biotech Innovation ETF,Z
 ARKI,ARK DIET Q2 Buffer ETF,Z
 ARKK,ARK Innovation ETF,Z
 ARKQ,ARK Autonomous Technology & Robotics ETF,Z
@@ -292,15 +318,13 @@ ASMZ,Corgi ASML 2x Daily ETF,Z
 ASSX,T-REX 2X Long ASST Daily Target ETF,Z
 ASTG,Leverage Shares 2X Long ASTS Daily ETF,Z
 ASTM,Allspring Strategic Municipal Bond Fund ETF,Q
-ASTN,Defiance Daily Target 2X Short ASTS ETF,Z
 ASTT,Corgi ASTS 2x Daily ETF,Z
 ASTX,Tradr 2X Long ASTS Daily ETF,Z
-ASTY,Defiance Daily Target 2X Long ASTS ETF,Z
-ASUP,T-REX 2X Long ASTS Daily Target ETF,Z
 AT,Defiance Robotics Actuators ETF,Z
 ATC,GraniteShares Autocallable COIN ETF,Q
 ATCL,REX Autocallable Income ETF,P
 ATFV,Alger 35 ETF,P
+ATHX,2x Anthropic ETF,Z
 ATTR,Arin Tactical Tail Risk ETF,Z
 AUAU,Global X Gold Miners ETF,P
 AUGC,Corgi U.S. Equities 10% Structured Buffer ETF - August Series,Z
@@ -311,6 +335,8 @@ AUGU,AllianzIM U.S. Equity Buffer15 Uncapped Aug ETF,Z
 AUGW,AllianzIM U.S. Large Cap Buffer20 Aug ETF,Z
 AUGZ,TrueShares Structured Outcome (August) ETF,Z
 AUMI,Themes Gold Miners ETF,Q
+AUSB,Vident U.S. Bond Strategy ETF,P
+AUSE,Vident U.S. Equity Strategy ETF,P
 AUSF,Global X Adaptive U.S. Factor ETF,P
 AUSM,Allspring Ultra Short Municipal ETF,P
 AV,Corgi Aerospace & Commercial Aviation ETF,Z
@@ -370,7 +396,6 @@ BAB,Invesco Taxable Municipal Bond ETF,P
 BABC,Corgi BABA 2x Daily ETF,Z
 BABO,YieldMax BABA Option Income Strategy ETF,P
 BABU,Direxion Daily BABA Bull 2X ETF,Q
-BABW,Roundhill BABA WeeklyPay ETF,Z
 BABX,GraniteShares 2x Long BABA Daily ETF,Q
 BAFE,Brown Advisory Flexible Equity ETF,Q
 BAGX,EA Bridgeway Aggressive Investors ETF,Z
@@ -418,6 +443,7 @@ BBJP,JPMorgan BetaBuilders Japan ETF,Z
 BBLB,JPMorgan BetaBuilders U.S. Treasury Bond 20+ Year ETF,Z
 BBLS,Munificent Seven ETF,P
 BBLU,EA Bridgeway Blue Chip ETF,P
+BBLX,BondBloxx Core Plus ETF,P
 BBMC,JPMorgan BetaBuilders U.S. Mid Cap Equity ETF,Z
 BBP,Virtus Biotech ETF,P
 BBRE,JPMorgan BetaBuilders MSCI U.S. REIT ETF,Z
@@ -425,7 +451,6 @@ BBSB,JPMorgan BetaBuilders U.S. Treasury Bond 1-3 Year ETF,Z
 BBSC,JPMorgan BetaBuilders U.S. Small Cap Equity ETF,Z
 BBUL,GraniteShares 2x Long BB Daily ETF,Q
 BBUS,JPMorgan BetaBuilders U.S. Equity ETF,Z
-BBYY,GraniteShares YieldBOOST BABA ETF,Q
 BCCC,Global X Bitcoin Covered Call ETF,Z
 BCD,abrdn Bloomberg All Commodity Longer Dated Strategy K-1 Free ETF,P
 BCDF,Horizon Kinetics Blockchain Development ETF,P
@@ -446,7 +471,6 @@ BCTK,Baron Technology ETF,Q
 BCUS,Bancreek U.S. Large Cap ETF,P
 BD,Russell Investments Core Plus Bond ETF,P
 BDBT,Bluemonte Core Bond ETF,P
-BDCX,"ETRACS Quarterly Pay 1.5x Leveraged MarketVector BDC Liquid Index ETN due June 10, 2050",P
 BDEC,Innovator U.S. Equity Buffer ETF - December,Z
 BDGS,Bridges Capital Tactical ETF,Q
 BDIV,AAM Brentview Dividend Growth ETF,P
@@ -460,9 +484,11 @@ BEEX,The Beehive ETF,Q
 BEEZ,Honeytree U.S. Equity ETF,Q
 BEG,Leverage Shares 2x Long BE Daily ETF,Q
 BEGS,Rareview 2x Bull Cryptocurrency & Precious Metals ETF,Z
+BELW,Airo Bellwether ETF,Q
 BEMB,iShares J.P. Morgan Broad USD Emerging Markets Bond ETF,Z
 BEMD,BNY Mellon Emerging Markets Debt ETF,Z
 BENJ,Horizon Landmark ETF,P
+BERK,VistaShares Berkshire Select ETF,P
 BERZ,MicroSectors FANG & Innovation -3x Inverse Leveraged ETN,P
 BESF,Bastion Energy ETF,Z
 BESO,GSR Crypto Core3 ETF,Q
@@ -491,6 +517,7 @@ BGGG,Baillie Gifford Long Term Global Growth ETF,Q
 BGIA,Baillie Gifford International Alpha ETF,Q
 BGIG,Bahl & Gaynor Income Growth ETF,P
 BGLD,FT Vest Gold Strategy Quarterly Buffer ETF,Z
+BGRD,BNY Mellon Power Ecosystem ETF,Z
 BGRN,iShares USD Green Bond ETF,Q
 BGRO,iShares Large Cap Growth Active ETF,Q
 BGUS,Baillie Gifford U.S. Equity Growth ETF,Q
@@ -501,6 +528,7 @@ BIB,ProShares Ultra Nasdaq Biotechnology,Q
 BIBL,Inspire 100 ETF,P
 BIDD,iShares International Dividend Active ETF,P
 BIDG,Leverage Shares 2X Long BIDU Daily ETF,Q
+BIEQ,BNY Mellon Active International Equity ETF,Z
 BIGY,YieldMax Target 12 Big 50 Option Income ETF,P
 BIL,State Street SPDR Bloomberg 1-3 Month T-Bill ETF,P
 BILD,Nomura Global Listed Infrastructure ETF,P
@@ -515,6 +543,7 @@ BIS,ProShares UltraShort Nasdaq Biotechnology,Q
 BITA,iShares Bitcoin Premium Income ETF,Q
 BITB,Bitwise Bitcoin ETF,P
 BITC,Bitwise Trendwise Bitcoin and Treasuries Rotation Strategy ETF,P
+BITH,3x Bitcoin ETF,Z
 BITI,ProShares Short Bitcoin ETF,P
 BITO,ProShares Bitcoin ETF,P
 BITQ,Bitwise Crypto Industry Innovators ETF,P
@@ -617,7 +646,6 @@ BRIF,FIS Bright Portfolios Focused Equity ETF,P
 BRKC,YieldMax BRK.B Option Income Strategy ETF,P
 BRKL,Corgi BRKB 2x Daily ETF,Z
 BRKU,Direxion Daily BRKB Bull 2X ETF,Q
-BRKW,Roundhill BRKB WeeklyPay ETF,Z
 BRLN,iShares Floating Rate Loan Active ETF,Z
 BRNY,Burney U.S. Factor Rotation ETF,Q
 BROL,Baron Risk Optimized Large Cap ETF,N
@@ -630,7 +658,6 @@ BRZL,MicroSectors 3x Long Brazil ETNs,Z
 BRZU,Direxion Daily Brazil Bull 2X ETF,P
 BRZX,Corgi Brazil 2x Daily ETF,Z
 BSCA,Invesco BulletShares 2036 Corporate Bond ETF,Q
-BSCQ,Invesco BulletShares 2026 Corporate Bond ETF,Q
 BSCR,Invesco BulletShares 2027 Corporate Bond ETF,Q
 BSCS,Invesco BulletShares 2028 Corporate Bond ETF,Q
 BSCT,Invesco BulletShares 2029 Corporate Bond ETF,Q
@@ -643,7 +670,6 @@ BSCZ,Invesco BulletShares 2035 Corporate Bond ETF,Q
 BSEP,Innovator U.S. Equity Buffer ETF - September,Z
 BSGR,Invesco BulletShares 2027 Treasury Bond ETF,Q
 BSGT,Invesco BulletShares 2029 Treasury Bond ETF,Q
-BSJQ,Invesco BulletShares 2026 High Yield Corporate Bond ETF,Q
 BSJR,Invesco BulletShares 2027 High Yield Corporate Bond ETF,Q
 BSJS,Invesco BulletShares 2028 High Yield Corporate Bond ETF,Q
 BSJT,Invesco BulletShares 2029 High Yield Corporate Bond ETF,Q
@@ -654,7 +680,7 @@ BSJX,Invesco BulletShares 2033 High Yield Corporate Bond ETF,Q
 BSJY,Invesco BulletShares 2034 High Yield Corporate Bond ETF,Q
 BSMA,Invesco BulletShares 2036 Municipal Bond ETF,Q
 BSMC,Brandes U.S. Small-Mid Cap Value ETF,Z
-BSMQ,Invesco BulletShares 2026 Municipal Bond ETF,Q
+BSML,BNY Mellon Small Cap ETF,Q
 BSMR,Invesco BulletShares 2027 Municipal Bond ETF,Q
 BSMS,Invesco BulletShares 2028 Municipal Bond ETF,Q
 BSMT,Invesco BulletShares 2029 Municipal Bond ETF,Q
@@ -712,14 +738,16 @@ BULG,Leverage Shares 2X Long BULL Daily ETF,Q
 BULZ,MicroSectors FANG & Innovation 3x Leveraged ETN,P
 BUSA,Brandes U.S. Value ETF,Z
 BUSM,EA Bridgeway Ultra-Small Company Market ETF,Z
-BUXX,Strive Enhanced Income Short Maturity ETF,N
+BUXX,Strive Enhanced Income Short Maturity ETF,P
 BUYB,ProShares S&P 500 Buyback Aristocrats ETF,P
 BUYO,KraneShares Man Buyout Beta Index ETF,P
 BUYW,Main BuyWrite ETF,Z
 BUYZ,Franklin Disruptive Commerce ETF,Z
 BUZZ,VanEck Social Sentiment ETF,P
 BVAL,Bluemonte Large Cap Value ETF,P
+BWEM,Brickworks Extended Market ETF,Q
 BWET,Breakwave Tanker Shipping ETF,P
+BWLB,Brandywine Large Cap ETF,P
 BWQG,BWM Quality Growth ETF,Z
 BWTG,Brendan Wood TopGun Index ETF,Z
 BWX,State Street SPDR Bloomberg International Treasury Bond ETF,P
@@ -729,10 +757,10 @@ BYRE,Principal Real Estate Active Opportunities ETF,P
 BZQ,ProShares UltraShort MSCI Brazil Capped,P
 BZZ,Corgi Drones & Urban Air Mobility ETF,Z
 CAAA,First Trust AAA CMBS ETF,P
-CABZ,"Roundhill Robotaxi, Autonomous Vehicles & Technology ETF",Z
 CAFG,Pacer US Small Cap Cash Cows Growth Leaders ETF,Q
 CAFX,Congress Intermediate Bond ETF,P
 CAGE,Calamos Autocallable Growth ETF,P
+CAGQ,Calamos Nasdaq Autocallable Growth ETF,Q
 CAIE,Calamos Autocallable Income ETF,P
 CAIQ,Calamos Nasdaq Autocallable Income ETF,Q
 CALF,Pacer US Small Cap Cash Cows ETF,Z
@@ -758,7 +786,9 @@ CATF,American Century California Municipal Bond ETF,P
 CATG,Leverage Shares 2X Long CAT Daily ETF,Z
 CATH,Global X S&P 500 Catholic Values ETF,Q
 CAUG,Corgi U.S. Equities 15% Structured Buffer ETF - August Series,Z
+CAV,VanEck California 0-5 Year Muni Ladder ETF,Z
 CAYN,Calamos Least-Of Autocallable Income ETF,P
+CBIF,Manning & Napier Callodine BDC Income ETF,P
 CBIL,Corgi 3-12 Month T-Bill ETF,Z
 CBLS,Clough Hedged Equity ETF,P
 CBOA,Calamos Bitcoin Structured Alt Protection ETF - April,Z
@@ -785,6 +815,8 @@ CBXO,Calamos Bitcoin 90 Series Structured Alt Protection ETF - October,Z
 CBXY,Calamos Bitcoin 90 Series Structured Alt Protection ETF - July,Z
 CCEF,Calamos CEF Income & Arbitrage ETF,P
 CCFE,Concourse Capital Focused Equity ETF,Q
+CCHP,Global X China Semiconductor ETF,Q
+CCLO,Carbon Collective Long Horizon Core Equity ETF,Q
 CCML,Roundhill MLCC & Electronic Components ETF,Q
 CCNR,ALPS/CoreCommodity Natural Resources ETF,Q
 CCOM,Simplify Chinese Commodities Strategy No K-1 ETF,P
@@ -802,7 +834,6 @@ CDPI,Columbia High Dividend Premium Income ETF,P
 CDX,Simplify High Yield ETF,P
 CEF,Sprott Physical Gold and Silver Trust Units,P
 CEFA,Global X S&P Catholic Values Developed ex-U.S. ETF,Q
-CEFD,ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN,P
 CEFS,Saba Opportunistically Hedged Closed-End Funds ETF,Z
 CEFZ,RiverNorth Active Income ETF,Z
 CEGX,Tradr 2X Long CEG Daily ETF,Z
@@ -813,6 +844,7 @@ CEW,WisdomTree Emerging Currency Strategy Fund,P
 CFA,VictoryShares US 500 Volatility Wtd ETF,Q
 CFIT,Cambria Fixed Income Trend ETF,Z
 CFO,VictoryShares US 500 Enhanced Volatility Wtd ETF,Q
+CGBI,Capital Group Multi-Asset Income Builder ETF,P
 CGBL,Capital Group Core Balanced ETF,P
 CGCB,Capital Group Core Bond ETF,P
 CGCP,Capital Group Core Plus Income ETF,P
@@ -829,6 +861,8 @@ CGHY,Capital Group High Yield Bond ETF,P
 CGIB,Capital Group International Bond ETF (USD-Hedged),P
 CGIC,Capital Group International Core Equity ETF,P
 CGIE,Capital Group International Equity ETF,P
+CGII,REX Crypto Growth & Income ETF,Q
+CGMI,Capital Group Multi-Asset Income ETF,P
 CGMM,Capital Group U.S. Small and Mid Cap ETF,P
 CGMS,Capital Group U.S. Multi-Sector Income ETF,P
 CGMU,Capital Group Municipal Income ETF,P
@@ -868,9 +902,9 @@ CIR,Corgi CRCL 2x Daily ETF,Z
 CIVG,Corgi 1-5 Year Investment Grade Corporate Bond ETF,Z
 CJUL,Corgi U.S. Equities 15% Structured Buffer ETF - July Series,Z
 CJUN,Corgi U.S. Equities 15% Structured Buffer ETF - June Series,Z
+CLAU,T-REX 2X Long Anthropic Daily Target ETF,Z
 CLCG,Crossmark Large Cap Growth ETF,P
 CLCV,Crossmark Large Cap Value ETF,P
-CLIM,Climate Global - Climate Resilient REIT Index ETF,P
 CLIP,Global X 1-3 Month T-Bill ETF,P
 CLNK,Common Shares of Beneficial Interest of Bitwise Chainlink ETF,P
 CLOA,iShares AAA CLO Active ETF,Q
@@ -892,13 +926,13 @@ CMBO,Wayfinder Dynamic U.S. Interest Rate ETF,Q
 CMBS,iShares CMBS Bond ETF,P
 CMCI,VanEck CMCI Commodity Strategy ETF,Z
 CMDT,PIMCO Commodity and Bond Strategy Active Exchange-Traded Fund,P
-CMDY,iShares Bloomberg Roll Select Commodity Strategy ETF,P
+CMDY,iShares Bloomberg Enhanced Roll Yield Commodity Strategy ETF,P
 CMF,iShares California Muni Bond ETF,P
 CNAV,Mohr Company Nav ETF,Z
 CNBS,Amplify Seymour Cannabis ETF,P
 CNEQ,Alger Concentrated Equity ETF,P
 CNQQ,Rayliant-ChinaAMC Transformative China Tech ETF,Q
-CNRG,State Street SPDR S&P Kensho Clean Power ETF,P
+CNRG,State Street SPDR S&P Kensho Grid Innovation ETF,P
 CNXT,VanEck ChiNext Innovators ETF,P
 CNYA,iShares MSCI China A ETF,Z
 COAL,Range Global Coal Index ETF,P
@@ -925,13 +959,11 @@ COPJ,Sprott Junior Copper Miners ETF,Q
 COPP,Sprott Copper Miners ETF,Q
 COPX,Global X Copper Miners ETF,P
 COPY,"Tweedy, Browne Insider + Value ETF",P
-COPZ,Defiance Daily Target 2X Long Copper Miners ETF,P
 CORB,AB Core Bond ETF,P
 CORD,T-REX 2X Inverse CRWV Daily Target ETF,Z
 CORN,Teucrium Corn Fund ETV,P
 CORO,iShares International Country Rotation Active ETF,Q
 CORP,PIMCO Investment Grade Corporate Bond Exchange-Traded Fund,P
-COSW,Roundhill COST WeeklyPay ETF,Z
 COTG,Leverage Shares 2X Long COST Daily ETF,Q
 COWG,Pacer US Large Cap Cash Cows Growth Leaders ETF,Q
 COWS,Amplify Cash Flow Dividend Leaders ETF,Q
@@ -941,14 +973,16 @@ COZX,Tradr 2X Long CORZ Daily ETF,Z
 CPAG,F/m Compoundr U.S. Aggregate Bond ETF,Q
 CPAI,Counterpoint Quantitative Equity ETF,N
 CPER,United States Copper Index Fund ETV,P
-CPHY,F/m Compoundr High Yield Bond ETF,Q
 CPII,American Beacon Ionic Inflation Protection ETF,P
 CPLB,NYLIM MacKay Core Plus Bond ETF,P
 CPLS,AB Core Plus Bond ETF,Q
+CPMN,WisdomTree Efficient Copper Plus Copper Miners Fund,Z
 CPNJ,Calamos Nasdaq - 100 Structured Alt Protection ETF -June,P
 CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF - March,P
 CPNQ,Calamos Nasdaq-100 Structured Alt Protection ETF December,P
 CPNS,Calamos Nasdaq-100 Structured Alt Protection ETF  September,P
+CPQI,Counterpoint Quantitative International Equity ETF,P
+CPQL,Counterpoint Quantitative Large Equity ETF,P
 CPRA,Calamos Russell 2000 Structured Alt Protection ETF - April,P
 CPRJ,Calamos Russell 2000 Structured Alt Protection ETF  July,P
 CPRO,Calamos Russell 2000 Structured Alt Protection ETF - October,P
@@ -1045,10 +1079,13 @@ CVSM,CresAlta Small and Mid-Cap ETF,P
 CVY,Invesco Zacks Multi-Asset Income ETF,P
 CWB,State Street SPDR Bloomberg Convertible Securities ETF,P
 CWEB,Direxion Daily CSI China Internet Index Bull 2X ETF,P
+CWEM,Causeway Emerging Markets Equity ETF,P
 CWI,State Street SPDR MSCI ACWI ex-US ETF,P
+CWIE,Causeway International Equity ETF,P
+CWPD,CWP Premium Dividend ETF,Q
+CWPG,CWP Premium Growth ETF,Q
 CWS,AdvisorShares Focused Equity ETF,P
 CWVX,Tradr 2X Long CRWV Daily ETF,Z
-CWY,GraniteShares YieldBOOST CRWV ETF,Q
 CXRN,Teucrium 2x Daily Corn ETF,P
 CXSE,WisdomTree China ex-State-Owned Enterprises Fund,Q
 CZA,Invesco Zacks Mid-Cap ETF,P
@@ -1062,6 +1099,7 @@ DANA,Dana Limited Volatility ETF,P
 DAPP,VanEck Digital Transformation ETF,Q
 DAPR,FT Vest U.S. Equity Deep Buffer ETF - April,Z
 DARP,Grizzle Growth ETF,P
+DAU,GraniteShares Autocallable AMD ETF,Q
 DAUG,FT Vest U.S. Equity Deep Buffer ETF - August,Z
 DAX,Global X DAX Germany ETF,Q
 DBA,Invesco DB Agriculture Fund,P
@@ -1101,6 +1139,7 @@ DDIV,First Trust Dorsey Wright Momentum & Dividend ETF,Q
 DDLS,WisdomTree Dynamic International SmallCap Equity Fund,Z
 DDM,ProShares Ultra Dow30,P
 DDNQ,Innovator Growth-100 Dual Directional 5 Buffer ETF - Quarterly,Z
+DDRX,Themes Memory ETF,Z
 DDSQ,Innovator Equity Dual Directional 5 Buffer ETF - Quarterly,Z
 DDTA,Innovator Equity Dual Directional 10 Buffer ETF - April,Z
 DDTD,Innovator Equity Dual Directional 10 Buffer ETF - December,Z
@@ -1127,7 +1166,6 @@ DECW,AllianzIM U.S. Large Cap Buffer20 Dec ETF,Z
 DECZ,TrueShares Structured Outcome (December) ETF,Z
 DEED,First Trust Securitized Plus ETF,P
 DEEF,Xtrackers FTSE Developed ex US Multifactor ETF,P
-DEEP,Acquirers Small and Micro Deep Value ETF,P
 DEFR,Aptus Deferred Income ETF,Z
 DEHP,Dimensional Emerging Markets High Profitability ETF,P
 DEM,WisdomTree Emerging Markets High Dividend Fund,P
@@ -1163,6 +1201,7 @@ DFIC,Dimensional International Core Equity 2 ETF,Z
 DFII,FT Vest Bitcoin Strategy & Target Income ETF,P
 DFIP,Dimensional Inflation-Protected Securities ETF,P
 DFIS,Dimensional International Small Cap ETF,Z
+DFIT,Davidson Intermediate Taxable ETF,Z
 DFIV,Dimensional International Value ETF,P
 DFJ,WisdomTree Japan SmallCap Fund,P
 DFLV,Dimensional US Large Cap Value ETF,P
@@ -1197,6 +1236,7 @@ DHDG,FT Vest U.S. Equity Quarterly 2.5 to 15 Buffer ETF,Z
 DHLX,Diamond Hill Large Cap Concentrated ETF,P
 DHS,WisdomTree U.S. High Dividend Fund,P
 DHSB,Day Hagan Smart Buffer ETF,P
+DI,Corgi Bloomberg 500 Dividend ETF,Z
 DIA,State Street SPDR Dow Jones Industrial Average ETF Trust,P
 DIAL,Columbia Diversified Fixed Income Allocation ETF,P
 DICE,Tema Trading & Prediction Markets ETF,Z
@@ -1204,13 +1244,15 @@ DIEM,Franklin Emerging Market Core Dividend Tilt Index ETF,P
 DIG,ProShares Ultra Energy,P
 DIHP,Dimensional International High Profitability ETF,Z
 DIM,WisdomTree International MidCap Dividend Fund,P
-DINE,Simplify Tax Aware Diversified Income Strategy ETF,Q
+DINK,Roundhill S&P 500 Defensive Income ETF,Z
 DINT,Davis Select International ETF,Z
 DIPR,Corgi Space & Satellite Communications ETF,Z
 DIPS,YieldMax Short NVDA Option Income Strategy ETF,P
+DIRT,Northern Trust Rare Earth & Critical Metals ETF,Q
 DISK,Tema Memory ETF,P
 DISV,Dimensional International Small Cap Value ETF,Z
 DIV,Global X Super Dividend ETF,P
+DIVA,AB Equity Income ETF,P
 DIVB,iShares Core Dividend ETF,Z
 DIVD,Altrius Global Dividend ETF,Q
 DIVE,Dana Concentrated Dividend ETF,P
@@ -1223,7 +1265,7 @@ DIVO,Amplify CWP Enhanced Dividend Income ETF,P
 DIVP,Cullen Enhanced Equity Income ETF,P
 DIVS,Guinness Atkinson Dividend Builder ETF,P
 DIVY,Sound Equity Dividend Income ETF,N
-DIVZ,Polen Dividend Income ETF,P
+DIVZ,Pathfinder Quality Dividend ETF,P
 DJAN,FT Vest U.S. Equity Deep Buffer ETF - January,Z
 DJD,Invesco Dow Jones Industrial Average Dividend ETF,P
 DJIA,Global X Dow 30 Covered Call ETF,P
@@ -1231,6 +1273,7 @@ DJTU,T-REX 2X Long DJT Daily Target ETF,Z
 DJUL,FT Vest U.S. Equity Deep Buffer ETF - July,Z
 DJUN,FT Vest U.S. Equity Deep Buffer ETF - June,Z
 DLAG,FT Vest U.S. Equity Dual Directional Buffer ETF - August,Z
+DLAY,Tuttle Capital AI Bottleneck ETF,Z
 DLCU,U.S. Large Company Portfolio: ETF Class Shares,Q
 DLFE,FT Vest U.S. Equity Dual Directional Buffer ETF - February,Z
 DLLL,GraniteShares 2x Long DELL Daily ETF,Q
@@ -1257,23 +1300,29 @@ DOL,WisdomTree True Developed International Fund,P
 DON,WisdomTree U.S. MidCap Dividend Fund,P
 DPRE,Virtus Duff & Phelps Real Estate Income ETF,P
 DPST,Direxion Daily Regional Banks Bull 3X ETF,P
+DQDE,FT Vest Nasdaq-100 Dual Directional Buffer ETF - December,Z
 DQJN,FT Vest Nasdaq-100 Dual Directional Buffer ETF - June,Z
 DQSE,FT Vest Nasdaq-100 Dual Directional Buffer ETF - September,Z
+DRAC,GraniteShares Autocallable DRAM ETF,Q
 DRAI,Draco Evolution AI ETF,P
 DRAL,Defiance Daily Target 2X Long DRAM ETF,Z
 DRAM,Roundhill Memory ETF,Z
 DRAY,YieldMax DKNG Option Income Strategy ETF,P
 DRES,GMO Domestic Resilience ETF,P
+DRFT,The Sector Rotation Long/Short ETF,P
 DRGN,Themes China Generative Artificial Intelligence ETF,Z
 DRIP,Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF,P
 DRIV,Global X Autonomous & Electric Vehicles ETF,Q
 DRKY,VistaShares Target 15 DRUKMacro Distribution ETF,P
-DRLL,Strive U.S. Energy ETF,N
+DRLL,Strive U.S. Energy ETF,P
 DRMP,Tuttle Capital Memory Stack Income Blast ETF,Z
 DRMY,XFUNDS Memory Income ETF,P
 DRN,Direxion Daily Real Estate Bull 3X ETF,P
 DRNZ,REX Drone ETF,Q
 DRSK,Aptus Defined Risk ETF,Z
+DRTG,WisdomTree Structured Gold Fund,Q
+DRTU,WisdomTree Unconstrained Defined Outcome Fund,Q
+DRTW,WisdomTree U.S. Core Defined Outcome Fund,Q
 DRUP,GraniteShares Nasdaq Select Disruptors ETF,P
 DRV,Direxion Daily Real Estate Bear 3X ETF,P
 DRVR,Amplify S&P 500 Dividend Drivers ETF,P
@@ -1325,6 +1374,7 @@ DWLD,Davis Select Worldwide ETF,Z
 DWM,WisdomTree International Equity Fund,P
 DWMF,WisdomTree International Multifactor Fund,P
 DWSH,AdvisorShares Dorsey Wright Short ETF,Q
+DWTS,"Medium-Term Senior Notes, Series N, REX 3x Inverse Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046",P
 DWUS,AdvisorShares Dorsey Wright FSM US Core ETF,Q
 DWWN,Principal Long Duration ETF,Z
 DWX,State Street SPDR S&P International Dividend ETF,P
@@ -1392,7 +1442,7 @@ EFAX,State Street SPDR MSCI EAFE Fossil Fuel Reserves Free ETF,P
 EFFE,Harbor Osmosis Emerging Markets Resource Efficient ETF,P
 EFFI,Harbor Osmosis International Resource Efficient ETF,P
 EFG,iShares MSCI EAFE Growth ETF,Z
-EFIV,State Street SPDR S&P 500 ESG ETF,P
+EFIV,State Street SPDR S&P 500 Scored and Screened ETF,P
 EFNL,iShares MSCI Finland ETF,Z
 EFO,ProShares Ultra MSCI EAFE,P
 EFRA,iShares Environmental Infrastructure and Industrials ETF,Q
@@ -1402,6 +1452,7 @@ EFZ,ProShares Short MSCI EAFE,P
 EGGQ,NestYield Visionary ETF,Q
 EGGS,NestYield Total Return Guard ETF,P
 EGGY,NestYield Dynamic Income ETF,P
+EGGZ,NestYield Active Treasury Income ETF,Q
 EGLE,Global X S&P 500 U.S. Revenue Leaders ETF,P
 EGUS,iShares ESG Aware MSCI USA Growth ETF,Z
 EHCC,Global X Ethereum Covered Call ETF,Z
@@ -1432,6 +1483,7 @@ EMC,Global X Emerging Markets Great Consumer ETF,P
 EMCB,WisdomTree Emerging Markets Corporate Bond Fund,Q
 EMCR,Xtrackers Emerging Markets Carbon Reduction and Climate Improvers ETF,P
 EMCS,Xtrackers MSCI Emerging Markets Select ETF,P
+EMDI,Principal Finisterre Emerging Markets Diversified Income ETF,P
 EMDM,First Trust Bloomberg Emerging Market Democracies ETF,P
 EMDV,ProShares MSCI Emerging Markets Dividend Growers ETF,Z
 EMEQ,Nomura Focused Emerging Markets Equity ETF,Q
@@ -1442,6 +1494,7 @@ EMGF,iShares Emerging Markets Equity Factor ETF,Z
 EMHC,State Street SPDR Bloomberg Emerging Markets USD Bond ETF,P
 EMHY,iShares J.P. Morgan EM High Yield Bond ETF,Z
 EMIF,iShares Emerging Markets Infrastructure ETF,Q
+EMIL,VanEck EM Focus Inflation Bond ETF,P
 EMJL,Corgi Emerging Markets Equities 15% Structured Buffer ETF - July Series,Z
 EMJN,Corgi Emerging Markets Equities 15% Structured Buffer ETF - June Series,Z
 EMKT,Lazard Emerging Markets Opportunities ETF,P
@@ -1466,6 +1519,7 @@ ENFR,Alerian Energy Infrastructure ETF,P
 ENHE,iShares Enhanced Emerging Markets Active ETF,Q
 ENHI,iShares Enhanced International Active ETF,Q
 ENHU,iShares Enhanced Large Cap Core Active ETF,Q
+ENHV,iShares Enhanced Large Cap Value Active ETF,Q
 ENOR,iShares MSCI Norway ETF,Z
 ENRG,Ninepoint North American Energy Independence ETF,P
 ENTL,Leverage Shares 2X Long ENTG Daily ETF,Z
@@ -1495,6 +1549,7 @@ EQLT,iShares MSCI Emerging Markets Quality Factor ETF,Z
 EQQQ,ProShares Ultra QQQ Equal Weight,Q
 EQRR,ProShares Equities for Rising Rates ETF,Q
 EQTY,Kovitz Core Equity ETF,P
+EQW,Corgi Bloomberg 500 Equal Weight ETF,Z
 EQWL,Invesco S&P 100 Equal Weight ETF,P
 ERET,iShares Environmentally Aware Real Estate ETF,Q
 ERTH,Invesco MSCI Sustainable Future ETF,P
@@ -1525,6 +1580,7 @@ ETHA,iShares Ethereum Trust ETF,Q
 ETHB,iShares Staked Ethereum Trust ETF,Q
 ETHD,ProShares UltraShort Ether ETF,P
 ETHE,Grayscale Ethereum Staking ETF Shares,P
+ETHK,3x Ether ETF,Z
 ETHO,Amplify Etho Climate Leadership U.S. ETF,P
 ETHT,ProShares Ultra Ether ETF,P
 ETHU,2x Ether ETF,Z
@@ -1595,6 +1651,7 @@ EYEG,AB Corporate Bond ETF,Q
 EYES,Corgi Data & Surveillance ETF,Z
 EYLD,Cambria Emerging Shareholder Yield ETF,Z
 EZA,iShares MSCI South Africa Index Fund,P
+EZAI,AlphaDroid NextGen Defensive Momentum ETF,Q
 EZBC,Franklin Templeton Digital Holdings Trust Shares of Franklin Bitcoin ETF,Z
 EZET,Franklin Ethereum ETF,Z
 EZJ,ProShares Ultra MSCI Japan,P
@@ -1602,6 +1659,7 @@ EZM,WisdomTree U.S. MidCap Fund,P
 EZMO,AlphaDroid Broad Markets Momentum ETF,Q
 EZPZ,Franklin Crypto Index ETF,Z
 EZRO,AlphaDroid Defensive Sector Rotation ETF,Q
+EZSX,AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF,Q
 EZU,iShares MSCI Eurozone ETF,Z
 FAAA,Fidelity AAA CLO ETF,Q
 FAAR,First Trust Alternative Absolute Return Strategy ETF,Q
@@ -1628,11 +1686,11 @@ FBTC,Fidelity Wise Origin Bitcoin Fund,Z
 FBUF,Fidelity Dynamic Buffered Equity ETF,Z
 FBX,Corgi META 2x Daily ETF,Z
 FBY,YieldMax META Option Income Strategy ETF,P
-FBYY,GraniteShares YieldBOOST META ETF,Q
 FCA,First Trust China AlphaDEX Fund,Q
 FCAL,First Trust California Municipal High income ETF,Q
 FCBD,Frontier Asset Core Bond ETF,P
 FCEF,First Trust Income Opportunities ETF,Q
+FCEX,Tradr 2X Long FCEL Daily ETF,Z
 FCFY,First Trust S&P 500 Diversified Free Cash Flow ETF,P
 FCG,First Trust Natural Gas ETF,P
 FCLD,Fidelity Cloud Computing ETF,Z
@@ -1651,10 +1709,8 @@ FDD,First Trust STOXX European Select Dividend Index Fund,P
 FDEC,FT Vest U.S. Equity Buffer ETF - December,Z
 FDEM,Fidelity Emerging Markets Multifactor ETF,Z
 FDEV,Fidelity International Multifactor ETF,Z
-FDFF,Fidelity Disruptive Finance ETF,Q
 FDG,American Century Focused Dynamic Growth ETF,P
 FDHY,Fidelity Enhanced High Yield ETF,P
-FDIF,Fidelity Disruptors ETF,Q
 FDIG,Fidelity Crypto Industry and Digital Payments ETF,Q
 FDIQ,Invesco Bloomberg Financial Data Providers ETF,Q
 FDIS,Fidelity MSCI Consumer Discretionary Index ETF,P
@@ -1747,22 +1803,24 @@ FIDU,Fidelity MSCI Industrials Index ETF,P
 FIFT,HCM Select 50 ETF,F
 FIGB,Fidelity Investment Grade Bond ETF,P
 FIGG,Leverage Shares 2x Long FIG Daily ETF,Q
+FII,REX FANG & Innovation Growth & Income ETF,Q
 FIIG,First Trust Intermediate Duration Investment Grade Corporate ETF,P
 FIMU,Fidelity Intermediate Municipal Income ETF,Q
 FINA,Fidelity MSCI North American Subset Index ETF,P
 FINT,Frontier Asset Total International Equity ETF,P
 FINX,Global X FinTech ETF,Q
-FINY,GraniteShares YieldBOOST Financials ETF,Q
 FISR,State Street Fixed Income Sector Rotation ETF,P
 FITE,State Street SPDR S&P Kensho Future Security ETF,P
 FITZ,Fitz-Gerald Must Have Portfolio ETF,P
+FIV,Corgi Bloomberg 500 ETF,Z
 FIVA,Fidelity International Value Factor ETF,P
+FIVG,Corgi Bloomberg 500 Growth ETF,Z
+FIVV,Corgi Bloomberg 500 Value ETF,Z
 FIW,First Trust Water ETF,P
 FIXD,First Trust Smith Opportunistic Fixed Income ETF,Q
 FIXP,FolioBeyond Enhanced Fixed Income Premium ETF,P
 FIXT,TCW Core Plus Bond ETF,N
 FIXX,Leverage Shares 2X Long FIX Daily ETF,Z
-FIYY,GraniteShares YieldBOOST 20Y Treasuries ETF,Q
 FIZY,Fitz-Gerald Must Have Portfolio and Options Overlay ETF,P
 FJAN,FT Vest U.S. Equity Buffer ETF - January,Z
 FJP,First Trust Japan AlphaDEX Fund,Q
@@ -1806,7 +1864,7 @@ FLMX,Franklin FTSE Mexico ETF,P
 FLN,First Trust Latin America AlphaDEX Fund,Q
 FLOT,iShares Floating Rate Bond ETF,Z
 FLOW,Global X U.S. Cash Flow Kings 100 ETF,P
-FLQL,Franklin U.S. Large Cap Multifactor Index ETF,Z
+FLQL,Franklin Core U.S. Enhanced Equity ETF,Z
 FLQM,Franklin U.S. Mid Cap Multifactor Index ETF,Z
 FLQS,Franklin U.S. Small Cap Multifactor Index ETF,Z
 FLRG,Fidelity U.S. Multifactor ETF,P
@@ -1834,10 +1892,9 @@ FMB,First Trust Managed Municipal ETF,Q
 FMCE,FM Compounders Equity ETF,P
 FMCX,FM Focus Equity ETF,P
 FMDE,Fidelity Enhanced Mid Cap Core ETF,P
-FMED,Fidelity Disruptive Medicine ETF,Q
-FMET,Fidelity Metaverse ETF,Q
 FMF,First Trust Managed Futures Strategy Fund,P
 FMHI,First Trust Municipal High Income ETF,Q
+FMIG,FMI Global Equity ETF,P
 FMKT,The Free Markets ETF,P
 FMNY,First Trust New York Municipal High Income ETF,P
 FMQQ,FMQQ The Next Frontier Internet ETF,P
@@ -1874,7 +1931,6 @@ FPAS,FPA Short Duration Government ETF,Z
 FPE,First Trust Preferred Securities and Income ETF ETF,P
 FPEI,First Trust Institutional Preferred Securities and Income ETF,P
 FPFD,Fidelity Preferred Securities & Income ETF,Z
-FPRO,Fidelity Real Estate Investment ETF,Z
 FPSX,Leverage Shares 2X Long FPS Daily ETF,Z
 FPWR,First Trust EIP Power Solutions ETF,P
 FPX,First Trust US Equity Opportunities ETF,P
@@ -1918,7 +1974,7 @@ FTCB,First Trust Core Investment Grade ETF,P
 FTCE,First Trust New Constructs Core Earnings Leaders ETF,P
 FTCS,First Trust Capital Strength ETF,Q
 FTDS,First Trust Dividend Strength ETF,Q
-FTEC,Fidelity MSCI Information Technology Index ETF,P
+FTEC,ETF,P
 FTG,FullerThaler Behavioral Growth ETF,Q
 FTGC,First Trust Global Tactical Commodity Strategy Fund,Q
 FTGS,First Trust Growth Strength ETF,Q
@@ -1944,7 +2000,7 @@ FTRI,First Trust Indxx Global Natural Resources Income ETF,Q
 FTSD,Franklin Short Duration U.S. Government ETF,P
 FTSL,First Trust Senior Loan Fund,Q
 FTSM,First Trust Enhanced Short Maturity ETF,Q
-FTWO,Strive Natural Resources and Security ETF,N
+FTWO,Strive Natural Resources and Security ETF,P
 FTXG,First Trust Nasdaq Food & Beverage ETF,Q
 FTXH,First Trust Nasdaq Pharmaceuticals ETF,Q
 FTXL,First Trust Nasdaq Semiconductor ETF,Q
@@ -1981,6 +2037,7 @@ FXY,Invesco CurrencyShares Japanese Yen Trust,P
 FXZ,First Trust Materials AlphaDEX Fund,P
 FYC,First Trust Small Cap Growth AlphaDEX Fund,Q
 FYEE,Fidelity Yield Enhanced Equity ETF,Z
+FYEG,Fidelity Yield Enhanced Gold ETF,Z
 FYLD,Cambria Foreign Shareholder Yield ETF,Z
 FYT,First Trust Small Cap Value AlphaDEX Fund,Q
 FYX,First Trust Small Cap Core AlphaDEX Fund,Q
@@ -1997,9 +2054,9 @@ GARA,Guinness Atkinson Real Assets Income ETF,P
 GARP,iShares MSCI USA Quality GARP ETF,Z
 GARY,Mango Growth ETF,Q
 GASZ,Corgi Natural Gas Power & Turbines ETF,Z
+GATR,Gator Capital Long/Short ETF,P
 GAUG,FT Vest U.S. Equity Moderate Buffer ETF - August,Z
 GAVA,Grayscale Avalanche Staking ETF,Q
-GBHI,Gabelli High Income ETF,P
 GBIL,Goldman Sachs Access Treasury 0-1 Year ETF,P
 GBND,Goldman Sachs Core Bond ETF,P
 GBTC,Grayscale Bitcoin Trust (BTC),P
@@ -2054,11 +2111,12 @@ GGME,Invesco Next Gen Media and Gaming ETF,P
 GGOV,iShares Global Government Bond USD Hedged Active ETF,P
 GGRW,Gabelli Growth Innovators ETF,P
 GGTL,Gabelli Global Technology Leaders ETF,P
-GGUS,Goldman Sachs MarketBeta Russell 1000 Growth Equity ETF,P
+GGUS,Goldman Sachs MarketBeta Russell 1000 Growth Equity ETF,F
 GHTA,Goose Hollow Tactical Allocation ETF,Z
 GHYB,Goldman Sachs Access High Yield Corporate Bond ETF,P
 GHYG,iShares US & Intl High Yield Corp Bond ETF,Z
 GIAX,Nicholas Global Equity and Income ETF,P
+GICP,Guggenheim Core Plus Bond ETF,P
 GIEQ,Goldman Sachs Data Enhanced International Equity ETF,Q
 GIGB,Goldman Sachs Access Investment Grade Corporate Bond ETF,P
 GIGL,Goldman Sachs Corporate Bond ETF,P
@@ -2075,16 +2133,16 @@ GK,AdvisorShares Gerber Kawasaki ETF,P
 GKAT,Scharf Global Opportunity ETF,Q
 GLAM,"Corgi Beauty, Skincare & Aesthetics ETF",Z
 GLBL,Pacer MSCI World Industry Advantage ETF,Z
-GLCR,GlacierShares Nasdaq Iceland ETF,Q
 GLD,SPDR Gold Shares,P
 GLDB,IDX Alternative FIAT ETF,Q
 GLDI,"ETRACS Gold Shares Covered Call ETNs due February 2, 2033",Q
 GLDM,SPDR Gold MiniShares Trust,P
 GLDN,Nicholas Gold Income ETF,P
-GLDW,Roundhill Gold WeeklyPay ETF,Z
+GLDU,3x Gold ETF,Z
 GLIN,VanEck India Growth Leaders ETF,P
 GLIX,Lazard Listed Infrastructure ETF,P
 GLL,ProShares UltraShort Gold,P
+GLLD,"MicroSectors Gold 3X Leveraged ETNs due January 29, 2043",P
 GLNK,Grayscale Chainlink Trust ETF,P
 GLOF,iShares Global Equity Factor ETF,P
 GLOW,VictoryShares WestEnd Global Equity ETF,Q
@@ -2101,7 +2159,7 @@ GMEU,T-REX 2X Long GME Daily Target ETF,Z
 GMEY,YieldMax GME Option Income Strategy ETF,P
 GMF,State Street SPDR S&P Emerging Asia Pacific ETF,P
 GMIE,"GMO International Equity Fund, ETF Class",P
-GMMA,GammaRoad Market Navigation ETF,P
+GMIX,iShares Macro AlphaBeta Active ETF,P
 GMMF,iShares Government Money Market ETF,N
 GMNY,Goldman Sachs Dynamic New York Municipal Income ETF,P
 GMOC,GMO Ultra-Short Income ETF,P
@@ -2140,6 +2198,7 @@ GPRF,Goldman Sachs Access U.S. Preferred Stock and Hybrid Securities ETF,Q
 GPT,Intelligent Alpha Atlas ETF,Q
 GPTY,YieldMax AI & Tech Portfolio Option Income ETF,P
 GPZ,VanEck Alternative Asset Manager ETF,P
+GQGG,GQG Global Equity ETF,P
 GQGU,GQG US Equity ETF,P
 GQI,Natixis Gateway Quality Income ETF,P
 GQQQ,Astoria US Quality Growth Kings ETF,Q
@@ -2157,11 +2216,14 @@ GRPM,Invesco S&P MidCap 400 GARP ETF,P
 GRPZ,Invesco S&P SmallCap 600 GARP ETF,P
 GRW,TCW Durable Growth ETF,Q
 GSC,Goldman Sachs Small Cap Equity ETF,P
+GSCZ,Goldman Sachs Securitized Income ETF,P
 GSEE,Goldman Sachs MarketBeta Emerging Markets Equity ETF,Z
+GSEF,GuideStone Funds Equity Index ETF,P
 GSEP,FT Vest U.S. Equity Moderate Buffer ETF - September,Z
 GSEU,Goldman Sachs ActiveBeta Europe Equity ETF,P
 GSEW,Goldman Sachs Equal Weight U.S. Large Cap Equity ETF,Z
 GSG,iShares GSCI Commodity-Indexed Trust Fund,P
+GSGF,GuideStone Funds Growth Equity Index ETF,P
 GSGO,Goldman Sachs Growth Opportunities ETF,Q
 GSIB,Themes Global Systemically Important Banks ETF,Q
 GSID,Goldman Sachs MarketBeta International Equity ETF,Z
@@ -2174,8 +2236,10 @@ GSPY,Gotham Enhanced 500 ETF,P
 GSSC,GS ActiveBeta U.S. Small Cap Equity ETF,P
 GSST,Goldman Sachs Ultra Short Bond ETF,Z
 GSUI,Grayscale Sui Staking ETF,P
-GSUS,Goldman Sachs MarketBeta U.S. Equity ETF,Z
+GSUS,Goldman Sachs MarketBeta U.S. Equity ETF,F
+GSVF,GuideStone Funds Value Equity Index ETF,P
 GSWO,Goldman Sachs ActiveBeta World Equity ETF,Z
+GSXF,GuideStone Funds International Equity Index ETF,P
 GSY,Invesco Ultra Short Duration ETF,P
 GTEK,Goldman Sachs Future Tech Leaders Equity ETF,P
 GTIP,Goldman Sachs Access Inflation Protected USD Bond ETF,Z
@@ -2199,7 +2263,8 @@ GVI,iShares Intermediate Government/Credit Bond ETF,Z
 GVIP,Goldman Sachs Hedge Industry VIP ETF,P
 GVLE,Goldman Sachs Value Opportunities ETF,Q
 GVLU,Gotham 1000 Value ETF,P
-GVUS,Goldman Sachs MarketBeta Russell 1000 Value Equity ETF,P
+GVUS,Goldman Sachs MarketBeta Russell 1000 Value Equity ETF,F
+GWTT,Northern Trust US Gigawatt ETF,Q
 GWX,State Street SPDR S&P International Small Cap ETF,P
 GXC,State Street SPDR S&P China ETF,P
 GXDW,Global X Dorsey Wright Thematic ETF,Q
@@ -2222,25 +2287,23 @@ HAPI,Harbor Human Capital Factor US Large Cap ETF,P
 HAPS,Harbor Human Capital Factor US Small Cap ETF,P
 HARD,Simplify Commodities Strategy No K-1 ETF,P
 HAUG,Corgi U.S. Equities 100% Structured Buffer ETF - August Series,Z
-HAUS,Residential REIT ETF,Z
 HAUZ,Xtrackers International Real Estate ETF,P
 HAWG,HCM Hedged Equity ETF,P
 HAWX,iShares Currency Hedged MSCI ACWI ex U.S. ETF,P
 HBDC,Hilton BDC Corporate Bond ETF,Q
 HBIL,Harbor Short Term Treasury ETF,P
-HBIT,Hedgeye Hedged Bitcoin ETF,P
 HBMX,Tuttle Capital Concentrated Memory Stack ETF,Z
 HBR,Canary HBAR ETF,Q
 HBRD,Invesco U.S. Hybrid Bond ETF,P
 HBTA,Horizon Expedition Plus ETF,P
 HBTC,Fortuna Hedged Bitcoin ETF,Z
 HCMT,Direxion HCM Tactical Enhanced US ETF,P
+HCOP,Hartford Hybrid and Credit Opportunities ETF,Q
 HCOW,Amplify COWS Covered Call ETF,Q
 HCRB,Hartford Core Bond ETF,Z
 HDEF,Xtrackers MSCI EAFE High Dividend Yield Equity ETF,P
 HDG,ProShares Hedge Replication ETF,P
 HDGE,Ranger Equity Bear Bear ETF,P
-HDLB,"ETRACS Monthly Pay 2xLeveraged US High Dividend Low Volatility ETN Series B due September 30, 2044",P
 HDMV,First Trust Horizon Managed Volatility Developed International ETF,P
 HDUS,Hartford Disciplined US Equity ETF,P
 HDV,iShares Core High Dividend ETF,P
@@ -2263,6 +2326,7 @@ HERO,Global X Video Games & Esports ETF,Q
 HEWJ,iShares Currency Hedged MSCI Japan ETF,P
 HEZU,iShares Currency Hedged MSCI Eurozone ETF,P
 HF,DGA Core Plus Absolute Return ETF,N
+HFA,NAA Allocation ETF,Z
 HFEQ,Unlimited HFEQ Equity Long/Short ETF,N
 HFGM,Unlimited HFGM Global Macro ETF,N
 HFGO,Hartford Large Cap Growth ETF,Z
@@ -2270,7 +2334,6 @@ HFIX,Nomura High Yield Total Return ETF,P
 HFMF,Unlimited HFMF Managed Futures ETF,N
 HFND,Unlimited HFND Multi-Strategy Return Tracker ETF,N
 HFSI,Hartford Strategic Income ETF,Z
-HFSP,TradersAI Large Cap Equity & Cash ETF,Q
 HFXI,NYLIM FTSE International Equity Currency Neutral ETF,P
 HGER,Harbor Commodity All-Weather Strategy ETF,N
 HGRO,Hedgeye Quality Growth ETF,P
@@ -2295,7 +2358,6 @@ HLAL,Wahed FTSE USA Shariah ETF,Q
 HLTH,Tema Healthcare AI ETF,Q
 HMAY,Corgi U.S. Equities 100% Structured Buffer ETF - May Series,Z
 HMOP,Hartford Municipal Opportunities ETF,P
-HMYY,GraniteShares YieldBoost HIMS ETF,Q
 HNDL,Strategy Shares Nasdaq 7HANDL Index ETF,Q
 HODL,VanEck Bitcoin Trust,Z
 HODU,Direxion Daily HOOD Bull 2X ETF,Q
@@ -2311,7 +2373,6 @@ HOOY,YieldMax HOOD Option Income Strategy ETF,P
 HOYY,GraniteShares YieldBOOST HOOD ETF,Q
 HPEL,Leverage Shares 2X Long HPE Daily ETF,Z
 HQDG,Raub Brock Dividend Growth ETF,Q
-HQGO,Hartford US Quality Growth ETF,Q
 HRSK,Toews Agility Shares Hedged Risk ETF,P
 HRTS,Tema Heart & Health ETF,Q
 HSBH,HSBC Holdings plc ADRhedged,P
@@ -2330,6 +2391,7 @@ HUSV,First Trust Horizon Managed Volatility Domestic ETF,P
 HUTG,Leverage Shares 2X Long HUT Daily ETF,Q
 HVAC,AdvisorShares HVAC and Industrials ETF,P
 HWGV,Hotchkis & Wiley Global Value Fund,Q
+HWHY,Hotchkis & Wiley High Yield Fund,Q
 HWIV,Hotchkis & Wiley International Value Fund,Q
 HWMV,Hotchkis & Wiley Mid-Cap Value Fund,Q
 HWO,Hotchkis & Wiley Opportunities Fund,Q
@@ -2338,6 +2400,7 @@ HXA,Mast HedgeIndex Corporate Arbitrage ETF,P
 HXC,Mast HedgeIndex Strategic Commodities ETF,P
 HXE,Mast HedgeIndex Adaptive Equities ETF,P
 HXF,Mast HedgeIndex Managed Futures Strategy ETF,P
+HYB,Lazard US High Yield ETF,P
 HYBB,iShares BB Rated Corporate Bond ETF,P
 HYBI,NEOS Enhanced Income Credit Select ETF,Q
 HYBL,State Street Blackstone High Income ETF,Z
@@ -2348,6 +2411,7 @@ HYDR,Global X Hydrogen ETF,Q
 HYDW,Xtrackers Low Beta High Yield Bond ETF,P
 HYEM,VanEck Emerging Markets High Yield Bond ETF,P
 HYFI,AB High Yield ETF,P
+HYFY,Lazard Hybrid Financial Income ETF,P
 HYG,iShares iBoxx $ High Yield Corporate Bond ETF,P
 HYGD,MicroSectors -3x Short High Yield Corporate Bond (HYG) ETNs,Z
 HYGH,iShares Interest Rate Hedged High Yield Bond ETF,P
@@ -2368,6 +2432,7 @@ HYSA,BondBloxx High Yield Income ETF,P
 HYSD,Columbia Short Duration High Yield ETF,P
 HYTI,FT Vest High Yield & Target Income ETF,P
 HYTR,Counterpoint High Yield Trend ETF,N
+HYUG,Leverage Shares Hyundai Group ETF,Z
 HYUP,Xtrackers High Beta High Yield Bond ETF,P
 HYXF,iShares ESG Advanced High Yield Corporate Bond ETF,Q
 HYZD,WisdomTree Interest Rate Hedged High Yield Bond Fund,Q
@@ -2388,7 +2453,6 @@ IBBQ,Invesco Nasdaq Biotechnology ETF,Q
 IBCA,iShares iBonds Dec 2035 Term Corporate ETF,P
 IBCB,iShares iBonds Dec 2036 Term Corporate ETF,P
 IBD,Inspire Corporate Bond ETF,P
-IBDR,iShares iBonds Dec 2026 Term Corporate ETF,P
 IBDS,iShares iBonds Dec 2027 Term Corporate ETF,P
 IBDT,iShares iBonds Dec 2028 Term Corporate ETF,P
 IBDU,iShares iBonds Dec 2029 Term Corporate ETF,P
@@ -2404,7 +2468,6 @@ IBGC,iShares iBonds Dec 2046 Term Treasury ETF,Q
 IBGK,iShares iBonds Dec 2054 Term Treasury ETF,Q
 IBGL,iShares iBonds Dec 2055 Term Treasury ETF,Q
 IBGM,iShares iBonds Dec 2056 Term Treasury ETF,Q
-IBHF,iShares iBonds 2026 Term High Yield and Income ETF,Z
 IBHG,iShares iBonds 2027 Term High Yield and Income ETF,Z
 IBHH,iShares iBonds 2028 Term High Yield and Income ETF,Z
 IBHI,iShares iBonds 2029 Term High Yield and Income ETF,Z
@@ -2424,7 +2487,7 @@ IBIL,iShares iBonds Oct 2035 Term TIPS ETF,P
 IBIM,iShares iBonds Oct 2036 Term TIPS ETF,P
 IBIT,iShares Bitcoin Trust ETF,Q
 IBLC,iShares Blockchain and Tech ETF,P
-IBMO,iShares iBonds Dec 2026 Term Muni Bond ETF,Z
+IBLY,FT Vest Equity Target Income Plus 0-3 Month Treasury ETF,Z
 IBMP,iShares iBonds Dec 2027 Term Muni Bond ETF,Z
 IBMQ,iShares iBonds Dec 2028 Term Muni Bond ETF,Z
 IBMR,iShares iBonds Dec 2029 Term Muni Bond ETF,Z
@@ -2437,7 +2500,6 @@ IBMX,iShares iBonds Dec 2035 Term Muni Bond ETF,Z
 IBND,State Street SPDR Bloomberg International Corporate Bond ETF,P
 IBOT,VanEck Robotics ETF,Q
 IBRN,iShares Neuroscience and Healthcare ETF,P
-IBTG,iShares iBonds Dec 2026 Term Treasury ETF,Q
 IBTH,iShares iBonds Dec 2027 Term Treasury ETF,Q
 IBTI,iShares iBonds Dec 2028 Term Treasury ETF,Q
 IBTJ,iShares iBonds Dec 2029 Term Treasury ETF,Q
@@ -2484,7 +2546,7 @@ IDUB,Aptus International Enhanced Yield ETF,Z
 IDV,iShares International Select Dividend ETF,Z
 IDVO,Amplify CWP International Enhanced Dividend Income ETF,P
 IDVY,First Trust International Rising Dividend Achievers ETF,Q
-IDVZ,Polen International Dividend Income Fund,Z
+IDVZ,Pathfinder International Quality Dividend ETF,Z
 IDX,VanEck Indonesia Index ETF,P
 IDYN,iShares International Equity Factor Rotation Active ETF,P
 IEF,iShares 7-10 Year Treasury Bond ETF,Q
@@ -2498,7 +2560,6 @@ IEUS,iShares MSCI Europe Small-Cap ETF,Q
 IEV,iShares Europe ETF,P
 IEZ,iShares U.S. Oil Equipment & Services ETF,P
 IFEB,Innovator International Developed Power Buffer ETF  February,P
-IFED,ETRACS IFED Invest with the Fed TR Index ETN,P
 IFGL,iShares International Developed Real Estate ETF,Q
 IFLN,Invesco Bloomberg Enhanced Fallen Angels ETF,P
 IFLO,VictoryShares International Free Cash Flow ETF,Q
@@ -2576,6 +2637,8 @@ INEQ,Columbia International Equity Income ETF,P
 INFH,Defiance Daily Target 2X Long INFQ ETF,Z
 INFL,Horizon Kinetics Inflation Beneficiaries ETF,P
 INFO,Harbor PanAgora Dynamic Large Cap Core ETF,N
+INJC,Canary Staked INJ ETF,Q
+INK,AB Equity Premium Income ETF,Q
 INKM,State Street Income Allocation ETF,P
 INMU,iShares Intermediate Muni Income Active ETF,P
 INOV,Innovator International Developed Power Buffer ETF  November,P
@@ -2609,12 +2672,17 @@ IPOS,Renaissance Capital Greenwich Fund,P
 IQDF,Northern Trust International Quality Dividend ETF,P
 IQDG,WisdomTree International Quality Dividend Growth Fund,Z
 IQDY,Northern Trust International Quality Dividend Dynamic ETF,P
+IQEE,Invesco Emerging Markets Enhanced ETF,P
+IQEI,Invesco International Developed Enhanced ETF,P
+IQEL,Invesco U.S. Large Cap Enhanced ETF,P
+IQES,Invesco U.S. Small Cap Enhanced ETF,P
 IQGR,Astoria International Quality Growth Kings ETF,Q
 IQHI,NYLIM MacKay High Income ETF,P
 IQLT,iShares MSCI Intl Quality Factor ETF,P
 IQM,Franklin Intelligent Machines ETF,Z
 IQMM,ProShares GENIUS Money Market ETF,P
 IQQ,iShares Nasdaq 100 ETF,Q
+IQQI,IncomeQ Nasdaq-100 Premium Income ETF,Q
 IQQQ,ProShares Nasdaq-100 High Income ETF,Q
 IQSI,NYLIM Candriam International Equity ETF,P
 IQSM,NYLIM Candriam U.S. Mid Cap Equity ETF,P
@@ -2631,11 +2699,13 @@ ISBG,IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF,Z
 ISCF,iShares International Small-Cap Equity Factor ETF,P
 ISCG,iShares Morningstar Small-Cap Growth ETF,P
 ISCV,iShares Morningstar Small-Cap Value ETF,P
+ISEM,IncomeQ Semiconductor Premium Income ETF,Z
 ISEP,Innovator International Developed Power Buffer ETF  September,P
 ISHG,iShares 1-3 Year International Treasury Bond ETF,Q
 ISHP,First Trust S-Network E-Commerce ETF,Q
 ISMD,Inspire Small/Mid Cap ETF,P
 ISMF,iShares Managed Futures Active ETF,Z
+ISMH,xETFs International Semiconductor ETF,Q
 ISPY,ProShares S&P 500 High Income ETF,Z
 ISRA,VanEck Israel ETF,P
 ISRL,Defiance KSM Israel 120 ETF,Q
@@ -2667,6 +2737,7 @@ IUSG,iShares Core S&P U.S. Growth ETF,Q
 IUSV,iShares Core S&P U.S. Value ETF,Q
 IVAL,Alpha Architect International Quantitative Value ETF,Q
 IVE,iShares S&P 500 Value ETF,P
+IVEA,Dan IVES Wedbush AI Autocallable Income ETF,P
 IVEP,Dan IVES Wedbush AI Power & Infrastructure ETF,P
 IVES,Dan IVES Wedbush AI Revolution ETF,P
 IVLU,iShares MSCI Intl Value Factor ETF,P
@@ -2684,7 +2755,7 @@ IVVW,iShares IVV Premium Income+ ETF,Z
 IVW,iShares S&P 500 Growth ETF,P
 IWB,iShares Russell 1000 ETF,P
 IWC,iShares Microcap ETF,P
-IWD,iShares Russell 1000 Value ETF,P
+IWD,iShares Russell 1000 Value Index Fund,P
 IWF,iShares Russell 1000 Growth Fund,P
 IWFG,NYLIM Winslow Focused Large Cap Growth ETF,P
 IWL,iShares Russell Top 200 ETF,P
@@ -2719,7 +2790,7 @@ IYM,iShares U.S. Basic Materials ETF,P
 IYR,iShares U.S. Real Estate ETF,P
 IYRI,NEOS Real Estate High Income ETF,Z
 IYT,iShares U.S. Transportation ETF,Z
-IYW,iShares U.S. Technology ETF,P
+IYW,iShares Dow Jones U.S. Technology Sector Index Fund,P
 IYY,iShares Dow Jones U.S. ETF,P
 IYZ,iShares U.S. Telecommunications ETF,Z
 IZRL,ARK Israel Innovative Technology ETF,Z
@@ -2729,6 +2800,7 @@ JABS,Janus Henderson Asset-Backed Securities ETF,P
 JADB,Aptus January Deep Buffer ETF,Z
 JADE,JPMorgan Active Developing Markets Equity ETF,P
 JAJL,Innovator Equity Defined Protection ETF - 6mo Jan/Jul,Z
+JALL,JPMorgan All Country Research Enhanced Equity ETF,P
 JANB,Aptus January Buffer ETF,Z
 JANH,Innovator Premium Income 20 Barrier ETF - January,Z
 JANI,AllianzIM International Equity Buffer15 Uncapped Jan ETF,Z
@@ -2741,9 +2813,10 @@ JANW,AllianzIM U.S. Large Cap Buffer20 Jan ETF,Z
 JANZ,TrueShares Structured Outcome (January) ETF,Z
 JAPN,Horizon Kinetics Japan Owner Operator ETF,Q
 JAVA,JPMorgan Active Value ETF,P
+JBAI,Bitwise Janus Henderson AI Infrastructure Credit ETF,P
 JBBB,Janus Henderson B-BBB CLO ETF,Z
 JBLG,Leverage Shares 2X Long JBL Daily ETF,Z
-JBND,JPMorgan Active Bond ETF,N
+JBND,JPMorgan Active Bond ETF,P
 JCAL,JPMorgan California Tax Free Bond ETF,P
 JCHI,JPMorgan Active China ETF,P
 JCPB,JPMorgan Core Plus Bond ETF,P
@@ -2753,11 +2826,13 @@ JDOC,JPMorgan Healthcare Leaders ETF,Q
 JDST,Direxion Daily Junior Gold Miners Index Bear 2X ETF,P
 JDVI,John Hancock Disciplined Value International Select ETF,P
 JDVL,John Hancock Disciplined Value Select ETF,P
+JDVM,John Hancock Disciplined Value Mid Cap Select ETF,P
 JEDI,Defiance Drone and Modern Warfare ETF,P
 JELH,Janus Henderson Equity Linked High Income ETF,Z
 JELM,Janus Henderson Equity Linked Moderate Income ETF,Z
 JEMA,JPMorgan ActiveBuilders Emerging Markets Equity ETF,Q
 JEMB,Janus Henderson Emerging Markets Debt Hard Currency ETF,P
+JEMP,JOHCM Emerging Markets ETF,N
 JEPI,JPMorgan Equity Premium Income ETF,P
 JEPQ,JPMorgan Nasdaq Equity Premium Income ETF,Q
 JETD,MAX Airlines -3X Inverse Leveraged ETNs,P
@@ -2780,6 +2855,7 @@ JHHY,John Hancock High Yield ETF,P
 JHID,John Hancock International High Dividend ETF,P
 JHLN,John Hancock Global Senior Loan ETF,P
 JHMB,John Hancock Mortgage-Backed Securities ETF,P
+JHMC,John Hancock Multi Asset Credit ETF,P
 JHMD,John Hancock Multifactor Developed International ETF,P
 JHML,John Hancock Multifactor Large Cap ETF,P
 JHMM,John Hancock Multifactor Mid Cap ETF,P
@@ -2787,6 +2863,7 @@ JHMU,John Hancock Dynamic Municipal Bond ETF,P
 JHPI,John Hancock Preferred Income ETF,P
 JHSC,John Hancock Multifactor Small Cap ETF,P
 JIDE,JPMorgan International Dynamic ETF,P
+JIDG,John Hancock International Dynamic Growth Select ETF,P
 JIG,JPMorgan International Growth ETF,P
 JIII,Janus Henderson Income ETF,P
 JINT,Janus Henderson International Core Alpha ETF,Q
@@ -2810,7 +2887,8 @@ JNK,State Street SPDR Bloomberg High Yield Bond ETF,P
 JNUG,Direxion Daily Junior Gold Miners Index Bull 2X ETF,P
 JOBC,Corgi JOBY 2x Daily ETF,Z
 JOBX,Tradr 2X Long JOBY Daily ETF,Z
-JOET,Virtus Terranova U.S. Quality Momentum ETF,P
+JOET,Virtus NYSE Terranova U.S. Quality Momentum ETF,P
+JOHI,JOHCM International Opportunities ETF,N
 JOJO,ATAC Credit Rotation ETF,P
 JOUL,Corgi High Voltage Grid Equipment ETF,Z
 JOYT,JPMorgan Equity and Options Total Return ETF,Q
@@ -2823,7 +2901,7 @@ JPIB,JPMorgan International Bond Opportunities ETF,P
 JPIE,JPMorgan Income ETF,P
 JPIN,JPMorgan Diversified Return International Equity ETF,P
 JPLD,JPMorgan Limited Duration Bond ETF,P
-JPMB,JPMorgan USD Emerging Markets Sovereign Bond ETF,P
+JPMB,JPMorgan Active USD Emerging Markets Bond ETF,P
 JPME,JPMorgan Diversified Return U.S. Mid Cap Equity ETF,P
 JPND,MicroSectors -3x Short Japan ETNs,Z
 JPNU,MicroSectors 3x Long Japan ETNs,Z
@@ -2867,6 +2945,7 @@ JUNT,AllianzIM U.S. Large Cap Buffer10 Jun ETF,Z
 JUNW,AllianzIM U.S. Large Cap Buffer20 Jun ETF,Z
 JUNZ,TrueShares Structured Outcome (June) ETF,Z
 JUSA,JPMorgan U.S. Research Enhanced Large Cap ETF,P
+JUSE,JPMorgan U.S. Analyst ETF,Q
 JUST,Goldman Sachs JUST U.S. Large Cap Equity ETF,P
 JVAL,JPMorgan U.S. Value Factor ETF,P
 JXI,iShares Global Utilities ETF,P
@@ -2881,6 +2960,7 @@ KAUG,Innovator US Small Cap Power Buffer ETF - August,Z
 KBA,KraneShares Bosera MSCI China A 50 Connect Index ETF,P
 KBE,State Street SPDR S&P Bank ETF,P
 KBFR,Innovator U.S. Small Cap Managed 10 Buffer ETF,P
+KBTY,Guinness Atkinson K-Beauty ETF,P
 KBUF,KraneShares 90% KWEB Defined Outcome January 2027 ETF,P
 KBWB,Invesco KBW Bank ETF,Q
 KBWD,Invesco KBW High Dividend Yield Financial ETF,Q
@@ -2896,7 +2976,7 @@ KDEF,PLUS Korea Defense Industry Index ETF,P
 KDRN,Kingsbarn Tactical Bond ETF,P
 KDVD,Keeley Dividend ETF,P
 KEAT,Keating Active ETF,Q
-KEEX,Defiance Daily Target 2x Long KEEL ETF,Z
+KEI,Kayne Energy Equity ETF,P
 KEMQ,KraneShares Public-Private Emerging Markets Internet and Technology ETF,P
 KEMX,KraneShares MSCI Emerging Markets ex China Index ETF,P
 KEO,Kurv Equity Option Income ETF,Z
@@ -2904,6 +2984,7 @@ KEYG,Leverage Shares 2X Long KEYS Daily ETF,Z
 KEYX,Corgi KEYS 2x Daily ETF,Z
 KFEB,Innovator U.S. Small Cap Power Buffer ETF - February,Z
 KGLD,Kurv Gold Enhanced Income ETF,Z
+KGRD,Kayne Power Equity ETF,P
 KGRN,KraneShares MSCI China Clean Technology Index ETF,P
 KHPI,Kensington Hedged Premium Income ETF,Z
 KIE,State Street SPDR S&P Insurance ETF,P
@@ -2979,7 +3060,7 @@ LCAP,Principal Capital Appreciation Select ETF,Z
 LCDS,JPMorgan Fundamental Data Science Large Core ETF,Q
 LCF,Touchstone US Large Cap Focused ETF,Z
 LCIV,Logan Capital International ETF,N
-LCLG,Logan Capital Large Cap Growth ETF,P
+LCLG,Logan Capital Large Cap Growth ETF,N
 LCO,LOGIQ Contrarian Opportunities ETF,P
 LCOW,Pacer S&P 500 Quality FCF Aristocrats ETF,Z
 LCR,Leuthold Core ETF,P
@@ -3012,7 +3093,6 @@ LFSC,F/m Emerald Life Sciences Innovation ETF,Q
 LGDS,JPMorgan Fundamental Data Science Large Growth ETF,Q
 LGDX,Intech S&P Large Cap Diversified Alpha ETF,P
 LGH,HCM Defender 500 Index ETF,P
-LGHT,Langar Global HealthTech ETF,Z
 LGLV,State Street SPDR US Large Cap Low Volatility Index ETF,P
 LGOV,First Trust Long Duration Opportunities ETF,P
 LGRO,Level Four Large Cap Growth Active ETF,Q
@@ -3042,6 +3122,7 @@ LMTL,Direxion Daily LMT Bull 2X ETF,Q
 LMUB,iShares Long-Term National Muni Bond ETF,P
 LNGX,Global X U.S. Natural Gas ETF,P
 LNOK,Defiance Daily Target 2X Long NOK ETF,Z
+LO,Corgi Bloomberg U.S. Low Volatility ETF,Z
 LOCT,Innovator Premium Income 15 Buffer ETF - October,Z
 LODI,AAM SLC Low Duration Income ETF,P
 LOEV,Harding Loevner International Developed Markets Select Equity ETF,P
@@ -3056,7 +3137,6 @@ LOUP,Innovator Deepwater Frontier Tech ETF,P
 LOWV,AB US Low Volatility Equity ETF,P
 LPRE,Long Pond Real Estate Select ETF,P
 LPSV,Lone Peak SMID Value ETF,P
-LQ,Simplify Tax Aware Alternatives ETF,Q
 LQAI,LG QRAFT AI-Powered U.S. Large Cap Core ETF,P
 LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,P
 LQDB,iShares BBB Rated Corporate Bond ETF,P
@@ -3088,6 +3168,7 @@ LSVD,LSV Disciplined Value ETF,P
 LTAX,Nomura Tax-Free USA ETF,P
 LTB,Corgi FTSE 20 Year U.S. Treasury Bond ETF,Z
 LTCC,Canary Litecoin ETF,Q
+LTEQ,Equity Partners ETF,N
 LTL,ProShares Ultra Communication Services,P
 LTPZ,Pimco 15  Year U.S. TIPS Index Exchange-Traded Fund,P
 LTTI,FT Vest 20+ Year Treasury & Target Income ETF,P
@@ -3102,12 +3183,14 @@ LVIG,Longview Advantage Fixed Income ETF,Q
 LVLN,State Street SPDR S&P Leveraged Loan ETF,P
 LWLX,Tradr 2X Long LWLG Daily ETF,Z
 LYLD,Cambria Large Cap Shareholder Yield ETF,Z
+LYR,Lyrical U.S. Value Equity ETF,P
+LYRI,Lyrical International Value Equity ETF,P
 LYTE,Roundhill Photonics & Optics ETF,Z
 MAAY,GraniteShares YieldBOOST MARA ETF,Q
 MADE,iShares U.S. Manufacturing ETF,P
 MAGA,Truth Social America First ETF,P
-MAGC,Roundhill China Magnificent Seven ETF,Z
 MAGG,Madison Aggregate Bond ETF,P
+MAGP,Roundhill Magnificent Seven Plus ETF,Z
 MAGS,Roundhill Magnificent Seven ETF,Z
 MAGX,Roundhill Daily 2X Long Magnificent Seven ETF,Z
 MAGY,Roundhill Magnificent Seven Covered Call ETF,Z
@@ -3142,13 +3225,13 @@ MBOX,Freedom Day Dividend ETF,P
 MBS,Angel Oak Mortgage-Backed Securities ETF,Q
 MBSD,Northern Trust Disciplined Duration MBS ETF,P
 MBSF,Regan Floating Rate MBS ETF,P
-MBSX,Regan Fixed Rate MBS ETF,P
+MBSX,Regan Fixed Rate MBS ETF,F
+MCA,Corgi Bloomberg U.S. Mid Cap ETF,Z
 MCDS,JPMorgan Fundamental Data Science Mid Core ETF,Q
 MCH,Matthews China Active ETF,P
 MCHG,Leverage Shares 2X Long MCHP Daily ETF,Z
 MCHI,iShares MSCI China ETF,Q
 MCHS,Matthews China Innovators Active ETF,Q
-MCHU,Tradr 2X Long MCHP Daily ETF,Z
 MCOW,Pacer S&P MidCap 400 Quality FCF Aristocrats ETF,Z
 MCVT,Miller Convertible Total Return ETF,P
 MDAA,Myriad Dynamic Asset Allocation ETF,P
@@ -3161,6 +3244,7 @@ MDST,Westwood Salient Enhanced Midstream Income ETF,N
 MDY,State Street SPDR S&P MIDCAP 400 ETF Trust,P
 MDYG,State Street SPDR S&P 400 Mid Cap Growth ETF,P
 MDYV,State Street SPDR S&P 400 Mid Cap Value ETF,P
+MEA,GraniteShares Autocallable META ETF,Q
 MEAR,iShares Short Maturity Municipal Bond Active ETF,Z
 MEDI,Harbor Health Care ETF,P
 MEDX,Horizon Kinetics Medical ETF,Q
@@ -3170,8 +3254,8 @@ MEM,Matthews Emerging Markets Equity Active ETF,P
 MEMA,Man Active Emerging Markets Alternative ETF,Q
 MEME,Roundhill Meme Stock ETF,P
 MEMS,Matthews Emerging Markets Discovery Active ETF,Q
+MEMT,Tradr Triple Threat 2X Long Memory Daily ETF,Z
 MEMX,Matthews Emerging Markets ex China Active ETF,P
-MEMY,Tuttle Capital Meme Stock Income Blast ETF,Z
 METD,Direxion Daily META Bear 1X ETF,Q
 METG,Leverage Shares 2X Long META Daily ETF,Z
 METL,Sprott Active Metals & Miners ETF,Q
@@ -3184,6 +3268,7 @@ MFDX,PIMCO RAFI Dynamic Multi-Factor International Equity ETF,P
 MFEB,Pacer Swan SOS Moderate (February) ETF,Z
 MFEM,PIMCO RAFI Dynamic Multi-Factor Emerging Markets Equity ETF,P
 MFIG,Motley Fool Innovative Growth ETF,Q
+MFIX,Nomura Strategic Income ETF,P
 MFLX,First Trust Flexible Municipal High Income ETF,Q
 MFMO,Motley Fool Momentum Factor ETF,Q
 MFSB,MFS Active Core Plus Bond ETF,N
@@ -3235,9 +3320,9 @@ MLN,VanEck Long Muni ETF,Z
 MLPA,Global X MLP ETF,P
 MLPD,Global X MLP & Energy Infrastructure Covered Call ETF,P
 MLPI,NEOS MLP & Energy Infrastructure High Income ETF,Z
-MLPR,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN,P
 MLPX,Global X MLP & Energy Infrastructure ETF,P
 MLRG,iShares MSCI USA ETF,P
+MLRX,iShares MSCI USA Select Screened ETF,P
 MMAR,Pacer Swan SOS Moderate March ETF,Z
 MMAX,iShares Large Cap Max Buffer Mar ETF,Z
 MMAY,Pacer Swan SOS Moderate (May) ETF,Z
@@ -3265,6 +3350,7 @@ MNVT,Moonvest ETF,Q
 MNZL,Manzil Russell Halal USA Broad Market ETF,Q
 MOAT,VanEck Morningstar Wide Moat ETF,Z
 MODL,VictoryShares WestEnd U.S. Sector ETF,Q
+MOME,Corgi Bloomberg U.S. Momentum ETF,Z
 MOO,VanEck Agribusiness ETF,P
 MOOD,Relative Sentiment Tactical Allocation ETF,Q
 MORT,VanEck Mortgage REIT Income ETF,P
@@ -3283,12 +3369,12 @@ MPWX,Tradr 2X Long MPWR Daily ETF,Z
 MQQQ,Tradr 2X Long Innovation 100 Monthly ETF,Q
 MRA,GraniteShares Autocallable MARA ETF,Q
 MRAL,GraniteShares 2x Long MARA Daily ETF,Q
-MRAX,Tradr 2X Long MRAM Daily ETF,Z
 MRCP,PGIM S&P 500 Buffer 12 ETF - March,Z
 MRGR,ProShares Merger ETF,Z
 MRNX,Defiance Daily Target 2X Long MRNA ETF,P
 MRNY,YieldMax MRNA Option Income Strategy ETF,P
 MRSK,Toews Agility Shares Managed Risk ETF,P
+MRVQ,Tradr 2X Short MRVL Daily ETF,Z
 MRVU,Direxion Daily MRVL Bull 2X ETF,Q
 MRVX,Corgi MRVL 2x Daily ETF,Z
 MSBT,Common Units of Beneficial Interest of Morgan Stanley Bitcoin Trust,P
@@ -3301,6 +3387,7 @@ MSFU,Direxion Daily MSFT Bull 2X ETF,Q
 MSFW,Roundhill MSFT WeeklyPay ETF,Z
 MSFX,T-Rex 2X Long Microsoft Daily Target ETF,Z
 MSFY,Kurv Yield Premium Strategy Microsoft (MSFT) ETF,Z
+MSIB,Direxion MSFT Defined Income Boost ETF,Z
 MSIX,Corgi MSI 2x Daily ETF,Z
 MSLC,Morgan Stanley Pathway Large Cap Equity ETF,P
 MSML,iShares MSCI USA Small-Cap ETF,P
@@ -3328,14 +3415,15 @@ MTAW,Meta AI Lab Ecosystem ETF,P
 MTBA,Simplify MBS ETF,P
 MTGG,MayTech Global Growth ETF,Q
 MTGP,WisdomTree Mortgage Plus Bond Fund,P
+MTLX,Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF,P
 MTRA,Invesco International Growth Focus ETF,Z
 MTSG,Leverage Shares 2X Long MTSI Daily ETF,Z
 MTUM,iShares MSCI USA Momentum Factor ETF,Z
-MTYY,GraniteShares YieldBOOST MSTR ETF,Q
 MUB,iShares National Muni Bond ETF,P
 MUD,Direxion Daily MU Bear 1X ETF,Q
 MUG,Leverage Shares 2X Long MU Daily ETF,Z
 MUIB,Direxion MU Defined Income Boost ETF,Z
+MUL,Corgi Bloomberg U.S. Multifactor ETF,Z
 MULL,GraniteShares 2x Long MU Daily ETF,Q
 MUNA,Northern Trust 2030 Tax-Exempt Distributing Ladder ETF,P
 MUNB,Northern Trust 2035 Tax-Exempt Distributing Ladder ETF,P
@@ -3360,12 +3448,10 @@ MVFG,Monarch Volume Factor Global Unconstrained Index ETF,Z
 MVLL,GraniteShares 2x Long MRVL Daily ETF,Q
 MVPA,Miller Value Partners Appreciation ETF,N
 MVPL,Miller Value Partners Leverage ETF,P
-MVRL,ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN,P
 MVV,ProShares Ultra MidCap400,P
 MWHS,Skylar Electricity Futures ETF,P
 MXI,iShares Global Materials ETF,P
 MXLL,Leverage Shares 2X Long MXL Daily ETF,Z
-MYCF,State Street My2026 Corporate Bond ETF,Q
 MYCG,State Street My2027 Corporate Bond ETF,Q
 MYCH,State Street My2028 Corporate Bond ETF,Q
 MYCI,State Street My2029 Corporate Bond ETF,Q
@@ -3383,7 +3469,6 @@ MYHD,State Street My2030 High Yield Corporate Bond ETF,Q
 MYHE,State Street My2031 High Yield Corporate Bond ETF,Q
 MYHF,State Street My2032 High Yield Corporate Bond ETF,Q
 MYLD,Cambria Micro and SmallCap Shareholder Yield ETF,Z
-MYMF,State Street My2026 Municipal Bond ETF,Q
 MYMG,State Street My2027 Municipal Bond ETF,Q
 MYMH,State Street My2028 Municipal Bond ETF,Q
 MYMI,State Street My2029 Municipal Bond ETF,Q
@@ -3399,6 +3484,7 @@ NANR,State Street SPDR S&P North American Natural Resources ETF,P
 NAPR,Innovator Growth-100 Power Buffer ETF - April,Z
 NASA,Tema Space Innovators ETF,P
 NATO,Themes Transatlantic Defense ETF,Q
+NATX,3x Natural Gas ETF,Z
 NAUG,Innovator Growth-100 Power Buffer ETF - August,Z
 NBCE,Neuberger China Equity ETF,P
 NBCM,Neuberger Commodity Strategy ETF,P
@@ -3425,6 +3511,7 @@ NCPB,Nuveen Core Plus Bond ETF,Q
 NDAA,Ned Davis Research 360 Dynamic Allocation ETF,Q
 NDEC,Innovator Growth-100 Power Buffer ETF - December,Z
 NDIA,Global X India Active ETF,P
+NDII,REX Nasdaq-100 Growth & Income ETF,Q
 NDIV,Amplify Energy & Natural Resources Covered Call ETF,P
 NDOW,Anydrus Advantage ETF,Z
 NEAR,iShares Short Duration Bond Active ETF,Z
@@ -3433,7 +3520,6 @@ NECK,xETFs AI Bottlenecks ETF,P
 NEHI,NEOS Ethereum High Income ETF,Z
 NELS,Nelson Select ETF,Z
 NEMD,Neuberger Emerging Markets Debt Hard Currency ETF,P
-NERD,Roundhill Video Games ETF,Z
 NETG,Leverage Shares 2X Long NET Daily ETF,Q
 NETL,Colterpoint Net Lease Real Estate ETF,P
 NEWZ,StockSnips AI-Powered Sentiment US All Cap ETF,Q
@@ -3441,7 +3527,6 @@ NFEB,Innovator Growth-100 Power Buffer ETF - February,Z
 NFLP,Kurv Yield Premium Strategy Netflix (NFLX) ETF,Z
 NFLT,Virtus Newfleet Multi-Sector Bond ETF,P
 NFLU,T-Rex 2X Long NFLX Daily Target ETF,Z
-NFLW,Roundhill NFLX WeeklyPay ETF,Z
 NFLY,YieldMax NFLX Option Income Strategy ETF,P
 NFRA,Northern Trust STOXX Global Broad Infrastructure ETF,P
 NFRX,Harrison Street Infrastructure Active ETF,Q
@@ -3453,7 +3538,7 @@ NGHT,Nicholas Bitcoin and Treasuries AfterDark ETF,Q
 NGIF,Nuveen Global Infrastructure Fund: ETF Class Shares,P
 NHYB,Nuveen High Yield Corporate Bond ETF,P
 NHYM,Nuveen High Yield Municipal Income ETF,P
-NICO,Hexis Active Nicotine Engagement ETF,P
+NICO,Hexis Active Nicotine Engagement ETF,F
 NIHI,NEOS MSCI EAFE High Income ETF,Z
 NIKL,Sprott Nickel Miners ETF,Q
 NIOG,Leverage Shares 2X Long NIO Daily ETF,Q
@@ -3462,6 +3547,7 @@ NITE,The Nightview Fund NITE,P
 NIXT,Research Affiliates Deletions ETF,Q
 NJAN,Innovator Growth-100 Power Buffer ETF - January,Z
 NJNK,Columbia U.S. High Yield ETF,P
+NJPN,Nomura Japan Equity ETF,P
 NJUL,Innovator Growth-100 Power Buffer ETF - July,Z
 NJUN,Innovator Growth-100 Power Buffer ETF - June,Z
 NLR,VanEck Uranium and Nuclear ETF,P
@@ -3496,6 +3582,7 @@ NSI,National Security Emerging Markets Index ETF,Q
 NSIG,North Square Growth Opportunities ETF,P
 NSIV,North Square Disciplined Value ETF,P
 NTAL,GraniteShares 2x Long NTAP Daily ETF,Q
+NTCR,Nuveen Technology & Infrastructure Credit ETF,Q
 NTRL,First Trust Equity Market Neutral ETF,P
 NTSD,WisdomTree Efficient U.S. Plus International Equity Fund,P
 NTSE,WisdomTree Emerging Markets Efficient Core Fund,P
@@ -3554,18 +3641,19 @@ NVYY,GraniteShares YieldBOOST NVDA ETF,Q
 NXPG,Leverage Shares 2X Long NXPI Daily ETF,Z
 NXTE,AXS Green Alpha ETF,P
 NXTG,First Trust Indxx NextG ETF,Q
-NXTI,Simplify Next Intangible Core Index ETF,Z
 NXUS,Nuveen International Aggregate Bond ETF,P
 NYF,iShares New York Muni Bond ETF,P
 NYM,AB New York Intermediate Municipal ETF,P
 NYNY,Corgi NYC Based ETF,Z
 NYSX,Global X NYSE 100 ETF,P
+NYV,VanEck New York 0-5 Year Muni Ladder ETF,Z
 NYYY,xETFs NVDA Daily Income ETF,P
 NZAC,State Street SPDR MSCI ACWI Climate Paris Aligned ETF,Q
 OACP,OneAscent Core Plus Bond ETF,P
 OAEM,OneAscent Emerging Markets ETF,P
 OAIM,OneAscent International Equity ETF,P
 OAIW,OpenAI Lab Ecosystem ETF,P
+OAKB,Oakmark Bond Fund: ETF Class Shares,P
 OAKG,Oakmark Global Large Cap ETF,P
 OAKI,Oakmark International Large Cap ETF,P
 OAKL,Oakmark U.S. Concentrated ETF,P
@@ -3605,6 +3693,7 @@ OILD,MicroSectors Oil & Gas Exp. & Prod. -3x Inverse Leveraged ETN,P
 OILK,ProShares K-1 Free Crude Oil ETF,Z
 OILT,Texas Capital Texas Oil Index ETF,F
 OILU,MicroSectors Oil & Gas Exp. & Prod. 3x Leveraged ETN,P
+OILY,3x Crude Oil ETF,Z
 OKLC,Corgi OKLO 2x Daily ETF,Z
 OKLL,Defiance Daily Target 2x Long OKLO ETF,Q
 OKTG,Leverage Shares 2X Long OKTA Daily ETF,Q
@@ -3626,12 +3715,14 @@ ONLN,ProShares Online Retail ETF,P
 ONOF,Global X Adaptive U.S. Risk Management ETF,P
 ONTX,Corgi ONTO 2x Daily ETF,Z
 ONX,Tradr 2X Long ON Daily ETF,Z
+OOOO,Corgi Bloomberg 3000 ETF,Z
 OOSP,Obra Opportunistic Structured Products ETF,P
 OPER,ETF ClearShares Ultra-Short Maturity ETF,P
 OPEX,Tradr 2X Long OPEN Daily ETF,Z
 OPPE,WisdomTree European Opportunities Fund,P
 OPPG,WisdomTree GeoAlpha Opportunities Fund,P
 OPPJ,WisdomTree Japan Opportunities Fund,Q
+OPTC,Themes Optical ETF,Z
 OPTO,Tuttle Capital Photonics Income Blast ETF,Z
 OPTZ,Optimize Strategy Index ETF,Q
 ORAC,Corgi ORCL 2x Daily ETF,Z
@@ -3640,12 +3731,11 @@ ORCS,Direxion Daily ORCL Bear 1X ETF,Q
 ORCU,Direxion Daily ORCL Bull 2X ETF,Q
 ORCX,Defiance Daily Target 2X Long ORCL ETF,Q
 ORCZ,Tradr 2X Short ORCL Daily ETF,Z
-ORO,Arrow Valtoro ETF,Z
+ORO,Arrow Valtoro ETF,F
 ORR,Militia Long/Short Equity ETF,Q
 OSCV,Opus Small Cap Value ETF,Z
 OSCX,Defiance Daily Target 2x Long OSCR ETF,Q
 OSEA,Harbor International Compounders ETF,P
-OSSL,Defiance Daily Target 2X Long OSS ETF,Z
 OTAX,Optimal Tax Managed Equity ETF,N
 OTGL,OTG Latin America ETF,Q
 OUNZ,VanEck Merk Gold ETF,P
@@ -3718,7 +3808,7 @@ PBWN,Portfolio Building Block World Ex US Industrials ETF,Q
 PCEB,Polen Euro High Yield Bond ETF,P
 PCEF,Invesco CEF Income Composite ETF,P
 PCFI,Polen Floating Rate Income ETF,P
-PCHI,Polen High Income ETF,P
+PCHX,State Street SPDR Nasdaq MyPaycheck ETF,Q
 PCI,PGIM Corporate Bond 5-10 Year ETF,Z
 PCL,PGIM Corporate Bond 10+ Year ETF,Z
 PCLC,Polen 5Perspectives Large Growth ETF,P
@@ -3730,7 +3820,6 @@ PCOV,Principal Equity Premium Income ETF,Z
 PCPC,Porter & Company Property & Casualty Index ETF,Z
 PCPI,PIMCO Inflation PLUS Active Exchange-Traded Fund,Q
 PCPP,Porter & Company Porter Portfolio Index ETF,Z
-PCR,Simplify VettaFi Private Credit Strategy ETF,P
 PCS,PGIM Corporate Bond 0-5 Year ETF,Z
 PCSG,Polen 5Perspectives Small-Mid Growth ETF,P
 PCY,Invesco Emerging Markets Sovereign Debt ETF,P
@@ -3751,6 +3840,7 @@ PEXL,Pacer US Export Leaders ETF,P
 PEY,Invesco High Yield Equity Dividend Achievers ETF,Q
 PEZ,Invesco Dorsey Wright Consumer Cyclicals Momentum ETF,Q
 PFDE,Pathfinder Disciplined US Equity ETF,Q
+PFDM,Pathfinder Disciplined Midcap Equity ETF,Q
 PFEB,Innovator U.S. Equity Power Buffer ETF - February,Z
 PFF,iShares Preferred and Income Securities ETF,Q
 PFFA,Virtus InfraCap U.S. Preferred Stock ETF,P
@@ -3771,6 +3861,7 @@ PGHY,Invesco Global ex-US High Yield Corporate Bond ETF,P
 PGJ,Invesco Golden Dragon China ETF,Q
 PGRI,Putnam International Stock ETF,P
 PGRO,Putnam Focused Large Cap Growth ETF,P
+PGRW,Principal Growth ETF,Z
 PGX,Invesco Preferred ETF,P
 PHDG,Invesco S&P 500 Downside Hedged ETF,P
 PHEQ,Parametric Hedged Equity ETF,P
@@ -3791,6 +3882,7 @@ PINK,Simplify Health Care ETF,P
 PIO,Invesco Global Water ETF,Q
 PIPE,Invesco SteelPath MLP & Energy Infrastructure ETF,Z
 PIT,VanEck Commodity Strategy ETF,Z
+PIVT,VanEck Pivotal Trends ETF,Q
 PIZ,Invesco Dorsey Wright Developed Markets Momentum ETF,Q
 PJAN,Innovator U.S. Equity Power Buffer ETF - January,Z
 PJFG,PGIM Jennison Focused Growth ETF,P
@@ -3842,6 +3934,7 @@ PNOV,Innovator U.S. Equity Power Buffer ETF - November,Z
 PNQI,Invesco Nasdaq Internet ETF,Q
 POCT,Innovator U.S. Equity Power Buffer ETF - October,Z
 POEL,Defiance Daily Target 2X Long POET ETF,Z
+POLS,Quantify Quiver Political Capital ETF,P
 POMG,PRIMECAP Odyssey Discovery ETF,P
 POW,VistaShares Electrification Supercycle ETF,P
 POWA,Invesco Bloomberg Pricing Power ETF,P
@@ -3868,6 +3961,7 @@ PRAM,Defiance Memory & Photonics ETF,Z
 PRAY,FIS Christian Stock Fund,P
 PRCS,Parnassus Core Select ETF,N
 PREF,Principal Spectrum Preferred Securities Active ETF,P
+PREI,PGIM US Real Estate ETF,Z
 PRF,Invesco RAFI US 1000 ETF,P
 PRFD,PIMCO Preferred and Capital Securities Active Exchange-Traded Fund,P
 PRFZ,Invesco RAFI US 1500 Small-Mid ETF,Q
@@ -3990,6 +4084,7 @@ QBTZ,Defiance Daily Target 2x Short QBTS ETF,Q
 QBUF,Innovator Nasdaq-100 10 Buffer ETF Quarterly,Q
 QBUL,TrueShares Quarterly Bull Hedge ETF,Z
 QBY,GraniteShares YieldBoost QBTS ETF,Q
+QC,Roundhill Quantum Computing ETF,Z
 QCAP,FT Vest Nasdaq-100 Conservative Buffer ETF - April,Z
 QCJA,FT Vest Nasdaq-100 Conservative Buffer ETF - January,Z
 QCJL,FT Vest Nasdaq-100 Conservative Buffer ETF - July,Z
@@ -4043,6 +4138,8 @@ QMMY,FT Vest Nasdaq-100 Moderate Buffer ETF - May,Z
 QMNV,FT Vest Nasdaq-100 Moderate Buffer ETF - November,Z
 QMOM,Alpha Architect U.S. Quantitative Momentum ETF,Q
 QMY,Corgi Growth & Technology 10% Structured Buffer ETF - May Series,Z
+QNDB,State Street Nasdaq 100 Laddered 10% Buffer ETF,Q
+QNDP,State Street Nasdaq Equity Premium Yield ETF,Q
 QNDX,State Street SPDR Portfolio Nasdaq 100 ETF,Q
 QNTU,Tradr 2X Long QNT Daily ETF,Z
 QNXT,iShares Nasdaq-100 ex Top 30 ETF,Q
@@ -4093,7 +4190,7 @@ QSPT,FT Vest Nasdaq-100 Buffer ETF - September,Z
 QSU,Defiance Daily Target 2X Long QS ETF,P
 QTAC,Q3 All-Season Tactical Advantage ETF,Z
 QTAP,Innovator Growth Accelerated Plus ETF - April,Z
-QTEC,First Trust NASDAQ-100-Technology Sector Index Fund,Q
+QTEC,First Trust NASDAQ-100- Technology Index Fund,Q
 QTJA,Innovator Growth Accelerated Plus ETF - January,Z
 QTJL,Innovator Growth Accelerated Plus ETF - July,Z
 QTOC,Innovator Growth Accelerated Plus ETF - October,Z
@@ -4102,8 +4199,10 @@ QTPI,North Square RCIM Tax-Advantaged Preferred and Income Securities ETF,P
 QTR,Global X NASDAQ 100 Tail Risk ETF,Q
 QTUM,Defiance Quantum ETF,Q
 QTUP,Defiance Long Pure Quantum ETF,Z
+QU,Corgi Bloomberg U.S. Quality ETF,Z
 QUA,Corgi QBTS 2x Daily ETF,Z
 QUAL,iShares MSCI USA Quality Factor ETF,Z
+QUAT,Tradr Triple Threat 2X Long Quantum Daily ETF,Z
 QUBX,Tradr 2X Long QUBT Daily ETF,Z
 QUIZ,Zacks Quality International ETF,P
 QUS,State Street SPDR MSCI USA StrategicFactors ETF,P
@@ -4140,7 +4239,6 @@ RBLU,T-REX 2X Long RBLX Daily Target ETF,Z
 RBLY,YieldMax RBLX Option Income Strategy ETF,P
 RBTX,iShares Future Robotics and Related Technologies Active ETF,P
 RBUF,Innovator U.S. Small Cap 10 Buffer ETF - Quarterly,Z
-RCAX,Defiance Daily Target 2x Long RCAT ETF,Q
 RCGE,RockCreek Global Equality ETF,Q
 RCLO,Reckoner BBB-B CLO ETF,P
 RCLR,Reckoner BBB-B CLO Reinvesting ETF,P
@@ -4157,8 +4255,9 @@ RDVI,FT Vest Rising Dividend Achievers Target Income ETF,Z
 RDVY,First Trust Rising Dividend Achievers ETF,Q
 RDWU,T-REX 2X Long RDW Daily Target ETF,Z
 RDYY,YieldMax RDDT Option Income Strategy ETF,P
-REAI,Intelligent Real Estate ETF,Q
+RECD,Columbia RECS Laddered Deep Buffer ETF,P
 RECI,Columbia Research Enhanced Core Premium Income ETF,P
+RECM,Columbia RECS Laddered Moderate Buffer ETF,P
 RECS,Columbia Research Enhanced Core ETF,P
 REET,iShares Global REIT ETF,P
 REFA,Columbia Research Enhanced International Equity ETF,P
@@ -4213,8 +4312,6 @@ RJDI,RJ Eagle GCM Dividend Select Income ETF,P
 RJMI,RJ Eagle Municipal Income ETF,P
 RJVI,RJ Eagle Vertical Income ETF,P
 RKLX,Defiance Daily Target 2X Long RKLB ETF,Q
-RKLZ,Defiance Daily Target 2x Short RKLB ETF,Q
-RKNG,Defiance Retail Kings ETF,Q
 RKSG,Ruk Strategic Growth ETF,P
 RKX,Corgi RKLB 2x Daily ETF,Z
 RLY,State Street Multi-Asset Real Return ETF,P
@@ -4281,7 +4378,6 @@ RSSL,Global X Russell 2000 ETF,P
 RSST,Return Stacked U.S. Stocks & Managed Futures ETF,Z
 RSSX,Return Stacked U.S. Stocks & Gold/Bitcoin ETF,Z
 RSSY,Return Stacked U.S. Stocks & Futures Yield ETF,Z
-RTAI,Rareview Tax Advantaged Income ETF,Z
 RTH,VanEck Retail ETF,Q
 RTHY,F/m Long-Term Treasury Inflation-Protected Security (TIPS) ETF,Q
 RTOO,VistaShares Robotics Supercycle ETF,P
@@ -4294,7 +4390,7 @@ RUSC,Russell Investments U.S. Small Cap Equity ETF,Q
 RVER,Trenchless Fund ETF,P
 RVNL,GraniteShares 2x Long RIVN Daily ETF,Q
 RVNU,Xtrackers Municipal Infrastructure Revenue Bond Active ETF,P
-RW,Rainwater Equity ETF,P
+RW,Rainwater Equity ETF,Q
 RWEM,Rayliant Wilshire NxtGen Emerging Markets Equity ETF,P
 RWIN,Rayliant NxtGen Multifactor International Equity ETF,Q
 RWJ,Invesco S&P SmallCap 600 Revenue ETF,P
@@ -4317,6 +4413,7 @@ SAGP,Strategas Global Policy Opportunities ETF,P
 SALI,Schroders US Autocallable Ladder Income ETF,P
 SAMM,Strategas Macro Momentum ETF,P
 SAMT,Strategas Macro Thematic Opportunities ETF,P
+SAMU,Leverage Shares Samsung Group ETF,Z
 SAPH,SAP SE ADRhedged,P
 SARK,Tradr 1X Short Innovation Daily ETF,Q
 SASS,M.D. Sass Concentrated Value ETF,P
@@ -4330,7 +4427,6 @@ SBIL,Simplify Government Money Market ETF,P
 SBIO,ALPS Medical Breakthroughs ETF,P
 SBIT,ProShares UltraShort Bitcoin ETF,P
 SBND,Columbia Short Duration Bond ETF,P
-SBTU,T-REX 2X Long SBET Daily Target ETF,Z
 SCA,GraniteShares Autocallable SMCI ETF,Q
 SCAP,Infrastructure Capital Small Cap Income ETF,P
 SCAU,Corgi U.S. Small-Cap 15% Structured Buffer ETF - August Series,Z
@@ -4340,6 +4436,7 @@ SCDS,JPMorgan Fundamental Data Science Small Core ETF,Q
 SCDV,Bahl & Gaynor Small Cap Dividend ETF,P
 SCEC,Sterling Capital Enhanced Core Bond ETF,Z
 SCEP,Sterling Capital Hedged Equity Premium Income ETF,Z
+SCFL,Sterling Capital Large Cap Value Focused Factor ETF,Z
 SCHA,Schwab U.S. Small-Cap ETF,P
 SCHB,Schwab U.S. Broad Market ETF,P
 SCHC,Schwab International Small-Cap Equity ETF,P
@@ -4369,16 +4466,20 @@ SCLZ,Swan Enhanced Dividend Income ETF,Z
 SCMB,Schwab Municipal Bond ETF,P
 SCMC,Sterling Capital Multi-Strategy Income ETF,Z
 SCMY,Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series,Z
+SCNC,Sterling Capital North Carolina Intermediate Tax-Free ETF,Z
 SCNM,Sterling Capital National Municipal Bond ETF,Z
 SCO,ProShares UltraShort Bloomberg Crude Oil,P
 SCOP,Sprott Physical Copper Trust Units,P
 SCOW,Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF,Z
 SCSB,Sterling Capital Short Duration Bond ETF,Z
 SCSE,Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series,Z
+SCSV,Sterling Capital Small Cap Value ETF,Z
 SCUB,Sterling Capital Ultra Short Bond ETF,Z
 SCUS,Schwab Ultra-Short Income ETF,P
+SCVA,Sterling Capital Virginia Intermediate Tax-Free ETF,Z
 SCYB,Schwab High Yield Bond ETF,P
 SCZ,iShares MSCI EAFE Small-Cap ETF,Q
+SDC,KICK Space Data Center & Infrastructure Index ETF,Q
 SDCI,USCF SummerHaven Dynamic Commodity Strategy No K-1 Fund,P
 SDCP,Virtus Newfleet Short Duration Core Plus Bond ETF,P
 SDD,ProShares UltraShort SmallCap600,P
@@ -4418,7 +4519,7 @@ SEPC,Corgi U.S. Equities 10% Structured Buffer ETF - September Series,Z
 SEPI,Shelton Equity Premium Income ETF,P
 SEPM,FT Vest U.S. Equity Max Buffer ETF - September,Z
 SEPP,PGIM S&P 500 Buffer 12 ETF - September,Z
-SEPQ,STF Tactical Growth & Income ETF,Q
+SEPQ,Shelton Tactical Growth & Income ETF,P
 SEPT,AllianzIM U.S. Large Cap Buffer10 Sep ETF,Z
 SEPU,AllianzIM U.S. Equity Buffer15 Uncapped Sep ETF,Z
 SEPW,AllianzIM U.S. Large Cap Buffer20 Sep ETF,Z
@@ -4438,6 +4539,7 @@ SFYF,SoFi Social 50 ETF,P
 SFYI,SoFi Social 50 Income ETF,P
 SGDJ,Sprott Junior Gold Miners ETF,P
 SGDM,Sprott Gold Miners ETF,P
+SGIV,Significance Capital Enhanced Alpha ETF,Z
 SGLC,SGI U.S. Large Cap Core ETF,P
 SGOL,abrdn Physical Gold Shares ETF,P
 SGOV,iShares 0-3 Month Treasury Bond ETF,N
@@ -4450,10 +4552,10 @@ SHAG,WisdomTree Yield Enhanced U.S. Short-Term Aggregate Bond Fund,Z
 SHDG,Soundwatch Hedged Equity ETF,Z
 SHE,State Street SPDR MSCI USA Gender Diversity ETF,P
 SHEH,Shell plc ADRhedged,P
+SHLA,Global X Asia Defense Tech ETF,P
 SHLD,Global X Defense Tech ETF,P
 SHM,State Street SPDR Nuveen ICE Short Term Municipal Bond ETF,P
-SHNY,"MicroSectors Gold 3X Leveraged ETNs due January 29, 2043",P
-SHOC,Strive U.S. Semiconductor ETF,N
+SHOC,Strive U.S. Semiconductor ETF,P
 SHPP,Pacer Industrials and Logistics ETF,P
 SHPU,Direxion Daily SHOP Bull 2X ETF,Q
 SHRD,Arimathea Catholic Core Bond ETF,P
@@ -4471,12 +4573,14 @@ SIHY,Harbor Ares Systematic High Yield ETF,P
 SIJ,ProShares UltraShort Industrials,P
 SIL,Global X Silver Miners ETF,P
 SILJ,Amplify Junior Silver Miners ETF,P
+SIMI,American Beacon SiM High Income ETF,P
 SIMS,State Street SPDR S&P Kensho Intelligent Structures ETF,P
 SIMX,Corgi SIMO 2x Daily ETF,Z
 SIO,Touchstone Strategic Income ETF,P
 SIOO,VistaShares Target 15 S&P 100 Distribution ETF,P
 SITX,Tradr 2X Long SITM Daily ETF,Z
 SIVR,abrdn Physical Silver Shares ETF,P
+SIX,Global X Magnificent Six ETF,Z
 SIXA,ETC 6 Meridian Mega Cap Equity ETF,P
 SIXD,AllianzIM U.S. Large Cap 6 Month Buffer10 Jun/Dec ETF,Z
 SIXF,AllianzIM U.S. Large Cap 6 Month Buffer10 Feb/Aug ETF,Z
@@ -4495,9 +4599,8 @@ SJNK,State Street SPDR Bloomberg Short Term High Yield Bond ETF,P
 SK,Corgi SK hynix 2x Daily ETF,Z
 SKDD,GraniteShares 2x Short SK Hynix Daily ETF,Q
 SKF,ProShares UltraShort Financials,P
-SKHA,Tradr 2X Long SK hynix Daily ETF,Z
+SKHH,Leverage Shares SK Group ETF,Z
 SKHL,Direxion Daily SK Hynix Bull 2X ETF,P
-SKHN,Tradr 2X Short SK hynix Daily ETF,Z
 SKHQ,Leverage Shares 2X Short Sk Hynix Daily ETF,Z
 SKHU,ProShares Ultra SK hynix,P
 SKHX,Leverage Shares 2X Long SK Hynix Daily ETF,Z
@@ -4515,6 +4618,7 @@ SLQD,iShares 0-5 Year Investment Grade Corporate Bond ETF,Q
 SLTY,YieldMax Ultra Short Option Income Strategy ETF,P
 SLV,iShares Silver Trust,P
 SLVI,NEOS Silver High Income ETF,Z
+SLVK,3x Silver ETF,Z
 SLVO,"ETRACS Silver Shares Covered Call ETNs due April 21, 2033",Q
 SLVP,iShares MSCI Global Silver and Metals Miners ETF,Z
 SLVR,Sprott Silver Miners & Physical Silver ETF,Q
@@ -4535,6 +4639,7 @@ SMCP,SMART Mid Cap ETF,P
 SMCX,Defiance Daily Target 2X Long SMCI ETF,Q
 SMCY,YieldMax SMCI Option Income Strategy ETF,P
 SMCZ,Defiance Daily Target 2X Short SMCI ETF,Q
+SMDC,Nomura Small and Mid Cap ETF,P
 SMDD,UltraPro Short MidCap400,P
 SMDV,ProShares Russell 2000 Dividend Growers ETF,Z
 SMDX,Intech S&P Small-Mid Cap Diversified Alpha ETF,P
@@ -4597,20 +4702,20 @@ SOLM,Amplify Solana 3% Monthly Option Income ETF,Z
 SOLT,2x Solana ETF,Q
 SOLZ,Solana ETF,Q
 SOUX,Defiance Daily Target 2X Long SOUN ETF,Q
-SOVF,Sovereign's Capital Flourish Fund,P
 SOXL,Direxion Daily Semiconductor Bull 3X ETF,P
 SOXQ,Invesco PHLX Semiconductor ETF,Q
 SOXS,Direxion Daily Semiconductor Bear 3X ETF,P
 SOXX,iShares PHLX SOX Semiconductor Sector Index Fund,Q
 SOXY,YieldMax Target 12 Semiconductor Option Income ETF,P
 SOYB,Teucrium Soybean Fund ETV,P
-SPAB,State Street SPDR Portfolio Aggregate Bond ETF,P
+SPAB,State Street SPDR Portfolio Aggregate Bond Index ETF,P
 SPAL,GraniteShares 2x Long SpaceX Daily ETF,Z
 SPAM,Themes Cybersecurity ETF,Q
 SPAQ,Horizon Kinetics SPAC Active ETF,Q
+SPAT,Tradr Triple Threat 2X Long Space Daily ETF,Z
 SPAX,T-REX 2X Long SPCX Daily Target ETF,P
 SPBC,Simplify US Equity PLUS Bitcoin Strategy ETF,Q
-SPBO,State Street SPDR Portfolio Corporate Bond ETF,P
+SPBO,State Street SPDR Portfolio Corporate Bond Index ETF,P
 SPBU,AllianzIM Buffer15 Uncapped Allocation ETF,Z
 SPBW,AllianzIM Buffer20 Allocation ETF,Z
 SPBX,AllianzIM 6 Month Buffer10 Allocation ETF,Z
@@ -4627,6 +4732,7 @@ SPCU,Defiance Daily Target 2X Long SPCX ETF,Z
 SPD,Simplify US Equity PLUS Downside Convexity ETF,P
 SPDF,Defender Risk Adaptive 500 ETF,Z
 SPDG,State Street SPDR Portfolio S&P Sector Neutral Dividend ETF,P
+SPDI,SP Funds Equity Income ETF,P
 SPDN,Direxion Daily S&P 500 Bear 1X ETF,P
 SPDV,AAM S&P 500 High Dividend Value ETF,P
 SPDW,State Street SPDR Portfolio Developed World ex-US ETF,P
@@ -4638,32 +4744,33 @@ SPGP,Invesco S&P 500 GARP ETF,P
 SPHB,Invesco S&P 500 High Beta ETF,P
 SPHD,Invesco S&P 500 High Dividend Low Volatility ETF,P
 SPHQ,Invesco S&P 500 Quality ETF,P
-SPHY,State Street SPDR Portfolio High Yield Bond ETF,P
-SPIB,State Street SPDR Portfolio Intermediate Term Corporate Bond ETF,P
+SPHY,State Street SPDR Portfolio High Yield Bond Index ETF,P
+SPIB,State Street SPDR Portfolio Intermediate Term Corporate Bond Index ETF,P
 SPIN,State Street US Equity Premium Income ETF,Z
-SPIP,State Street SPDR Portfolio TIPS ETF,P
+SPIP,State Street SPDR Portfolio TIPS Index ETF,P
 SPIT,F/m Emerald Special Situations ETF,Q
-SPLB,State Street SPDR Portfolio Long Term Corporate Bond ETF,P
+SPLB,State Street SPDR Portfolio Long Term Corporate Bond Index ETF,P
 SPLS,PIMCO US Stocks PLUS Active Bond Exchange-Traded Fund,Z
 SPLV,Invesco S&P 500 Low Volatility ETF,P
-SPMB,State Street SPDR Portfolio Mortgage Backed Bond ETF,P
+SPMB,State Street SPDR Portfolio Mortgage Backed Bond Index ETF,P
 SPMD,State Street SPDR Portfolio S&P 400 Mid Cap ETF,P
 SPMO,Invesco S&P 500 Momentum ETF,P
 SPOG,Leverage Shares 2X Long SPOT Daily ETF,Q
 SPPP,Sprott Physical Platinum and Palladium Trust,P
 SPRE,SP Funds S&P Global REIT Sharia ETF,P
 SPRX,Spear Alpha ETF,Q
-SPSB,State Street SPDR Portfolio Short Term Corporate Bond ETF,P
+SPSB,State Street SPDR Portfolio Short Term Corporate Bond Index ETF,P
 SPSK,SP Funds Dow Jones Global Sukuk ETF,P
 SPSM,State Street SPDR Portfolio S&P 600 Small Cap ETF,P
-SPTB,State Street SPDR Portfolio Treasury ETF,P
+SPTB,State Street SPDR Portfolio Treasury Index ETF,P
 SPTE,SP Funds S&P Global Technology ETF,P
-SPTI,State Street SPDR Portfolio Intermediate Term Treasury ETF,P
-SPTL,State Street SPDR Portfolio Long Term Treasury ETF,P
+SPTI,State Street SPDR Portfolio Intermediate Term Treasury Index ETF,P
+SPTL,State Street SPDR Portfolio Long Term Treasury Index ETF,P
 SPTM,State Street SPDR Portfolio S&P 1500 Composite Stock Market ETF,P
-SPTS,State Street SPDR Portfolio Short Term Treasury ETF,P
-SPTU,State Street SPDR Portfolio Ultra Short T-Bill ETF,P
+SPTS,State Street SPDR Portfolio Short Term Treasury Index ETF,P
+SPTU,State Street SPDR Portfolio Ultra Short T-Bill Index ETF,P
 SPUC,Simplify US Equity Income ETF,P
+SPUR,SP Funds S&P U.S. Small Cap ETF,P
 SPUS,SP Funds S&P 500 Sharia Industry Exclusions ETF,P
 SPUT,Innovator Equity Premium Income - Daily PutWrite ETF,P
 SPUU,Direxion Daily S&P 500 Bull 2X ETF,P
@@ -4680,12 +4787,14 @@ SPXU,ProShares UltraPro Short S&P500,P
 SPXV,ProShares S&P 500 Ex-Health Care ETF,P
 SPY,State Street SPDR S&P 500 ETF Trust,P
 SPYA,Twin Oak Endure ETF,Z
+SPYB,State Street S&P 500 Laddered 10% Buffer ETF,P
 SPYC,Simplify US Equity PLUS Convexity ETF,P
 SPYD,State Street SPDR Portfolio S&P 500 High Dividend ETF,P
 SPYG,State Street SPDR Portfolio S&P 500 Growth ETF,P
 SPYH,NEOS S&P 500 Hedged Equity Income ETF,Z
 SPYI,NEOS S&P 500 High Income ETF,Z
 SPYM,State Street SPDR Portfolio S&P 500 ETF,P
+SPYP,State Street US Equity Premium Yield ETF,P
 SPYQ,Tradr 2X Long SPY Quarterly ETF,Q
 SPYT,Defiance S&P 500 Target Income ETF,P
 SPYU,"MAX S&P 500 4X Leveraged ETNs due October 30, 2043",P
@@ -4702,7 +4811,6 @@ SRET,Global X SuperDividend REIT ETF,Q
 SRHQ,SRH U.S. Quality GARP ETF,P
 SRHR,SRH REIT Covered Call ETF,P
 SRLN,State Street Blackstone Senior Loan ETF,P
-SROI,Calamos Antetokounmpo Global Sustainable Equities ETF,P
 SRS,ProShares UltraShort Real Estate,P
 SRTY,ProShares UltraPro Short Russell2000,P
 SRVR,Pacer Data & Infrastructure Real Estate ETF,P
@@ -4733,16 +4841,16 @@ STOT,State Street DoubleLine Short Duration Total Return Tactical ETF,Z
 STOX,Horizon Core Equity ETF,Z
 STPZ,PIMCO 1-5 Year U.S. TIPS Index Exchange-Traded Fund,P
 STRN,SMART Trend 25 ETF,P
-STSM,Defiance Daily Target 2X Short TSM ETF,P
-STXD,Strive 1000 Dividend Growth ETF,N
-STXE,Strive Emerging Markets Ex-China ETF,N
-STXF,Strive 500 ETF,N
-STXG,Strive 1000 Growth ETF,N
-STXK,Strive Small-Cap ETF,N
+STSY,iShares Systematic Treasury Active ETF,Z
+STXD,Strive 1000 Dividend Growth ETF,P
+STXE,Strive Emerging Markets Ex-China ETF,P
+STXF,Strive 500 ETF,P
+STXG,Strive 1000 Growth ETF,P
+STXK,Strive Small-Cap ETF,P
 STXL,Defiance Daily Target 2x Long STX ETF,Z
-STXT,Strive Total Return Bond ETF,N
+STXT,Strive Total Return Bond ETF,P
 STXU,Leverage Shares 2X Long STX Daily ETF,Z
-STXV,Strive 1000 Value ETF,N
+STXV,Strive 1000 Value ETF,P
 STXX,Tradr 2X Long STX Daily ETF,Z
 STYL,Corgi Lifestyle Brands ETF,Z
 SUB,iShares Short-Term National Muni Bond ETF,P
@@ -4769,7 +4877,7 @@ SYSB,iShares Systematic Bond ETF,Z
 SYZ,Lazard US Systematic Small Cap Equity ETF,Q
 SZK,ProShares UltraShort Consumer Staples,P
 TABD,Transamerica Bond Active ETF,P
-TACK,Fairlead Tactical Sector ETF,P
+TACK,Amplify Fairlead Tactical Sector ETF,P
 TACN,T. Rowe Price Active Core International Equity ETF,P
 TACU,T. Rowe Price Active Core U.S. Equity ETF,P
 TAFI,AB Tax-Aware Short Duration Municipal ETF,P
@@ -4778,6 +4886,7 @@ TAFM,AB Tax-Aware Intermediate Municipal ETF,P
 TAGG,T. Rowe Price QM U.S. Bond ETF,P
 TAGS,Teucrium Agricultural Fund ETV,P
 TAIL,Cambria Tail Risk ETF,Z
+TAIV,Transamerica International Equity Active ETF,P
 TAJX,Corgi India 2x Daily ETF,Z
 TALV,Transamerica Large Value Active ETF,P
 TAN,Invesco Solar ETF,P
@@ -4794,10 +4903,12 @@ TAXS,Northern Trust Short-Term Tax-Exempt Bond ETF,Q
 TAXT,Northern Trust Tax-Exempt Bond ETF,Q
 TAXX,BondBloxx IR+M Tax-Aware Short Duration ETF,P
 TBF,ProShares Short 20+ Year Treasury,P
+TBFB,The Brinsmere Fund - Balanced ETF,P
 TBFC,The Brinsmere Fund  Conservative ETF,P
 TBFG,The Brinsmere Fund Growth ETF,P
 TBG,TBG Dividend Focus ETF,P
 TBIL,F/m US Treasury 3 Month Bill Fund,Q
+TBIT,21shares Bitcoin ETF,Z
 TBJL,Innovator 20  Year Treasury Bond 9 Buffer ETF - July,Z
 TBLL,Invesco Short Term Treasury ETF,P
 TBLU,Tortoise Global Water ETF,N
@@ -4834,7 +4945,6 @@ TEC,Harbor Transformative Technologies ETF,P
 TECB,iShares U.S. Tech Breakthrough Multisector ETF,P
 TECL,Direxion Daily Technology Bull 3X ETF,P
 TECS,Direxion Technology Bear 3X ETF,P
-TECY,GraniteShares YieldBOOST Technology ETF,Q
 TEK,iShares Technology Opportunities Active ETF,P
 TEKX,State Street Galaxy Transformative Tech Accelerators ETF,Q
 TEKY,Lazard Next Gen Technologies ETF,Q
@@ -4851,16 +4961,15 @@ TEQI,T. Rowe Price Equity Income ETF,P
 TERC,Corgi TER 2x Daily ETF,Z
 TERG,Leverage Shares 2X Long TER Daily ETF,Q
 TESC,Corgi TSLA 2x Daily ETF,Z
-TESL,Simplify Volt TSLA Revolution ETF,P
 TEST,YieldMax TSLA Performance & Distribution Target 25 ETF,Z
 TETH,21Shares Ethereum ETF,Z
-TEUP,T-REX 2X Long TE Daily Target ETF,Z
 TEXN,iShares Texas Equity ETF,Q
 TEXU,Direxion Daily Energy Top 5 Bull 2X ETF,P
 TEXX,Horizon Kinetics Texas ETF,Q
 TFFI,Chesapeake Trend-Following Fixed Income ETF,P
 TFGZ,Thornburg Focus Growth Fund,Q
 TFI,State Street SPDR Nuveen ICE Municipal Bond ETF,P
+TFIX,T. Rowe Price Capital Appreciation Fixed Income ETF,P
 TFJL,Innovator 20  Year Treasury Bond 5 Floor ETF - July,Z
 TFLO,iShares Treasury Floating Rate Bond ETF,P
 TFLR,T. Rowe Price Floating Rate ETF,P
@@ -4871,6 +4980,7 @@ TGLR,Wedbush LAFFER TENGLER New Era Value ETF,P
 TGRT,T. Rowe Price Growth ETF,P
 TGRW,T. Rowe Price Growth Stock ETF,P
 TGRZ,China AI Tigers LLM ETF,Q
+THCR,THOR Conservative Risk Dynamic ETF,N
 THD,iShares MSCI Thailand ETF,P
 THEQ,T. Rowe Price Hedged Equity ETF,P
 THIR,THOR Index Rotation ETF,N
@@ -4878,7 +4988,6 @@ THLV,THOR Equal Weight Low Volatility ETF,N
 THMR,THOR AdaptiveRisk Dynamic ETF,N
 THMZ,Lazard Equity Megatrends ETF,Q
 THNQ,ROBO Global Artificial Intelligence ETF,P
-THNR,Amplify Weight Loss Drug & Treatment ETF,P
 THOR,Thornburg Premium Income Builder ETF,P
 THRO,iShares U.S. Thematic Rotation Active ETF,P
 THRU,Tema Commodity Infrastructure ETF,F
@@ -4919,7 +5028,6 @@ TKNZ,T. Rowe Price Active Crypto ETF,P
 TLA,GraniteShares Autocallable TSLA ETF,Q
 TLCE,Thrivent Large Cap Stock ETF,Q
 TLCI,Touchstone International Equity ETF,P
-TLDR,The Laddered T-Bill ETF,Z
 TLG,Touchstone Large Company Growth ETF,Q
 TLH,iShares 10-20 Year Treasury Bond ETF,P
 TLIE,American Beacon The London Company Income Equity ETF,P
@@ -4945,14 +5053,17 @@ TMFX,Motley Fool Next Index ETF,Z
 TMGN,TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF,Z
 TMH,Toyota Motor Corporation ADRhedged,P
 TMID,T. Rowe Price Mid Cap Equity Research ETF,Q
+TMKR,TIME Korea Active ETF,P
 TMLP,Tortoise MLP ETF,P
 TMNL,T. Rowe Price Long Municipal Income ETF,Q
 TMNS,T. Rowe Price Short Municipal Income ETF,Q
+TMQQ,TIME Nasdaq Active ETF,P
+TMSD,Thornburg Short Municipal Income ETF,P
 TMSF,T. Rowe Price Multi-Sector Income ETF,Q
 TMSL,T. Rowe Price Small-Mid Cap ETF,P
+TMUN,Thornburg Municipal Income ETF,P
 TMV,Direxion Daily 20-Year Treasury Bear 3X,P
 TMVE,Thrivent Mid Cap Value ETF,P
-TMYY,GraniteShares YieldBOOST TSM ETF,Q
 TNA,Direxion Small Cap Bull 3X ETF,P
 TNGY,Tortoise Energy ETF,N
 TNTW,Corgi FTSE 10-20 Year U.S. Treasury Bond ETF,Z
@@ -4965,6 +5076,7 @@ TOGA,Managed Portfolio Series Tremblant Global ETF,P
 TOK,iShares MSCI Kokusai ETF,P
 TOLL,Tema Monopolies and Oligopolies ETF,Z
 TOLZ,ProShares DJ Brookfield Global Infrastructure ETF,P
+TOOO,Corgi Bloomberg 2000 ETF,Z
 TOPC,iShares S&P 500 3% Capped ETF,P
 TOPT,iShares Top 20 U.S. Stocks ETF,P
 TOPW,Roundhill Top WeeklyPay ETF,Z
@@ -4998,6 +5110,7 @@ TRFK,Pacer Data and Digital Revolution ETF,P
 TRFM,AAM Transformers ETF,P
 TRIL,VegaShares Trillions ETF,Z
 TRIO,MC Trio Equity Buffered ETF,Z
+TRLL,Direxion Trillions ETF,P
 TRND,Pacer Trendpilot Fund of Funds ETF,P
 TROT,Invesco MSCI Treasury Duration Rotation ETF,P
 TRPA,Hartford AAA CLO ETF,Z
@@ -5057,7 +5170,6 @@ TSSD,Truth Social American Security & Defense ETF,P
 TSUI,21Shares Sui Staking ETF,Q
 TSXD,Direxion Daily Semiconductors Top 5 Bear 2X ETF,P
 TSXU,Direxion Daily Semiconductors Top 5 Bull 2X ETF,P
-TSYW,Roundhill Treasury Bond WeeklyPay ETF,Z
 TSYX,TSPY Lift ETF,Q
 TSYY,GraniteShares YieldBOOST TSLA ETF,Q
 TTDU,T-REX 2X Long TTD Daily Target ETF,Z
@@ -5069,7 +5181,6 @@ TTTT,Corgi FTSE U.S. TIPS Bond ETF,Z
 TTXD,Direxion Daily Technology Top 5 Bear 2X ETF,P
 TTXU,Direxion Daily Technology Top 5 Bull 2X ETF,P
 TUA,Simplify Short Term Treasury Futures Strategy ETF,P
-TUG,STF Tactical Growth ETF,Q
 TUR,iShares MSCI Turkey ETF,Q
 TURF,T. Rowe Price Natural Resources ETF,Q
 TUSB,Thrivent Ultra Short Bond ETF,P
@@ -5094,19 +5205,17 @@ TYD,Direxion Daily 10-Yr Treasury Bull 3x Shrs,P
 TYLD,Cambria Tactical Yield ETF,Z
 TYLG,Global X Information Technology Covered Call & Growth ETF,P
 TYO,Direxion Daily 10-Yr Treasury Bear 3x Shrs,P
-TYYY,xETFs TSLA Daily Income ETF,P
 TZA,Direxion Small Cap Bear 3X ETF,P
 UAE,iShares MSCI UAE ETF,Q
 UAPR,Innovator U.S. Equity Ultra Buffer ETF - April,Z
 UAUG,Innovator U.S. Equity Ultra Buffer ETF - August,Z
 UB,Corgi FTSE U.S. Treasury Bond ETF,Z
-UBEW,Roundhill UBER WeeklyPay ETF,Z
 UBIQ,AAM Ubiquitous ETF,P
 UBND,VictoryShares Core Plus Bond ETF,Q
 UBOT,"Direxion Daily Robotics, Artificial Intelligence & Automation Index Bull 2X ETF",P
 UBR,ProShares Ultra MSCI Brazil Capped,P
 UBRL,GraniteShares 2x Long UBER Daily ETF,Q
-UBT,ProShares Ultra 20+ Year Treasury,P
+UBT,ProShares Ultra 20 Year Treasury,P
 UCBG,State Street SPDR UC Investments 90/10 Endowment Strategy Index ETF,P
 UCC,ProShares Ultra Consumer Discretionary,P
 UCO,ProShares Ultra Bloomberg Crude Oil,P
@@ -5115,7 +5224,6 @@ UCOP,ProShares Ultra Copper K-1 Free ETF,P
 UCRD,VictoryShares Corporate Bond ETF,Q
 UCTX,Corgi UCTT 2x Daily ETF,Z
 UDEC,Innovator U.S. Equity Ultra Buffer ETF - December,Z
-UDI,USCF Dividend Income Fund,P
 UDIV,Franklin U.S. Core Dividend Tilt Index ETF,P
 UDN,Invesco DB USD Index Bearish ETF,P
 UDOW,ProShares UltraPro Dow30,P
@@ -5137,13 +5245,11 @@ UJUL,Innovator U.S. Equity Ultra Buffer ETF - July,Z
 UJUN,Innovator U.S. Equity Ultra Buffer ETF - June,Z
 ULE,ProShares Ultra Euro,P
 ULST,State Street Ultra Short Term Bond ETF,P
-ULTI,REX IncomeMax Option Strategy ETF,Q
 ULTY,YieldMax Ultra Option Income Strategy ETF,P
 ULVM,VictoryShares US Value Momentum ETF,Q
 UMAL,Defiance Daily Target 2X Long UMAC ETF,Z
 UMAR,Innovator U.S. Equity Ultra Buffer ETF - March,Z
 UMAY,Innovator U.S. Equity Ultra Buffer ETF - May,Z
-UMCU,Tradr 2X Long UMC Daily ETF,Z
 UMCX,Corgi UMC 2x Daily ETF,Z
 UMDD,UltraPro MidCap400,P
 UMI,USCF Midstream Energy Income Fund ETF,P
@@ -5152,7 +5258,6 @@ UN,Corgi UNH 2x Daily ETF,Z
 UNG,United States Natural Gas Fund LP,P
 UNHG,Leverage Shares 2X Long UNH Daily ETF,Q
 UNHU,Direxion Daily UNH Bull 2X ETF,P
-UNHW,Roundhill UNH WeeklyPay ETF,Z
 UNIY,WisdomTree Voya Yield Enhanced USD Universal Bond Fund,Q
 UNL,United States 12 Month Natural Gas Fund,P
 UNOV,Innovator U.S. Equity Ultra Buffer ETF - November,Z
@@ -5187,12 +5292,10 @@ USCL,iShares Climate Conscious & Transition MSCI USA ETF,Q
 USD,ProShares Ultra Semiconductors,P
 USDU,WisdomTree Bloomberg U.S. Dollar Bullish Fund,P
 USDX,SGI Enhanced Core ETF,Q
-USE,USCF Energy Commodity Strategy Absolute Return Fund,P
 USEP,Innovator U.S. Equity Ultra Buffer ETF - September,Z
 USEW,Cambria US EW ETF,Z
 USFE,First Eagle US Equity ETF,P
 USFR,WisdomTree Floating Rate Treasury Fund,P
-USG,USCF Gold Strategy Plus Income Fund,P
 USGG,Leverage Shares 2X Long USAR Daily ETF,Q
 USGX,Corgi U.S. Growth 2x Daily ETF,Z
 USHY,iShares Broad USD High Yield Corporate Bond ETF,Z
@@ -5238,7 +5341,7 @@ UUUG,Leverage Shares 2X Long UUUU Daily ETF,Q
 UVIX,2x Long VIX Futures ETF,Z
 UVXY,ProShares Ultra VIX Short Term Futures ETF,Z
 UWM,ProShares Ultra Russell2000,P
-UX,Roundhill Uranium ETF,Z
+UWTU,"Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046",P
 UXAP,FT Vest U.S. Equity Uncapped Accelerator ETF - April,Z
 UXI,ProShares Ultra Industrials,P
 UXJA,FT Vest U.S. Equity Uncapped Accelerator ETF - January,Z
@@ -5269,7 +5372,6 @@ VBCJ,Vanguard Target Maturity 2036 Corporate Bond ETF,Q
 VBIL,Vanguard 0-3 Month Treasury Bill ETF,Q
 VBK,Vanguard Morningstar Small-Cap Growth ETF,P
 VBNB,VanEck BNB ETF,Q
-VBND,Vident U.S. Bond Strategy ETF,P
 VBR,Vanguard Morningstar Small-Cap Value ETF,P
 VCEB,Vanguard ESG U.S. Corporate Bond ETF,Z
 VCHY,Vanguard U.S. High-Yield Corporate Bond Index ETF,Z
@@ -5294,9 +5396,10 @@ VEGA,AdvisorShares STAR Global Buy-Write ETF,P
 VEGI,iShares MSCI Agriculture Producers ETF,P
 VEGN,US Vegan Climate ETF,Z
 VEGX,International Vegan Climate ETF,Z
-VELL,Defiance Daily Target 2X Long VELO ETF,Z
 VEM,Virtus Emerging Markets Dividend ETF,P
+VEMB,Vanguard Emerging Markets Bond Active ETF,Z
 VEMY,Virtus Stone Harbor Emerging Markets High Yield Bond ETF,P
+VEN,Teucrium Venezuela Future Opportunities ETF,P
 VETZ,Academy Veteran Bond ETF,P
 VEU,Vanguard FTSE All World Ex US ETF,P
 VEXC,Vanguard Emerging Markets Ex-China ETF,P
@@ -5321,7 +5424,6 @@ VGUS,Vanguard Ultra-Short Treasury ETF,Q
 VGVT,Vanguard Government Securities Active ETF,P
 VHT,Vanguard Health Care ETF,P
 VIAG,Leverage Shares 2X Long VIAV Daily ETF,Z
-VIDI,Vident International Equity Strategy ETF,P
 VIG,Vanguard Div Appreciation ETF,P
 VIGI,Vanguard International Dividend Appreciation ETF,Q
 VIOG,Vanguard S&P Small-Cap 600 Growth ETF,P
@@ -5330,9 +5432,9 @@ VIOV,Vanguard S&P Small-Cap 600 Value ETF,P
 VIS,Vanguard Industrials ETF,P
 VIXM,VIX Mid-Term Futures ETF,Z
 VIXY,VIX Short-Term Futures ETF,Z
+VLOX,Tradr 2X Long VLO Daily ETF,Z
 VLU,State Street SPDR S&P 1500 Value Tilt ETF,P
 VLUE,iShares MSCI USA Value Factor ETF,Z
-VMAX,Hartford US Value ETF,Z
 VMBS,Vanguard Mortgage-Backed Securities ETF,Q
 VMHY,VictoryShares Municipal High Yield ETF,Q
 VMSB,Voya Multi-Sector Income ETF,P
@@ -5393,17 +5495,19 @@ VTI,Vanguard Morningstar Total Stock Market ETF,P
 VTIP,Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares,Q
 VTP,Vanguard Total Inflation-Protected Securities ETF,P
 VTV,Vanguard Morningstar Value ETF,P
+VTVX,XFUNDS Value Income ETF,P
 VTWG,Vanguard Russell 2000 Growth ETF,Q
 VTWO,Vanguard Russell 2000 ETF,Q
 VTWV,Vanguard Russell 2000 Value ETF,Q
 VUG,Vanguard Morningstar Growth ETF,P
 VUS,Virtus US Dividend ETF,P
 VUSB,Vanguard Ultra-Short Bond ETF,Z
-VUSE,Vident U.S. Equity Strategy ETF,P
 VUSG,Vanguard Wellington U.S. Growth Active ETF,Z
 VUSI,Voya Ultra Short Income ETF,P
+VUSM,Vanguard U.S. Small-Mid Cap Active ETF,P
 VUSV,Vanguard Wellington U.S. Value Active ETF,Z
 VV,Vanguard Morningstar Large-Cap ETF,P
+VVPL,Vulcan Value Partners ETF,Z
 VWO,Vanguard FTSE Emerging Markets ETF,P
 VWOB,Vanguard Emerging Markets Government Bond ETF,Q
 VXF,Vanguard Extended Market ETF,P
@@ -5412,6 +5516,7 @@ VYLD,"Inverse VIX Short-Term Futures ETNs due March 22, 2045",P
 VYM,Vanguard High Dividend Yield ETF,P
 VYMI,Vanguard International High Dividend Yield ETF,Q
 WABF,Western Asset Bond ETF,Q
+WAGI,WisdomTree AI Infrastructure Fund,Z
 WAGN,Pabrai Wagons ETF,P
 WAMA,WisdomTree US Adaptive Moving Average Fund,Q
 WANT,Direxion Daily Consumer Discretionary Bull 3X ETF,P
@@ -5420,9 +5525,9 @@ WARP,VanEck Space ETF,Q
 WATS,Corgi Battery Energy Storage Systems ETF,Z
 WBEM,William Blair Emerging Markets Equity ETF,P
 WBIE,William Blair International Equity ETF,P
-WBIF,WBI BullBear Value 3000 ETF,P
-WBIG,WBI BullBear Yield 3000 ETF,P
-WBIL,WBI BullBear Quality 3000 ETF,P
+WBIF,WBI Fundamental Factors Hedged ETF,P
+WBIG,WBI Income Generators Hedged ETF,P
+WBIL,WBI Trend Leaders Hedged ETF,P
 WBIY,WBI Power Factor High Dividend ETF,N
 WBMO,VanEck Wealth Builder ETF,P
 WCAP,WarCap Unconstrained Equity ETF,P
@@ -5449,7 +5554,6 @@ WEAT,Teucrium Wheat Fund ETV,P
 WEBL,Direxion Daily Dow Jones Internet Bull 3X ETF,P
 WEBS,Direxion Daily Dow Jones Internet Bear 3X ETF,P
 WEBX,Corgi Chinese Internet 2x Daily ETF,Z
-WEED,Roundhill Cannabis ETF,Z
 WEEI,Westwood Salient Enhanced Energy Income ETF,Q
 WEEK,Roundhill Weekly T-Bill ETF,Z
 WEEL,Peerless Option Income Wheel ETF,P
@@ -5467,9 +5571,11 @@ WLTG,WealthTrust DBS Long Term Growth ETF,N
 WMSB,Weitz Multisector Bond ETF,P
 WMTI,REX WMT Growth & Income ETF,Z
 WNDR,Corgi Travel & Leisure ETF,Z
+WNTN,Winton Managed Futures ETF,Q
 WNTR,YieldMax MSTR Short Option Income Strategy ETF,P
 WOMN,Impact Shares Women's Empowerment ETF,P
 WOOD,iShares Global Timber & Forestry ETF,Q
+WQLC,Wermers Quantitative U.S. Large Cap ETF,P
 WQTM,WisdomTree Quantum Computing Fund,Z
 WR,Corgi U.S. War Machine ETF,Z
 WRND,NYLIM Global Equity R&D Leaders ETF,Q
@@ -5483,7 +5589,6 @@ WSPC,WisdomTree Space Economy Fund,Q
 WTAI,WisdomTree Artificial Intelligence and Innovation Fund,Z
 WTAL,WisdomTree Global Alpha Fund,F
 WTBN,WisdomTree Bianco Total Return Fund,Q
-WTIB,USCF Oil Plus Bitcoin Strategy Fund,P
 WTID,MicroSectors Energy 3X Inverse Leveraged ETNs,P
 WTIP,WisdomTree Inflation Plus Fund,Q
 WTIU,MicroSectors Energy 3X Leveraged ETNs,P
@@ -5496,11 +5601,10 @@ WTRE,WisdomTree New Economy Real Estate Fund,P
 WTV,WisdomTree U.S. Value Fund,P
 WUGI,AXS Esoterica NextG Economy ETF,Z
 WULX,Tradr 2X Long WULF Daily ETF,Z
+WUN,Corgi Bloomberg U.S. 100 ETF,Z
 WWJD,Inspire International ETF,P
 WX,Corgi All World 2x Daily ETF,Z
 WXET,Teucrium 2x Daily Wheat ETF,P
-WYFL,Defiance Daily Target 2X Long WYFI ETF,Z
-WZRD,Opportunistic Trader ETF,Z
 XA,Corgi AI Cybersecurity ETF,Z
 XAGG,Eaton Vance Income Opportunities ETF,P
 XAGI,Corgi AGIX 2x Daily ETF,Z
@@ -5520,12 +5624,12 @@ XBIX,Corgi U.S. Biotech 2x Daily ETF,Z
 XBJA,Innovator U.S. Equity Accelerated 9 Buffer ETF - January,Z
 XBJL,Innovator U.S. Equity Accelerated 9 Buffer ETF - July,Z
 XBOC,Innovator U.S. Equity Accelerated 9 Buffer ETF - October,Z
-XBOX,Roundhill Ultra Short Duration No Dividend Target ETF,Z
 XBTY,GraniteShares YieldBOOST Bitcoin ETF,Q
 XC,WisdomTree True Emerging Markets Fund,P
 XCCC,BondBloxx CCC-Rated USD High Yield Corporate Bond ETF,P
 XCEM,Columbia EM Core ex-China ETF,P
 XCHG,AB US Equity ETF,P
+XCLO,PGIM Investment Grade CLO ETF,P
 XCNY,State Street SPDR S&P Emerging Markets ex-China ETF,Q
 XCOM,Corgi All Commodities 2x Daily ETF,Z
 XCOR,FundX ETF,P
@@ -5534,6 +5638,7 @@ XDAT,Franklin Exponential Data ETF,Z
 XDEC,FT Vest U.S. Equity Enhance & Moderate Buffer ETF - December,Z
 XDEF,Xtrackers Europe Defense Technologies ETF,Q
 XDIV,Roundhill S&P 500 No Dividend Target ETF,Z
+XDLR,Lazard Non-Dollar Active Income ETF,P
 XDQQ,Innovator Growth Accelerated ETF - Quarterly,Z
 XDSQ,Innovator U.S. Equity Accelerated ETF - Quarterly,Z
 XDTE,Roundhill S&P 500 0DTE Covered Call Strategy ETF,Z
@@ -5541,7 +5646,6 @@ XEMD,BondBloxx JP Morgan USD Emerging Markets 1-10 Year Bond ETF,Z
 XEML,Xtrackers Europe Market Leaders ETF,Z
 XES,State Street SPDR S&P Oil & Gas Equipment & Services ETF,P
 XEUR,Corgi Europe Equities 2x Daily ETF,Z
-XEY,GraniteShares YieldBOOST Ether ETF,Q
 XFEB,FT Vest U.S. Equity Enhance & Moderate Buffer ETF - February,Z
 XFIV,BondBloxx Bloomberg Five Year Target Duration US Treasury ETF,P
 XFLX,FundX Flexible ETF,P
@@ -5633,6 +5737,7 @@ XPEG,Leverage Shares 2X Long XPEV Daily ETF,Q
 XPH,State Street SPDR S&P Pharmaceuticals ETF,P
 XPND,First Trust Expanded Technology ETF,P
 XPP,ProShares Ultra FTSE China 50,P
+XPU,KICK CPU Index ETF,Q
 XQBT,Amplify Top 10 Quantum ETF,P
 XQQI,NEOS Boosted Nasdaq-100 High Income ETF,Q
 XQTM,Corgi Quantum Computing 2x Daily ETF,Z
@@ -5640,7 +5745,7 @@ XRLX,FundX Conservative ETF,P
 XRMI,Global X S&P 500 Risk Managed Income ETF,P
 XRP,Bitwise XRP ETF,P
 XRPC,Canary XRP ETF,Q
-XRPI,Volatility Shares Trust XRP ETF,Q
+XRPI,XRP ETF,Q
 XRPM,Amplify XRP 3% Monthly Option Income ETF,Z
 XRPR,REX-Osprey XRP ETF,Z
 XRPT,Volatility Shares Trust XRP 2X ETF,Q
@@ -5678,6 +5783,7 @@ XUSM,MarketDesk International Momentum ETF,Q
 XUSP,Innovator Uncapped Accelerated U.S. Equity ETF,Z
 XV,Simplify Target 15 Distribution ETF,P
 XVAD,FT Vest AMD & Target Income ETF,Z
+XVAI,FT Vest ANT & Target Income ETF,Z
 XVAP,FT Vest AAPL & Target Income ETF,Z
 XVAZ,FT Vest AMZN & Target Income ETF,Z
 XVGL,FT Vest GOOG & Target Income ETF,Z
@@ -5702,10 +5808,10 @@ XYZG,Leverage Shares 2X Long XYZ Daily ETF,Q
 XYZY,YieldMax XYZ Option Income Strategy ETF,P
 YALL,Truth Social God Bless America ETF,P
 YANG,Direxion Daily FTSE China Bear 3X ETF,P
+YANT,YieldMax ANT Option Income Strategy ETF,P
+YASX,Yorkville America Space Index ETF,P
 YBIT,YieldMax Bitcoin Option Income Strategy ETF,P
-YBST,GraniteShares YieldBoost Single Stock Universe ETF,Q
 YBTC,Roundhill Bitcoin Covered Call Strategy ETF,Z
-YBTY,GraniteShares YieldBoost TopYielders ETF,Q
 YCL,ProShares Ultra Yen,P
 YCLO,Franklin BSP CLO ETF,P
 YCS,ProShares UltraShort Yen New,P
@@ -5719,12 +5825,14 @@ YINN,Direxion Daily FTSE China Bull 3X ETF,P
 YJUN,FT Vest International Equity Moderate Buffer ETF - June,Z
 YLD,Principal Active High Yield ETF,P
 YLDE,Franklin ClearBridge Enhanced Income ETF,Q
+YLDS,Harbor Arena Structured Income ETF,P
 YLDW,Westwood Enhanced Income Opportunity ETF,P
 YLDY,Horizon High Income ETF,Z
 YMAG,YieldMax Magnificent 7 Fund of Option Income ETFs,P
 YMAR,FT Vest International Equity Moderate Buffer ETF - March,Z
 YMAX,YieldMax Universe Fund of Option Income ETFs,P
 YNOT,Horizon Digital Frontier ETF,Q
+YO,Amplify S&P 500 Buffered Autocallable Yield Opportunity ETF,P
 YOKE,YOKE Core ETF,Q
 YOLO,AdvisorShares Pure Cannabis ETF,P
 YQQQ,YieldMax Short N100 Option Income Strategy ETF,Q
@@ -5743,6 +5851,7 @@ ZALT,Innovator U.S. Equity 10 Buffer ETF - Quarterly,Z
 ZAP,Global X U.S. Electrification ETF,Q
 ZAPR,Innovator Equity Defined Protection ETF - 1 Yr April,Z
 ZAUG,Innovator Equity Defined Protection ETF - 1 Yr August,Z
+ZCAP,Zacks Small-Cap Core ETF,Z
 ZCBA,Global X Zero Coupon Bond 2030 ETF,P
 ZCBB,Global X Zero Coupon Bond 2031 ETF,P
 ZCBC,Global X Zero Coupon Bond 2032 ETF,P
@@ -5750,9 +5859,11 @@ ZCBE,Global X Zero Coupon Bond 2033 ETF,P
 ZCBF,Global X Zero Coupon Bond 2034 ETF,P
 ZCBG,Global X Zero Coupon Bond 2035 ETF,P
 ZCSH,The Zcash ETF Shares,P
+ZDAY,Bitwise AI Cyber Defense ETF,P
 ZDEK,Innovator Equity Defined Protection ETF - 1 Yr December,Z
 ZDIS,Virtus Zevenbergen Discovery Growth ETF,P
 ZECP,Zacks Earnings Consistent Portfolio ETF,Z
+ZECX,2x ZCSH ETF,P
 ZFEB,Innovator Equity Defined Protection ETF - 1 Yr February,Z
 ZHDG,ZEGA Buy and Hedge ETF,P
 ZHOG,F/m Opportunistic Income ETF,Q
