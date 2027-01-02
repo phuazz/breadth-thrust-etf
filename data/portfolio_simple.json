@@ -1034,7 +1034,7 @@
     86.27,
     86.39,
     86.87,
-    87.63,
+    87.62,
     88.23,
     89.31,
     87.65,
@@ -3866,7 +3866,7 @@
  },
  "charts_unavailable": [],
  "panel_end_date": "2026-12-28",
- "computed_at_utc": "2027-01-01 03:48 UTC",
+ "computed_at_utc": "2027-01-02 02:06 UTC",
  "holdings": [
   {
    "ticker": "SHY",
@@ -4094,7 +4094,7 @@
  "n_positions": 13,
  "defensive_engaged": false,
  "freshness": {
-  "computed_at_utc": "2027-01-01T03:48:57.064812+00:00",
+  "computed_at_utc": "2027-01-02T02:06:10.597345+00:00",
   "all_current": false,
   "strategies": [
    {
