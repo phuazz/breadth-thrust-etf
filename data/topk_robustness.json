@@ -1,116 +1,116 @@
 {
-  "computed_at_utc": "2026-12-29T02:19:05.761481+00:00",
+  "computed_at_utc": "2027-01-02T01:39:18.630980+00:00",
   "cost_bps": 2,
   "rebalance_freq_grid": {
     "K=3": {
       "Daily": {
-        "sharpe": 0.8016125702835648,
-        "total_return": 2.0586903641450993,
+        "sharpe": 0.7916081277516265,
+        "total_return": 2.0138565281315555,
         "max_dd": 0.358913838256424,
-        "annual_turnover": 58.793644151721836,
-        "n_flips": 2058
+        "annual_turnover": 58.781534743747855,
+        "n_flips": 2061
       },
       "Weekly Mon": {
-        "sharpe": 0.8723895506575547,
-        "total_return": 2.3586838970720367,
+        "sharpe": 0.862148967879559,
+        "total_return": 2.309479096318699,
         "max_dd": 0.3121494220608164,
-        "annual_turnover": 21.459911833176708,
+        "annual_turnover": 21.43846030402175,
         "n_flips": 429
       },
       "Weekly Fri": {
-        "sharpe": 0.8189698093656144,
-        "total_return": 2.126187272510806,
+        "sharpe": 0.8088980346163801,
+        "total_return": 2.080386177218793,
         "max_dd": 0.31603658840127546,
-        "annual_turnover": 21.95730868875263,
+        "annual_turnover": 21.935409907122967,
         "n_flips": 428
       },
       "Bi-weekly Fri": {
-        "sharpe": 0.8330789014684223,
-        "total_return": 2.2282787658539407,
+        "sharpe": 0.823085111062177,
+        "total_return": 2.1809838724449517,
         "max_dd": 0.3039299030383754,
-        "annual_turnover": 14.13584843113184,
+        "annual_turnover": 14.121741231588425,
         "n_flips": 214
       },
       "Month-end": {
-        "sharpe": 0.8236213445693558,
-        "total_return": 2.29805787196522,
+        "sharpe": 0.8145501584045604,
+        "total_return": 2.252841702990042,
         "max_dd": 0.3246850975319817,
-        "annual_turnover": 8.600203052447366,
-        "n_flips": 98
+        "annual_turnover": 8.663726241695434,
+        "n_flips": 99
       }
     },
     "K=5": {
       "Daily": {
-        "sharpe": 0.7499502491769926,
-        "total_return": 1.7319880933319665,
+        "sharpe": 0.7385871761716054,
+        "total_return": 1.6876237519354027,
         "max_dd": 0.3319638475632153,
-        "annual_turnover": 50.850461285868775,
-        "n_flips": 2061
+        "annual_turnover": 50.85856388536677,
+        "n_flips": 2064
       },
       "Weekly Mon": {
-        "sharpe": 0.8223410078208141,
-        "total_return": 2.0413793612359137,
+        "sharpe": 0.8108706114187536,
+        "total_return": 1.9920258286110175,
         "max_dd": 0.3167200359421334,
-        "annual_turnover": 19.009777939064932,
+        "annual_turnover": 18.990798211455896,
         "n_flips": 429
       },
       "Weekly Fri": {
-        "sharpe": 0.8217688068501116,
-        "total_return": 2.024089994687364,
+        "sharpe": 0.810247139552483,
+        "total_return": 1.9750286285525553,
         "max_dd": 0.304288900364438,
-        "annual_turnover": 18.367131003900518,
+        "annual_turnover": 18.348824295961542,
         "n_flips": 428
       },
       "Bi-weekly Fri": {
-        "sharpe": 0.7638514740345911,
-        "total_return": 1.8131560545321932,
+        "sharpe": 0.7525794477906904,
+        "total_return": 1.767506171658792,
         "max_dd": 0.3088389435590362,
-        "annual_turnover": 11.81988922048187,
+        "annual_turnover": 11.808111557147232,
         "n_flips": 214
       },
       "Month-end": {
-        "sharpe": 0.8179393515791037,
-        "total_return": 2.13327508381587,
+        "sharpe": 0.8079258476012016,
+        "total_return": 2.087517276425521,
         "max_dd": 0.3279993809106061,
-        "annual_turnover": 7.555690125649141,
-        "n_flips": 98
+        "annual_turnover": 7.648396053077291,
+        "n_flips": 99
       }
     },
     "K=7": {
       "Daily": {
-        "sharpe": 0.7926446578333359,
-        "total_return": 1.8947337902985715,
+        "sharpe": 0.7809138439662175,
+        "total_return": 1.8467162435359463,
         "max_dd": 0.3304005181938181,
-        "annual_turnover": 47.130620837998315,
-        "n_flips": 2061
+        "annual_turnover": 47.14207495715272,
+        "n_flips": 2064
       },
       "Weekly Mon": {
-        "sharpe": 0.8554339329470091,
-        "total_return": 2.1708778687726813,
+        "sharpe": 0.843582682039145,
+        "total_return": 2.1182493068168493,
         "max_dd": 0.3164079733772671,
-        "annual_turnover": 17.61624718789729,
+        "annual_turnover": 17.59859264236696,
         "n_flips": 429
       },
       "Weekly Fri": {
-        "sharpe": 0.8628874275326375,
-        "total_return": 2.1961438770816715,
+        "sharpe": 0.8509966437969703,
+        "total_return": 2.1431185277789853,
         "max_dd": 0.3061593891214016,
-        "annual_turnover": 17.10775929854359,
+        "annual_turnover": 17.09066598447745,
         "n_flips": 428
       },
       "Bi-weekly Fri": {
-        "sharpe": 0.8018812667011815,
-        "total_return": 1.9610641399994613,
+        "sharpe": 0.7902396387669985,
+        "total_return": 1.9119334279536986,
         "max_dd": 0.3071917425942182,
-        "annual_turnover": 11.186555403823384,
+        "annual_turnover": 11.175397426836584,
         "n_flips": 214
       },
       "Month-end": {
-        "sharpe": 0.8575074336821045,
-        "total_return": 2.2942105985170915,
+        "sharpe": 0.8470697485812431,
+        "total_return": 2.244748092251553,
         "max_dd": 0.33055348376698723,
-        "annual_turnover": 6.965436257355349,
-        "n_flips": 98
+        "annual_turnover": 7.045410463169736,
+        "n_flips": 99
       }
     }
   },
@@ -137,10 +137,10 @@
     ],
     "eligible_start": "2018-10-12",
     "headline_stats": {
-      "sharpe": 0.8554339329470091,
-      "total_return": 2.1708778687726813,
+      "sharpe": 0.843582682039145,
+      "total_return": 2.1182493068168493,
       "max_dd": 0.3164079733772671,
-      "annual_turnover": 17.61624718789729,
+      "annual_turnover": 17.59859264236696,
       "n_flips": 429
     },
     "headline_equity_dates": [
@@ -2205,7 +2205,10 @@
       "2026-12-22",
       "2026-12-23",
       "2026-12-24",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
     ],
     "headline_equity": [
       1.0,
@@ -4269,7 +4272,10 @@
       3.1246,
       3.1477,
       3.172,
-      3.1709
+      3.1709,
+      3.1683,
+      3.1419,
+      3.1182
     ],
     "n_rebalances": 429,
     "n_trades": 429,
@@ -20278,12 +20284,12 @@
         "holdings": [
           {
             "etf": "IUHC",
-            "weight": 0.4093,
+            "weight": 0.4092,
             "breadth_pct": 79.5
           },
           {
             "etf": "IUCS",
-            "weight": 0.3863,
+            "weight": 0.3862,
             "breadth_pct": 77.5
           },
           {
@@ -20293,7 +20299,7 @@
           },
           {
             "etf": "CSP1",
-            "weight": 0.0478,
+            "weight": 0.0479,
             "breadth_pct": 48.7
           },
           {
@@ -20329,7 +20335,7 @@
           },
           {
             "etf": "IUCD",
-            "weight": 0.0879,
+            "weight": 0.088,
             "breadth_pct": 63.4
           },
           {
@@ -20350,12 +20356,12 @@
         "holdings": [
           {
             "etf": "IUHC",
-            "weight": 0.3178,
+            "weight": 0.3177,
             "breadth_pct": 80.6
           },
           {
             "etf": "IUCS",
-            "weight": 0.2159,
+            "weight": 0.2158,
             "breadth_pct": 72.5
           },
           {
@@ -20375,12 +20381,12 @@
           },
           {
             "etf": "IUFS",
-            "weight": 0.0473,
+            "weight": 0.0474,
             "breadth_pct": 59.2
           },
           {
             "etf": "IUMS",
-            "weight": 0.027,
+            "weight": 0.0271,
             "breadth_pct": 57.6
           }
         ]
@@ -20391,7 +20397,7 @@
         "holdings": [
           {
             "etf": "IUHC",
-            "weight": 0.3577,
+            "weight": 0.3576,
             "breadth_pct": 78.9
           },
           {
@@ -20416,12 +20422,12 @@
           },
           {
             "etf": "IUMS",
-            "weight": 0.0617,
+            "weight": 0.0618,
             "breadth_pct": 51.5
           },
           {
             "etf": "CSP1",
-            "weight": 0.0573,
+            "weight": 0.0574,
             "breadth_pct": 51.1
           }
         ]
@@ -20560,11 +20566,11 @@
       }
     },
     "headline_stats_full": {
-      "sharpe": 0.8554339329470091,
-      "total_return": 2.1708778687726813,
+      "sharpe": 0.843582682039145,
+      "total_return": 2.1182493068168493,
       "max_dd": 0.3164079733772671,
-      "cagr": 0.1514626963856871,
-      "annual_turnover": 17.61624718789729,
+      "cagr": 0.1488778713916874,
+      "annual_turnover": 17.59859264236696,
       "n_flips": 429
     },
     "weekly_allocation_dates": [
@@ -21854,10 +21860,10 @@
         0.0539,
         0.0687,
         0.0722,
-        0.0478,
+        0.0479,
         0.071,
         0.0713,
-        0.0573,
+        0.0574,
         0.0718,
         0.0659
       ],
@@ -23149,7 +23155,7 @@
         0.2068,
         0.0867,
         0.1453,
-        0.0473,
+        0.0474,
         0.0,
         0.0,
         0.0
@@ -23578,10 +23584,10 @@
         0.3593,
         0.3885,
         0.3724,
-        0.4093,
+        0.4092,
         0.3381,
-        0.3178,
-        0.3577,
+        0.3177,
+        0.3576,
         0.3785,
         0.3977
       ],
@@ -24440,9 +24446,9 @@
         0.1537,
         0.2197,
         0.1999,
-        0.3863,
+        0.3862,
         0.2807,
-        0.2159,
+        0.2158,
         0.2076,
         0.2343,
         0.2292
@@ -24872,7 +24878,7 @@
         0.0571,
         0.01,
         0.0441,
-        0.0879,
+        0.088,
         0.0,
         0.1144,
         0.0802,
@@ -25735,8 +25741,8 @@
         0.0,
         0.0,
         0.0,
-        0.027,
-        0.0617,
+        0.0271,
+        0.0618,
         0.0,
         0.0
       ],
@@ -27040,87 +27046,87 @@
         "pct_of_days": 59.9,
         "avg_weight_when_held": 0.1941,
         "ann_return_when_held": 0.5142420530078202,
-        "contribution_to_total_return": 0.393900190905797,
-        "pct_of_total_contribution": 29.8
+        "contribution_to_total_return": 0.3939001909057971,
+        "pct_of_total_contribution": 30.1
       },
       "CSP1": {
-        "days_held": 1066,
-        "pct_of_days": 51.7,
-        "avg_weight_when_held": 0.0426,
-        "ann_return_when_held": 0.19750113581122042,
-        "contribution_to_total_return": 0.022524425845955418,
-        "pct_of_total_contribution": 1.7
+        "days_held": 1069,
+        "pct_of_days": 51.8,
+        "avg_weight_when_held": 0.0427,
+        "ann_return_when_held": 0.191075769106259,
+        "contribution_to_total_return": 0.021163417204782473,
+        "pct_of_total_contribution": 1.6
       },
       "CNDX": {
-        "days_held": 990,
-        "pct_of_days": 48.0,
-        "avg_weight_when_held": 0.116,
-        "ann_return_when_held": 0.2648890841774474,
-        "contribution_to_total_return": 0.21159766890576232,
-        "pct_of_total_contribution": 16.0
+        "days_held": 993,
+        "pct_of_days": 48.1,
+        "avg_weight_when_held": 0.1158,
+        "ann_return_when_held": 0.25632093825336044,
+        "contribution_to_total_return": 0.21030869488847567,
+        "pct_of_total_contribution": 16.1
       },
       "IUES": {
         "days_held": 940,
-        "pct_of_days": 45.6,
+        "pct_of_days": 45.5,
         "avg_weight_when_held": 0.2972,
         "ann_return_when_held": 0.13522351414069034,
-        "contribution_to_total_return": 0.20546197551080952,
-        "pct_of_total_contribution": 15.5
+        "contribution_to_total_return": 0.2054619755108094,
+        "pct_of_total_contribution": 15.7
       },
       "IUFS": {
         "days_held": 1319,
-        "pct_of_days": 64.0,
+        "pct_of_days": 63.9,
         "avg_weight_when_held": 0.1655,
         "ann_return_when_held": 0.1222276178256183,
-        "contribution_to_total_return": 0.07808011497855644,
-        "pct_of_total_contribution": 5.9
+        "contribution_to_total_return": 0.0780778879250458,
+        "pct_of_total_contribution": 6.0
       },
       "IUHC": {
-        "days_held": 829,
-        "pct_of_days": 40.2,
-        "avg_weight_when_held": 0.1408,
-        "ann_return_when_held": 0.18344537172086528,
-        "contribution_to_total_return": 0.08628215381653062,
-        "pct_of_total_contribution": 6.5
+        "days_held": 832,
+        "pct_of_days": 40.3,
+        "avg_weight_when_held": 0.1418,
+        "ann_return_when_held": 0.1793873623007436,
+        "contribution_to_total_return": 0.08257257310276073,
+        "pct_of_total_contribution": 6.3
       },
       "IUIS": {
-        "days_held": 1448,
-        "pct_of_days": 70.2,
-        "avg_weight_when_held": 0.1288,
-        "ann_return_when_held": 0.09146419714807297,
-        "contribution_to_total_return": 0.06437243366436018,
-        "pct_of_total_contribution": 4.9
+        "days_held": 1451,
+        "pct_of_days": 70.3,
+        "avg_weight_when_held": 0.1289,
+        "ann_return_when_held": 0.0864717646690003,
+        "contribution_to_total_return": 0.05989967839786022,
+        "pct_of_total_contribution": 4.6
       },
       "IUCS": {
-        "days_held": 957,
-        "pct_of_days": 46.4,
-        "avg_weight_when_held": 0.1414,
-        "ann_return_when_held": 0.10825906506168437,
-        "contribution_to_total_return": 0.05050383408956251,
-        "pct_of_total_contribution": 3.8
+        "days_held": 960,
+        "pct_of_days": 46.5,
+        "avg_weight_when_held": 0.1417,
+        "ann_return_when_held": 0.10330517839882747,
+        "contribution_to_total_return": 0.046874897651384015,
+        "pct_of_total_contribution": 3.6
       },
       "IUCD": {
-        "days_held": 584,
-        "pct_of_days": 28.3,
-        "avg_weight_when_held": 0.0913,
-        "ann_return_when_held": 0.23521490192948558,
-        "contribution_to_total_return": 0.04433634400872581,
-        "pct_of_total_contribution": 3.3
+        "days_held": 587,
+        "pct_of_days": 28.4,
+        "avg_weight_when_held": 0.0909,
+        "ann_return_when_held": 0.22635826343619136,
+        "contribution_to_total_return": 0.04408582969316118,
+        "pct_of_total_contribution": 3.4
       },
       "IUUS": {
         "days_held": 1288,
-        "pct_of_days": 62.5,
+        "pct_of_days": 62.4,
         "avg_weight_when_held": 0.2916,
         "ann_return_when_held": 0.01982299634765261,
-        "contribution_to_total_return": 0.041079242763111215,
+        "contribution_to_total_return": 0.04108238442668778,
         "pct_of_total_contribution": 3.1
       },
       "IUMS": {
         "days_held": 915,
-        "pct_of_days": 44.4,
+        "pct_of_days": 44.3,
         "avg_weight_when_held": 0.1161,
         "ann_return_when_held": -0.01625388685149043,
-        "contribution_to_total_return": -0.0010720323293774044,
+        "contribution_to_total_return": -0.001075904847863126,
         "pct_of_total_contribution": -0.1
       },
       "IUCM": {
@@ -27132,19 +27138,19 @@
         "pct_of_total_contribution": 5.0
       },
       "IUSP": {
-        "days_held": 850,
-        "pct_of_days": 41.2,
-        "avg_weight_when_held": 0.1321,
-        "ann_return_when_held": 0.14188137370283083,
-        "contribution_to_total_return": 0.05391238936489466,
-        "pct_of_total_contribution": 4.1
+        "days_held": 853,
+        "pct_of_days": 41.3,
+        "avg_weight_when_held": 0.1318,
+        "ann_return_when_held": 0.1302313380721507,
+        "contribution_to_total_return": 0.051953862207826516,
+        "pct_of_total_contribution": 4.0
       },
       "IDP6": {
         "days_held": 107,
         "pct_of_days": 5.2,
         "avg_weight_when_held": 0.0511,
         "ann_return_when_held": 0.42827752273835085,
-        "contribution_to_total_return": 0.007173784470599523,
+        "contribution_to_total_return": 0.007173784470599524,
         "pct_of_total_contribution": 0.5
       }
     }
@@ -29211,7 +29217,10 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
   ],
   "k5_weekly_equity": [
     1.0,
@@ -31259,9 +31268,9 @@
     3.068,
     3.0493,
     3.0866,
-    3.0735,
+    3.0736,
     3.0966,
-    3.0812,
+    3.0813,
     3.0703,
     3.0621,
     2.9927,
@@ -31275,7 +31284,10 @@
     2.9805,
     3.0011,
     3.0246,
-    3.0241
+    3.0241,
+    3.0225,
+    2.9971,
+    2.975
   ],
   "k3_weekly_dates": [
     "2018-10-12",
@@ -33339,7 +33351,10 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
   ],
   "k3_weekly_equity": [
     1.0,
@@ -35403,7 +35418,10 @@
     3.0792,
     3.0998,
     3.1254,
-    3.1262
+    3.1262,
+    3.1266,
+    3.1016,
+    3.0804
   ],
   "benchmarks": {
     "spy_buy_hold": {
@@ -37470,7 +37488,10 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
       ],
       "equity": [
         1.0,
@@ -38706,7 +38727,7 @@
         1.7635,
         1.7516,
         1.7462,
-        1.7489,
+        1.7488,
         1.7604,
         1.7507,
         1.7527,
@@ -38776,7 +38797,7 @@
         1.8534,
         1.8594,
         1.8563,
-        1.8668,
+        1.8667,
         1.8781,
         1.8521,
         1.8696,
@@ -39534,12 +39555,15 @@
         2.9862,
         3.0097,
         3.0334,
-        3.0267
+        3.0267,
+        3.0172,
+        2.9899,
+        2.9645
       ],
-      "sharpe": 0.7926200648562386,
-      "total_return": 2.0266877210170593,
-      "max_dd": 0.3371725819725033,
-      "cagr": 0.14493214119520692
+      "sharpe": 0.778845846711705,
+      "total_return": 1.9645207810802012,
+      "max_dd": 0.3371726317337834,
+      "cagr": 0.14181159086392325
     },
     "equal_weight_14": {
       "label": "Equal-weight 14 sector ETFs (no signal)",
@@ -41605,7 +41629,10 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
       ],
       "equity": [
         1.0,
@@ -43669,12 +43696,15 @@
         2.8771,
         2.8983,
         2.9184,
-        2.9166
+        2.9166,
+        2.9096,
+        2.8779,
+        2.8544
       ],
-      "sharpe": 0.7835501644639841,
-      "total_return": 1.9165546066917782,
+      "sharpe": 0.7689186710556501,
+      "total_return": 1.8543642109078164,
       "max_dd": 0.3597187352514577,
-      "cagr": 0.13975747255669368
+      "cagr": 0.13654748755353818
     }
   }
 }

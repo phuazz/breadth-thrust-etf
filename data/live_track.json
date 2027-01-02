@@ -1,8 +1,8 @@
 {
-  "computed_at_utc": "2027-01-02 02:06 UTC",
+  "computed_at_utc": "2027-01-02 01:50 UTC",
   "deployed_key": "blend_35_35_10_20_gated_eem_tilted",
   "anchor_date": "2026-12-28",
-  "anchor_equity": 2.763351,
+  "anchor_equity": 2.763352,
   "regime_state": "RISK_ON",
   "eem_tilt_active": false,
   "eem_tilt_signal_as_of": "2026-12-28",
@@ -28,9 +28,9 @@
     "2026-12-31"
   ],
   "live_equity": [
-    2.757346,
-    2.74516,
-    2.731791
+    2.757347,
+    2.745161,
+    2.731792
   ],
   "deployed_series_end": "2026-12-31",
   "sleeve_extensions": {

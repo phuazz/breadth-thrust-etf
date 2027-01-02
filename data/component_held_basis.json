@@ -1,46 +1,56 @@
 {
-  "anchor": "2026-12-24",
-  "model_as_of": "2026-12-21",
+  "anchor": "2026-12-31",
+  "model_as_of": "2026-12-28",
   "lines": [
     {
       "sleeve": "A",
       "etf": "IUHC",
-      "held": 0.13247499999999998
+      "held": 0.13919499999999999
     },
     {
       "sleeve": "A",
       "etf": "IUCS",
-      "held": 0.082005
+      "held": 0.08021999999999999
     },
     {
       "sleeve": "A",
       "etf": "IUIS",
-      "held": 0.05194
-    },
-    {
-      "sleeve": "A",
-      "etf": "CNDX",
-      "held": 0.030415
-    },
-    {
-      "sleeve": "A",
-      "etf": "IUCD",
-      "held": 0.028069999999999994
+      "held": 0.061739999999999996
     },
     {
       "sleeve": "A",
       "etf": "CSP1",
-      "held": 0.02513
+      "held": 0.023065
     },
     {
-      "sleeve": "B",
-      "etf": "SHY",
-      "held": 0.29998499999999995
+      "sleeve": "A",
+      "etf": "IUSP",
+      "held": 0.02072
+    },
+    {
+      "sleeve": "A",
+      "etf": "CNDX",
+      "held": 0.018865
+    },
+    {
+      "sleeve": "A",
+      "etf": "IUCD",
+      "held": 0.006195
     },
     {
       "sleeve": "B",
       "etf": "VNQ",
-      "held": 0.050015
+      "held": 0.08288
+    },
+    {
+      "sleeve": "B",
+      "etf": "SPY",
+      "held": 0.017115
+    },
+    {
+      "sleeve": "B",
+      "etf": "SHY",
+      "held": 0.250005
     },
     {
       "sleeve": "C",
@@ -50,19 +60,19 @@
     {
       "sleeve": "D",
       "etf": "EXH9",
-      "held": 0.0735
+      "held": 0.06984
     },
     {
       "sleeve": "D",
       "etf": "EXH3",
-      "held": 0.0666
+      "held": 0.06752000000000001
     },
     {
       "sleeve": "D",
       "etf": "EXV3",
-      "held": 0.0599
+      "held": 0.06262
     }
   ],
   "basis": "existing model-held positions; not broker execution confirmation",
-  "rounding_residual_nav": 3.500000000000725e-05
+  "rounding_residual_nav": -2.0000000000020002e-05
 }

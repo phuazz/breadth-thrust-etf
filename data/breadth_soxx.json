@@ -1,29 +1,29 @@
 {
   "etf": "SOXX",
-  "computed_at_utc": "2026-12-26T01:01:26.433484+00:00",
+  "computed_at_utc": "2027-01-02T01:01:49.775590+00:00",
   "constituents_source": "data\\constituents_soxx.json",
   "trading_calendar": "NYSE",
   "start_date": "2018-01-05",
-  "end_date": "2026-12-24",
+  "end_date": "2026-12-31",
   "tail_cap": {
-    "capped_at": "2026-12-24",
-    "venue_last_completed": "2026-12-25",
-    "constituents_priced_to": "2026-12-24",
-    "roster_end_friday": "2026-12-25"
+    "capped_at": "2026-12-31",
+    "venue_last_completed": "2027-01-01",
+    "constituents_priced_to": "2026-12-31",
+    "roster_end_friday": "2027-01-01"
   },
   "tail_verification": null,
   "tail_from_norgate": null,
   "current_capture": {
     "schema_version": 1,
-    "roster_fingerprint": "5d6adcb584abd77b11db8be68362fa01482bd92a214f31febfd2a1264bf97f91",
-    "roster_target": "2026-12-25",
-    "roster_actual": "2026-12-24",
+    "roster_fingerprint": "23b34e1a66d6611f9f20d4e0343fcae846134e203e848b81d5524c302db07f52",
+    "roster_target": "2027-01-01",
+    "roster_actual": "2026-12-31",
     "roster_carried": false,
     "roster_endpoint_status": "ok",
     "roster_staleness": "fresh",
     "requested_price_source": "auto",
-    "required_price_session": "2026-12-24",
-    "panel_through": "2026-12-24",
+    "required_price_session": "2026-12-31",
+    "panel_through": "2026-12-31",
     "panel_current": true,
     "n_active": 30,
     "n_priced_through_required": 30,
@@ -31,7 +31,7 @@
     "behind_required_session": {},
     "note": "Availability of active constituents; breadth coverage rules are unchanged."
   },
-  "n_trading_days": 2255,
+  "n_trading_days": 2259,
   "n_signals": 65,
   "first_eligible_signal_date": "2019-01-08",
   "config": {
@@ -57,7 +57,7 @@
     "tickers_with_any_yf_data": 60,
     "tickers_with_no_yf_data": 0,
     "max_missing_constituent_pct": 0.033333333333333326,
-    "mean_missing_constituent_pct": 0.0001320840187874019,
+    "mean_missing_constituent_pct": 0.0001318501382760475,
     "first_date_below_10pct_missing": "2018-01-05",
     "note": "0 of 60 historical constituents have no yfinance price history (delisted or acquired names, plus identifiers yfinance does not resolve). They are dropped from both numerator and denominator, which biases breadth toward survivors until a delisted-price source is integrated. Daily n_with_price vs n_constituents lets Step 3 quarantine suspect periods."
   },
@@ -3249,7 +3249,11 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
     ],
     "n_constituents": [
       30,
@@ -4076,6 +4080,10 @@
       31,
       31,
       31,
+      30,
+      30,
+      30,
+      30,
       30,
       30,
       30,
@@ -7763,6 +7771,10 @@
       30,
       30,
       30,
+      30,
+      30,
+      30,
+      30,
       30
     ],
     "n_with_rsi": [
@@ -8804,6 +8816,10 @@
       29,
       29,
       29,
+      30,
+      30,
+      30,
+      30,
       30,
       30,
       30,
@@ -12277,6 +12293,10 @@
       30,
       30,
       30,
+      30,
+      30,
+      30,
+      30,
       30
     ],
     "n_with_high63": [
@@ -14479,6 +14499,10 @@
       29,
       29,
       29,
+      30,
+      30,
+      30,
+      30,
       30,
       30,
       30,
@@ -16791,6 +16815,10 @@
       0.0,
       0.0,
       0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
       0.0
     ],
     "ma_breadth": [
@@ -19048,7 +19076,11 @@
       0.4,
       0.266667,
       0.366667,
-      0.3
+      0.3,
+      0.4,
+      0.233333,
+      0.2,
+      0.2
     ],
     "highs_breadth": [
       0.166667,
@@ -21302,6 +21334,10 @@
       0.0,
       0.066667,
       0.033333,
+      0.033333,
+      0.0,
+      0.0,
+      0.0,
       0.033333,
       0.0,
       0.0,
@@ -23562,7 +23598,11 @@
       -0.584798,
       -0.584624,
       -0.58445,
-      -0.584276
+      -0.584276,
+      -0.584102,
+      -0.583929,
+      -0.583755,
+      -0.583582
     ],
     "ma_breadth_z": [
       null,
@@ -25819,7 +25859,11 @@
       -0.528332,
       -0.946792,
       -0.632429,
-      -0.84157
+      -0.84157,
+      -0.527225,
+      -1.050537,
+      -1.154737,
+      -1.154141
     ],
     "highs_breadth_z": [
       null,
@@ -28076,7 +28120,11 @@
       -0.405909,
       -0.638292,
       -0.638093,
-      -0.637894
+      -0.637894,
+      -0.405115,
+      -0.637634,
+      -0.637435,
+      -0.637237
     ],
     "composite_z": [
       null,
@@ -30333,7 +30381,11 @@
       -0.506347,
       -0.723236,
       -0.618324,
-      -0.687913
+      -0.687913,
+      -0.505481,
+      -0.757366,
+      -0.791976,
+      -0.791653
     ],
     "composite_p90": [
       null,
@@ -32590,7 +32642,11 @@
       1.258279,
       1.257983,
       1.257687,
-      1.257392
+      1.257392,
+      1.257096,
+      1.2568,
+      1.256504,
+      1.256208
     ],
     "composite_p10": [
       null,
@@ -34847,7 +34903,11 @@
       -0.967283,
       -0.967225,
       -0.967167,
-      -0.967109
+      -0.967109,
+      -0.967051,
+      -0.966993,
+      -0.966935,
+      -0.966877
     ],
     "rsi_p90": [
       null,
@@ -37104,6 +37164,10 @@
       0.233333,
       0.233333,
       0.233333,
+      0.233333,
+      0.233333,
+      0.233333,
+      0.233333,
       0.233333
     ],
     "highs_p90": [
@@ -38970,6 +39034,10 @@
       0.3,
       0.3,
       0.296667,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
       0.3,
       0.3,
       0.3,
@@ -41618,6 +41686,10 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
+      0,
       0
     ],
     "ma_zweig_trigger": [
@@ -43875,6 +43947,10 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
+      0,
       0
     ],
     "highs_trigger": [
@@ -46075,6 +46151,10 @@
       0,
       0,
       1,
+      0,
+      0,
+      0,
+      0,
       0,
       0,
       0,
@@ -48389,6 +48469,10 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
+      0,
       0
     ],
     "composite_above_p90": [
@@ -50517,6 +50601,10 @@
       0,
       0,
       1,
+      0,
+      0,
+      0,
+      0,
       0,
       0,
       0,
@@ -52903,6 +52991,10 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
+      0,
       0
     ],
     "signal_eligible": [
@@ -53158,6 +53250,10 @@
       0,
       0,
       0,
+      1,
+      1,
+      1,
+      1,
       1,
       1,
       1,
@@ -57275,6 +57371,10 @@
       0,
       0,
       1,
+      0,
+      0,
+      0,
+      0,
       0,
       0,
       0,
