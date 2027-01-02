@@ -1,5 +1,5 @@
 {
-  "computed_at_utc": "2027-01-02T01:49:53.121196+00:00",
+  "computed_at_utc": "2027-01-02T02:31:59.449879+00:00",
   "common_monthly_window": [
     "2018-11-30",
     "2026-12-31"
@@ -117,16 +117,16 @@
       "label": "Strategy D \u2014 Europe sector breadth (standalone)",
       "date_range": [
         "2018-10-02",
-        "2026-12-28"
+        "2026-12-30"
       ],
-      "n_days": 2090,
+      "n_days": 2092,
       "n_months": 98,
-      "sharpe": 0.7975045726839902,
-      "sortino": 0.7353619778575519,
-      "calmar": 0.4099893331331173,
-      "skew_daily": -0.8179390558749446,
-      "skew_monthly": -0.1313547552530119,
-      "cagr": 0.14356947897750771,
+      "sharpe": 0.7918588717477945,
+      "sortino": 0.7305447125946309,
+      "calmar": 0.4064467333662542,
+      "skew_daily": -0.8170879109497219,
+      "skew_monthly": -0.12687849930378528,
+      "cagr": 0.1423289364520044,
       "max_dd": -0.3501785714285715,
       "rolling_12m_best": 0.8756218905472637,
       "rolling_12m_worst": -0.2992489890236857,
@@ -138,9 +138,9 @@
         "2019-03-21",
         "2020-03-23"
       ],
-      "hit_rate_12m_pct": 83.02502720348205,
-      "hit_rate_12m_n_windows": 1838,
-      "hit_rate_12m_n_positive": 1526,
+      "hit_rate_12m_pct": 83.04347826086956,
+      "hit_rate_12m_n_windows": 1840,
+      "hit_rate_12m_n_positive": 1528,
       "longest_dd_depth": -0.31856763925729437,
       "longest_dd_duration_days": 518,
       "longest_dd_duration_months": 17.0,
@@ -153,16 +153,16 @@
       "label": "35% A + 35% B + 10% C + 20% D (Phase 4 ungated reference \u2014 overlay disabled)",
       "date_range": [
         "2018-10-31",
-        "2026-12-28"
+        "2026-12-30"
       ],
-      "n_days": 2013,
+      "n_days": 2015,
       "n_months": 98,
-      "sharpe": 1.0863447115055826,
-      "sortino": 0.992556269522989,
-      "calmar": 0.634012981644289,
-      "skew_daily": -0.7746494724554146,
-      "skew_monthly": 0.12709374977974033,
-      "cagr": 0.13811497585658272,
+      "sharpe": 1.079261608226738,
+      "sortino": 0.9866642747546783,
+      "calmar": 0.6293164687501251,
+      "skew_daily": -0.7734317644648151,
+      "skew_monthly": 0.13143176478055776,
+      "cagr": 0.13709187572493353,
       "max_dd": -0.2178425045783553,
       "rolling_12m_best": 0.7181402608986507,
       "rolling_12m_worst": -0.12701966128090325,
@@ -174,9 +174,9 @@
         "2019-03-13",
         "2020-03-23"
       ],
-      "hit_rate_12m_pct": 88.81317433276547,
-      "hit_rate_12m_n_windows": 1761,
-      "hit_rate_12m_n_positive": 1564,
+      "hit_rate_12m_pct": 88.82586500283608,
+      "hit_rate_12m_n_windows": 1763,
+      "hit_rate_12m_n_positive": 1566,
       "longest_dd_depth": -0.1412845083276295,
       "longest_dd_duration_days": 233,
       "longest_dd_duration_months": 7.7,
@@ -189,16 +189,16 @@
       "label": "45% A + 45% B + 10% C (3-way baseline \u2014 pre-Europe)",
       "date_range": [
         "2018-10-31",
-        "2026-12-28"
+        "2026-12-30"
       ],
-      "n_days": 2013,
+      "n_days": 2015,
       "n_months": 98,
-      "sharpe": 1.0167082684242112,
-      "sortino": 0.9345967409979674,
-      "calmar": 0.7046045081432425,
-      "skew_daily": -0.6285833704516411,
-      "skew_monthly": 0.10847321645625133,
-      "cagr": 0.13088953736789088,
+      "sharpe": 1.0099968988021795,
+      "sortino": 0.9289572125492166,
+      "calmar": 0.6993057725283093,
+      "skew_daily": -0.6274809604322832,
+      "skew_monthly": 0.11282931367525137,
+      "cagr": 0.129905227666125,
       "max_dd": -0.18576312790391872,
       "rolling_12m_best": 0.6532084409991388,
       "rolling_12m_worst": -0.08842869761507499,
@@ -210,9 +210,9 @@
         "2019-03-13",
         "2020-03-23"
       ],
-      "hit_rate_12m_pct": 92.7314026121522,
-      "hit_rate_12m_n_windows": 1761,
-      "hit_rate_12m_n_positive": 1633,
+      "hit_rate_12m_pct": 92.73964832671582,
+      "hit_rate_12m_n_windows": 1763,
+      "hit_rate_12m_n_positive": 1635,
       "longest_dd_depth": -0.12300143345462566,
       "longest_dd_duration_days": 240,
       "longest_dd_duration_months": 7.9,
@@ -225,16 +225,16 @@
       "label": "50% A + 50% B (no thematic)",
       "date_range": [
         "2018-10-31",
-        "2026-12-28"
+        "2026-12-30"
       ],
-      "n_days": 2013,
+      "n_days": 2015,
       "n_months": 98,
-      "sharpe": 0.9895174046165464,
-      "sortino": 0.9077905474732026,
-      "calmar": 0.6400725714114649,
-      "skew_daily": -0.6567853298092206,
-      "skew_monthly": -0.15003814480668773,
-      "cagr": 0.12637458109491484,
+      "sharpe": 0.9820972009947034,
+      "sortino": 0.9014775389847006,
+      "calmar": 0.6346266911165643,
+      "skew_daily": -0.6555641667786948,
+      "skew_monthly": -0.14453796898745827,
+      "cagr": 0.12529935795350844,
       "max_dd": -0.1974378949190686,
       "rolling_12m_best": 0.5700235193500105,
       "rolling_12m_worst": -0.09089126384939705,
@@ -246,9 +246,9 @@
         "2019-03-13",
         "2020-03-23"
       ],
-      "hit_rate_12m_pct": 95.57069846678023,
-      "hit_rate_12m_n_windows": 1761,
-      "hit_rate_12m_n_positive": 1683,
+      "hit_rate_12m_pct": 95.57572319909245,
+      "hit_rate_12m_n_windows": 1763,
+      "hit_rate_12m_n_positive": 1685,
       "longest_dd_depth": -0.13421678559293249,
       "longest_dd_duration_days": 372,
       "longest_dd_duration_months": 12.2,
@@ -436,13 +436,13 @@
         "strategy_d": {
           "total_return": 0.08506053115294399,
           "max_dd": -0.11169091292430944,
-          "sharpe": 0.6625327328068935,
+          "sharpe": 0.6625491875314331,
           "n_days": 254
         },
         "blend_35_35_10_20": {
           "total_return": 0.1142240215924426,
           "max_dd": -0.06002695677288913,
-          "sharpe": 1.0967354539034138,
+          "sharpe": 1.0967057595450962,
           "n_days": 247
         },
         "blend_45_45_10": {
@@ -472,14 +472,14 @@
       "pct_top": 10.204081632653061
     },
     "strategy_c": {
-      "n_months_top": 34,
+      "n_months_top": 35,
       "n_months_total": 98,
-      "pct_top": 34.69387755102041
+      "pct_top": 35.714285714285715
     },
     "strategy_d": {
-      "n_months_top": 29,
+      "n_months_top": 28,
       "n_months_total": 98,
-      "pct_top": 29.591836734693878
+      "pct_top": 28.57142857142857
     }
   },
   "cross_correlation": {
@@ -511,9 +511,9 @@
     },
     "common_window": [
       "2018-11-01",
-      "2026-12-28"
+      "2026-12-30"
     ],
-    "n_days": 2012,
+    "n_days": 2014,
     "most_diversifying_pair": {
       "a": "strategy_c",
       "b": "strategy_d",
